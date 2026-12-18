@@ -161,6 +161,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .meta .dt{font-size:12.5px;color:rgba(255,255,255,.62);font-weight:500}.meta .dt.fresh{color:#5be3a0}.meta .dt.old{color:rgba(255,255,255,.42)}
 #tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,10px);background:rgba(20,20,22,.88);color:#fff;font:500 14px/1.2 system-ui,sans-serif;padding:9px 14px;border-radius:20px;opacity:0;transition:.25s;pointer-events:none;z-index:60}#tip.on{opacity:1;transform:translate(-50%,0)}
 #yp{position:absolute;z-index:4;visibility:hidden;background:#000;overflow:hidden}#yp iframe{width:100%;height:100%;border:0;display:block}
+#lb{position:fixed;inset:0;z-index:2147483000;background:#000;display:none;align-items:center;justify-content:center;touch-action:none;overflow:hidden}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center;transition:transform .12s ease-out;will-change:transform;user-select:none;-webkit-user-select:none}#lb button{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:20px}.med img{cursor:zoom-in}
 </style>
 </head>
 <body>
@@ -199,7 +200,7 @@ const card=([it,kind])=>{
   const yid=emb?ytId(it.url):null;
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
   const media=emb?`<div class="frame${it.reel?' reel':''}${/fbpage|igprofile/.test(it.platform||'')?' pg':''}" data-emb="${esc(emb)}" data-yt="${yid||''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
-    :it.img?`${it.url?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener">`:'<div class="med">'}<img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()">${it.url?'</a>':'</div>'}${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
+    :it.img?`<div class="med"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()"></div>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
   const whoName=kind==='v'?it.channel:kind==='j'?it.org:(it.authors&&it.authors!=='Studijní karta'?it.authors:it.venue);const who=`<div class="who"><span class="av" style="--h:${hue(whoName)}">${esc(ini(whoName))}</span><span>${esc(src)}</span></div>`;const bg=!emb&&it.img?` hasimg" style="--img:url(&quot;${esc(it.img)}&quot;)`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'')+(it.text?`<p class="mf">${esc(it.text)}</p>`:'');
   return `<article class="it ${k}${it.reel&&emb?' rl':''}${bg}" data-id="${esc(it.id)}">${media}<div class="bd">${who}<div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3>${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a>`:esc(it.title_cs||it.title)}</h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}${it.pts?`<ul class="pts">${it.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${it.note?`<p>${esc(it.note)}</p>`:''}</div></article>`;
@@ -262,6 +263,19 @@ const sib=(el,dir)=>{let n=el;do{n=dir>0?n.nextElementSibling:n.previousElementS
 let tsw=null;
 LR.addEventListener('touchstart',e=>{const b=e.target.closest&&e.target.closest('.it .bd');tsw=b&&b.scrollHeight>b.clientHeight+2?{b,y:e.touches[0].clientY,top:b.scrollTop<=2,bot:b.scrollTop+b.clientHeight>=b.scrollHeight-3,done:false}:null},{passive:true});
 LR.addEventListener('touchmove',e=>{if(!tsw||tsw.done)return;const dy=e.touches[0].clientY-tsw.y,it=tsw.b.closest('.it');let t=null;if(dy<-35&&tsw.bot)t=sib(it,1);else if(dy>35&&tsw.top)t=sib(it,-1);if(t){tsw.done=true;LR.scrollTo({top:t.offsetTop,behavior:'smooth'})}},{passive:true});
+/* zvětšení obrázku: klepnutí otevře obrázek přes celou obrazovku, roztažení dvěma prsty / dvojklep přiblíží */
+const LB=document.createElement('div');LB.id='lb';LB.innerHTML='<img alt=""><button aria-label="Zavřít">✕</button>';document.body.append(LB);
+const LBI=LB.querySelector('img');let z={s:1,x:0,y:0},g=null,lastTap=0;
+const zap=()=>{LBI.style.transform=`translate(${z.x}px,${z.y}px) scale(${z.s})`};
+const lbClose=()=>{LB.classList.remove('on');z={s:1,x:0,y:0};zap()};
+LR.addEventListener('click',e=>{const im=e.target.closest&&e.target.closest('.med img');if(!im)return;e.preventDefault();LBI.src=im.currentSrc||im.src;LBI.alt=im.alt;const big=(im.getAttribute('src')||'').replace(/width=\d+/,'width=2000');if(big!==LBI.src){const p=new Image();p.onload=()=>{if(LB.classList.contains('on'))LBI.src=big};p.src=big}z={s:1,x:0,y:0};zap();LB.classList.add('on')});
+LB.querySelector('button').onclick=lbClose;
+const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+LB.addEventListener('touchstart',e=>{const t=e.touches;if(t.length===2)g={m:'p',d:dist(t),s:z.s};else if(t.length===1)g={m:'d',x:t[0].clientX,y:t[0].clientY,zx:z.x,zy:z.y,moved:false}},{passive:true});
+LB.addEventListener('touchmove',e=>{e.preventDefault();const t=e.touches;if(!g)return;if(g.m==='p'&&t.length===2){z.s=Math.min(6,Math.max(1,g.s*dist(t)/g.d));if(z.s===1){z.x=0;z.y=0}zap()}else if(g.m==='d'&&t.length===1){const dx=t[0].clientX-g.x,dy=t[0].clientY-g.y;if(Math.abs(dx)+Math.abs(dy)>8)g.moved=true;if(z.s>1){z.x=g.zx+dx;z.y=g.zy+dy;zap()}else if(dy>0){LBI.style.transform=`translateY(${dy}px)`;LB.style.background=`rgba(0,0,0,${Math.max(.3,.96-dy/400)})`}}},{passive:false});
+LB.addEventListener('touchend',e=>{if(!g)return;if(g.m==='d'&&e.touches.length===0){const t=e.changedTouches[0],dy=t.clientY-g.y;LB.style.background='';if(z.s===1&&dy>110){lbClose();g=null;return}if(!g.moved){const now=Date.now();if(now-lastTap<300){z=z.s>1?{s:1,x:0,y:0}:{s:2.5,x:0,y:0};lastTap=0}else{lastTap=now}}zap()}if(e.touches.length===0)g=null},{passive:true});
+LB.addEventListener('click',e=>{if(e.target===LB)lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape')lbClose()});
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
 const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.yt){ypShow(f);return}load(f,true)}else{delete f.dataset.vis;if(f.dataset.yt){ypHide(f);return}clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
@@ -286,7 +300,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797613474';
+const VER='1797614422';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
