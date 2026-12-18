@@ -129,6 +129,12 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .anim .it.on .bd>*,.anim .it.on .med,.anim .it.on .cap{opacity:1;transform:none}
 .anim .it.on .bd>*:nth-child(2){transition-delay:.05s}.anim .it.on .bd>*:nth-child(3){transition-delay:.1s}.anim .it.on .bd>*:nth-child(4){transition-delay:.15s}.anim .it.on .bd>*:nth-child(5){transition-delay:.2s}.anim .it.on .bd>*:nth-child(n+6){transition-delay:.25s}
 @media (prefers-reduced-motion:reduce){.anim .it .bd>*,.anim .it .med,.anim .it .cap{opacity:1!important;transform:none!important}}
+
+/* videa od okraje k okraji */
+.it:not(.rl) .frame{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0;box-shadow:none;flex:0 0 auto}
+.it:not(.rl):has(.frame){padding-left:0;padding-right:0}
+.it:not(.rl):has(.frame) .frame{margin-left:0;margin-right:0}
+.it:not(.rl):has(.frame) .bd{padding-left:max(16px,calc((100% - 560px)/2));padding-right:max(16px,calc((100% - 560px)/2))}
 </style>
 </head>
 <body>
@@ -147,7 +153,7 @@ const days=s=>Math.round((new Date(s+'T00:00')-new Date(today()+'T00:00'))/864e5
 const ytId=u=>{const m=String(u).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
 const embedUrl=it=>{const u=it.url||'';if(it.platform==='fbpage')return`https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(u)}&tabs=timeline&width=500&height=${Math.min(1400,Math.max(600,innerHeight-120))}&small_header=true&hide_cover=true&adapt_container_width=true`;const igp=it.platform==='igprofile'&&u.match(/instagram\.com\/([\w.]+)/);if(igp)return`https://www.instagram.com/${igp[1]}/embed/`;const y=ytId(u);if(y)return`https://www.youtube-nocookie.com/embed/${y}?enablejsapi=1&playsinline=1&rel=0&mute=1&origin=${encodeURIComponent(location.origin)}`;
   const ig=u.match(/instagram\.com\/(reel|p|tv)\/([\w-]+)/);if(ig)return`https://www.instagram.com/${ig[1]}/${ig[2]}/embed`;
-  if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&mute=1`;return null};
+  if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&mute=1&autoplay=true`;return null};
 let seen='';try{seen=localStorage.getItem('pf-seen')||''}catch(e){}
 const isNew=it=>seen&&it.added>seen;
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
@@ -181,10 +187,11 @@ const order=d=>{
 };
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
-const load=f=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.loading='lazy';i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis)send(f,'playVideo')});f.append(i)};
+const kick=f=>{let n=0;clearInterval(f._k);f._k=setInterval(()=>{const w=f.querySelector('iframe')?.contentWindow;if(!f.dataset.vis||++n>12){clearInterval(f._k);return}if(w){w.postMessage(JSON.stringify({event:'listening',id:1}),'*');send(f,'mute');send(f,'playVideo')}},400)};
+const load=f=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
 const LR=document.getElementById('list');
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
-const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(!f.dataset.yt)return;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.ready)send(f,'playVideo')}else{delete f.dataset.vis;if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;load(f);if(f.dataset.ready&&f.dataset.yt)kick(f)}else{delete f.dataset.vis;clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
 document.documentElement.classList.add('anim');
 const onObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{root:LR,threshold:.35});
@@ -207,7 +214,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797604069';
+const VER='1797605020';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
