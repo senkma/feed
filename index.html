@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feed</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Feed">
+<meta name="theme-color" content="#0d4f6e">
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Osobní feed vědeckých článků, pracovních nabídek a videí z meteorologie, klimatologie, glaciologie a hydrologie Antarktidy. Jeden chronologický proud karet, některé s fotkou ze zdroje, nové položky zvýrazněné. Podobá se čtečce RSS nebo sociální zeď.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071a24);--card:light-dark(#fff,#0d2734);--ink:light-dark(#0b2230,#e6f1f6);--mut:light-dark(#4c6573,#94b2c1);--ice:light-dark(#d9ecf5,#123545);--acc:#ff5a1f;--line:light-dark(#9fb4c2,#3b6375)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+main,footer{max-width:640px;margin:0 auto}
+footer{padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.it{border-bottom:2px solid var(--line);padding:16px;background:var(--t,transparent)}
+.k-meteo{--t:light-dark(#f5f9fd,#0a1f2b)}.k-glacio{--t:light-dark(#f4fbfb,#08212a)}.k-hydro{--t:light-dark(#f5fbf7,#0a2120)}.k-sucho{--t:light-dark(#fcf8f0,#1d1a12)}.k-job{--t:light-dark(#fdf9f4,#1a1d22)}.k-video{--t:light-dark(#f9f7fd,#131b2b)}
+.it:last-child{border-bottom:0}
+.med{position:relative;display:block;margin-bottom:4px}
+.med.reel{max-width:300px;margin-inline:auto}
+.med.reel img{aspect-ratio:9/16;max-height:none}
+.play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.play::before{content:'';width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='white'/%3E%3C/svg%3E") center/34px no-repeat}
+.med.vid{cursor:pointer;border:0;padding:0;width:100%;background:none;text-align:inherit}
+.frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;margin-bottom:4px}
+.frame.reel{aspect-ratio:9/16;max-width:300px;margin-inline:auto}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.it img{display:block;width:100%;max-height:340px;object-fit:cover;background:var(--ice);margin-bottom:4px}
+.bd{padding-top:6px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--mut);margin-bottom:6px}
+.tag{background:var(--ice);color:var(--ink);border-radius:4px;padding:1px 7px;font-weight:600}
+.nw{background:var(--acc);color:#fff;border-radius:4px;padding:1px 7px;font-weight:700}
+.meta:empty{display:none}
+.soon{color:var(--acc);font-weight:700}
+.it h3{font:700 18px/1.2 Archivo,system-ui,sans-serif;margin:0}
+.it h3 a{text-decoration:none}
+.it h3 a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.src{font-size:14px;color:var(--mut);margin:4px 0 8px}
+.it p{margin:0;font-size:15px}
+.cap{font-size:12px;color:var(--mut)}
+.it p.mf{font-size:14px;margin:0 0 6px}
+.mf b{font-weight:600}
+.empty{color:var(--mut);text-align:center;padding:40px 0}
+footer{color:var(--mut);font-size:13px;padding-block:12px 30px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main id="list"><p class="empty">Načítám…</p></main>
+<footer id="ft"></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TOP={meteo:'Meteo a klima',glacio:'Glaciologie',hydro:'Hydrologie',sucho:'Sucho'};
+const PLAT={youtube:'YouTube',instagram:'Instagram',facebook:'Facebook',web:'Video'};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const MES=['leden','únor','březen','duben','květen','červen','červenec','srpen','září','říjen','listopad','prosinec'];
+const fmt=s=>{if(!s)return'';const[y,m,d]=s.split('-');return d?+d+'. '+ +m+'. '+y:MES[+m-1]+' '+y};
+const days=s=>Math.round((new Date(s+'T00:00')-new Date(today()+'T00:00'))/864e5);
+const ytId=u=>{const m=String(u).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
+const embedUrl=it=>{const u=it.url||'';const y=ytId(u);if(y)return`https://www.youtube-nocookie.com/embed/${y}?autoplay=1&playsinline=1&rel=0`;
+  const ig=u.match(/instagram\.com\/(reel|p|tv)\/([\w-]+)/);if(ig)return`https://www.instagram.com/${ig[1]}/${ig[2]}/embed`;
+  if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&autoplay=true`;return null};
+let seen='';try{seen=localStorage.getItem('pf-seen')||''}catch(e){}
+const isNew=it=>seen&&it.added>seen;
+const card=(it,kind)=>{
+  let src,extra='',k;
+  if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue}
+  else if(kind==='j'){k='k-job';src=it.org+' · '+it.place;if(it.deadline){const d=days(it.deadline);extra=`<span class="${d<=14?'soon':''}">uzávěrka ${esc(fmt(it.deadline))}${d<=14?' ('+d+' dní)':''}</span>`}}
+  else{k='k-video';src=it.channel;if(it.date)extra=`<span>vyšlo ${esc(fmt(it.date))}</span>`}
+  const emb=kind==='v'?embedUrl(it):null;
+  const thumb=it.img||(emb&&ytId(it.url)?`https://i.ytimg.com/vi/${ytId(it.url)}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
+  const img=emb?`<button class="med vid${it.reel?' reel':''}" data-emb="${esc(emb)}" data-reel="${it.reel?1:''}" aria-label="Přehrát: ${esc(it.title)}">${thumb?`<img src="${esc(thumb)}" alt="${esc(it.img_alt||it.title)}" loading="lazy">`:'<span class="frame"></span>'}<span class="play"></span></button>`:it.img?`<a class="med${it.reel?' reel':''}" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
+  return `<article class="it ${k}">${img}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3><div class="src">${esc(src)}</div>${it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:''}${it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:''}<p>${esc(it.note)}</p></div></article>`;
+};
+let all=[];
+$('list').addEventListener('click',e=>{const b=e.target.closest('button.vid');if(!b)return;const f=document.createElement('div');f.className='frame'+(b.dataset.reel?' reel':'');const i=document.createElement('iframe');i.src=b.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');f.append(i);b.replaceWith(f)});
+addEventListener('claude:export',e=>e.detail.setRows('#list',all.map(([it,k])=>({Typ:k==='a'?'Článek':k==='j'?'Pozice':'Video',Název:it.title,Zdroj:k==='a'?it.venue:k==='j'?it.org:it.channel,Uzávěrka:it.deadline||'',Poznámka:it.note,Odkaz:it.url,Přidáno:it.added}))));
+fetch('feed.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).map(x=>[x,'v'])];
+  const byDate={};all.forEach(e=>(byDate[e[0].added]??={a:[],j:[],v:[]})[e[1]].push(e));
+  const PAT=['v','a','a','j','a','v','a','j'];
+  all=[];Object.keys(byDate).sort().reverse().forEach(dt=>{const g=byDate[dt];for(const k in g)g[k].sort((x,y)=>(y[0].img?1:0)-(x[0].img?1:0));let i=0;while(g.a.length+g.j.length+g.v.length){const k=PAT[i++%PAT.length];if(g[k].length)all.push(g[k].shift())}});
+  $('list').innerHTML=all.length?all.map(([it,k])=>card(it,k)).join(''):'<p class="empty">Zatím nic.</p>';
+  $('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Každé ráno přibývají nové články, pozice a videa.';
+  try{localStorage.setItem('pf-seen',today())}catch(e){}
+}).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
+}
+</script>
+</body>
+</html>
