@@ -558,6 +558,215 @@
    "img": "img/r-yt-bas-season.jpg",
    "img_alt": "Červená polární loď v mořském ledu z dronu",
    "img_credit": "YouTube / British Antarctic Survey"
+  },
+  {
+   "id": "r-yt-GslwqTjPNOY",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Antarktický virus: když na jihu necháte srdce",
+   "channel": "National Geographic Česko",
+   "date": "2026-12",
+   "url": "https://www.youtube.com/shorts/GslwqTjPNOY",
+   "note": "Čeští polárníci o tom, proč se lidé do Antarktidy pořád vracejí."
+  },
+  {
+   "id": "r-yt-mgoyCvsAohI",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Kůrovcová kalamita se zastavila sama",
+   "channel": "National Geographic Česko",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/mgoyCvsAohI",
+   "note": "Česká krajina po suchu a kůrovci – jak se les vzpamatovává."
+  },
+  {
+   "id": "r-yt-98yVc2ZFSqQ",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Beyond EPICA Oldest Ice",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/98yVc2ZFSqQ",
+   "note": "Vrtání nejstaršího antarktického ledu – klimatický archiv přes milion let."
+  },
+  {
+   "id": "r-yt-b4bWuSxxw5k",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Polar clothing – who can don their polar clothing the fastest?",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/b4bWuSxxw5k",
+   "note": "Polární vybavení v praxi – inspirace pro přípravu expedice."
+  },
+  {
+   "id": "r-yt-Xr9o9rDa_Wo",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Asking the important questions at Pre-Deployment Training!",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/Xr9o9rDa_Wo",
+   "note": "Jak BAS připravuje lidi před odjezdem do Antarktidy."
+  },
+  {
+   "id": "r-yt-_3-88E-Ats8",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Feeling sea sick? Tips from the crew of RRS Sir David Attenborough",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/_3-88E-Ats8",
+   "note": "Tipy posádky proti mořské nemoci na cestě přes Drakeův průliv."
+  },
+  {
+   "id": "r-yt-I46iueUoA94",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Happy 100th Birthday, Sir David Attenborough – from the RRS Sir David Attenborough",
+   "channel": "British Antarctic Survey",
+   "date": "2026-05",
+   "url": "https://www.youtube.com/shorts/I46iueUoA94",
+   "note": "Posádka polární lodi BAS."
+  },
+  {
+   "id": "r-yt-GMimgH-xqMk",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "It's never too cold for an ice cream | Ticket to Antarctica",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/GMimgH-xqMk",
+   "note": "Všední život na antarktické stanici."
+  },
+  {
+   "id": "r-yt-jwG7XqhvnLo",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Want to protect whales from ships? Add speed limits",
+   "channel": "British Antarctic Survey",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/jwG7XqhvnLo",
+   "note": "Výzkum BAS o ochraně velryb v jižním oceánu."
+  },
+  {
+   "id": "r-yt-uHJSr-wXDm0",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "July 2026 has been record breaking",
+   "channel": "Met Office",
+   "date": "2026-07",
+   "url": "https://www.youtube.com/shorts/uHJSr-wXDm0",
+   "note": "Rekordní červenec 2026 ve Spojeném království."
+  },
+  {
+   "id": "r-yt-793QTvwl7pY",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "What does AI mean for predicting the weather?",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/793QTvwl7pY",
+   "note": "Jak umělá inteligence mění předpověď počasí."
+  },
+  {
+   "id": "r-yt-uqbkB29dpU8",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "CO2 – small but powerful",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/uqbkB29dpU8",
+   "note": "Proč malé množství CO₂ tak silně ovlivňuje klima."
+  },
+  {
+   "id": "r-yt-MgPD6ClNZ9A",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Weather vs Climate",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/MgPD6ClNZ9A",
+   "note": "Rozdíl mezi počasím a klimatem za minutu."
+  },
+  {
+   "id": "r-yt-RYz7n-JVr5U",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "A classic marginal rain / snow situation",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/RYz7n-JVr5U",
+   "note": "Kdy padá déšť a kdy sníh – hraniční situace v předpovědi."
+  },
+  {
+   "id": "r-yt-sS9BuXHCjtw",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Did you know fresh snow is a soundproofing superstar?",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/sS9BuXHCjtw",
+   "note": "Fyzika čerstvého sněhu."
+  },
+  {
+   "id": "r-yt-4bXzELXths0",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "How are auroras formed?",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/4bXzELXths0",
+   "note": "Polární záře vysvětlená vesmírným počasím Met Office."
+  },
+  {
+   "id": "r-yt-36Mov53Iv6U",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "The state of the UK Climate 2024",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/36Mov53Iv6U",
+   "note": "Klimatická bilance roku 2024 ve Spojeném království."
+  },
+  {
+   "id": "r-yt-ANs3MXEgP5k",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "How the recent thunderstorms formed",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/ANs3MXEgP5k",
+   "note": "Rozbor vzniku bouřek od meteorologa Met Office."
+  },
+  {
+   "id": "r-yt-OnuIw2wB3NA",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Should we expect a Spanish plume?",
+   "channel": "Met Office",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/OnuIw2wB3NA",
+   "note": "Co je „španělský plume“ a jak přináší vedra a bouřky."
   }
  ]
 }

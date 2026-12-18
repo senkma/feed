@@ -32,6 +32,8 @@ footer{padding-inline:16px}
 .med.vid{cursor:pointer;border:0;padding:0;width:100%;background:none;text-align:inherit}
 .frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;margin-bottom:4px}
 .frame.reel{aspect-ratio:9/16;max-width:300px;margin-inline:auto}
+.frame{border-radius:6px;overflow:hidden}
+.frame .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-height:none;margin:0}
 .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .it img{display:block;width:100%;max-height:340px;object-fit:cover;background:var(--ice);margin-bottom:4px}
 .bd{padding-top:6px}
@@ -60,40 +62,58 @@ footer{color:var(--mut);font-size:13px;padding-block:12px 30px;border-top:1px so
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TOP={meteo:'Meteo a klima',glacio:'Glaciologie',hydro:'Hydrologie',sucho:'Sucho'};
 const PLAT={youtube:'YouTube',instagram:'Instagram',facebook:'Facebook',web:'Video'};
-const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const MES=['leden','únor','březen','duben','květen','červen','červenec','srpen','září','říjen','listopad','prosinec'];
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const fmt=s=>{if(!s)return'';const[y,m,d]=s.split('-');return d?+d+'. '+ +m+'. '+y:MES[+m-1]+' '+y};
 const days=s=>Math.round((new Date(s+'T00:00')-new Date(today()+'T00:00'))/864e5);
 const ytId=u=>{const m=String(u).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
-const embedUrl=it=>{const u=it.url||'';const y=ytId(u);if(y)return`https://www.youtube-nocookie.com/embed/${y}?autoplay=1&playsinline=1&rel=0`;
+const embedUrl=it=>{const u=it.url||'';const y=ytId(u);if(y)return`https://www.youtube.com/embed/${y}?enablejsapi=1&playsinline=1&rel=0&mute=1&loop=1&playlist=${y}&origin=${encodeURIComponent(location.origin)}`;
   const ig=u.match(/instagram\.com\/(reel|p|tv)\/([\w-]+)/);if(ig)return`https://www.instagram.com/${ig[1]}/${ig[2]}/embed`;
-  if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&autoplay=true`;return null};
+  if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&mute=1`;return null};
 let seen='';try{seen=localStorage.getItem('pf-seen')||''}catch(e){}
 const isNew=it=>seen&&it.added>seen;
-const card=(it,kind)=>{
+const card=([it,kind])=>{
   let src,extra='',k;
   if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue}
   else if(kind==='j'){k='k-job';src=it.org+' · '+it.place;if(it.deadline){const d=days(it.deadline);extra=`<span class="${d<=14?'soon':''}">uzávěrka ${esc(fmt(it.deadline))}${d<=14?' ('+d+' dní)':''}</span>`}}
   else{k='k-video';src=it.channel;if(it.date)extra=`<span>vyšlo ${esc(fmt(it.date))}</span>`}
   const emb=kind==='v'?embedUrl(it):null;
-  const thumb=it.img||(emb&&ytId(it.url)?`https://i.ytimg.com/vi/${ytId(it.url)}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
-  const img=emb?`<button class="med vid${it.reel?' reel':''}" data-emb="${esc(emb)}" data-reel="${it.reel?1:''}" aria-label="Přehrát: ${esc(it.title)}">${thumb?`<img src="${esc(thumb)}" alt="${esc(it.img_alt||it.title)}" loading="lazy">`:'<span class="frame"></span>'}<span class="play"></span></button>`:it.img?`<a class="med${it.reel?' reel':''}" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
-  return `<article class="it ${k}">${img}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3><div class="src">${esc(src)}</div>${it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:''}${it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:''}<p>${esc(it.note)}</p></div></article>`;
+  const yid=emb?ytId(it.url):null;
+  const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
+  const media=emb?`<div class="frame${it.reel?' reel':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
+    :it.img?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
+  const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'');
+  return `<article class="it ${k}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3><div class="src">${esc(src)}</div>${mf}<p>${esc(it.note)}</p></div></article>`;
 };
-let all=[];
-$('list').addEventListener('click',e=>{const b=e.target.closest('button.vid');if(!b)return;const f=document.createElement('div');f.className='frame'+(b.dataset.reel?' reel':'');const i=document.createElement('iframe');i.src=b.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');f.append(i);b.replaceWith(f)});
-addEventListener('claude:export',e=>e.detail.setRows('#list',all.map(([it,k])=>({Typ:k==='a'?'Článek':k==='j'?'Pozice':'Video',Název:it.title,Zdroj:k==='a'?it.venue:k==='j'?it.org:it.channel,Uzávěrka:it.deadline||'',Poznámka:it.note,Odkaz:it.url,Přidáno:it.added}))));
-fetch('feed.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-  all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).map(x=>[x,'v'])];
-  const byDate={};all.forEach(e=>(byDate[e[0].added]??={a:[],j:[],v:[]})[e[1]].push(e));
-  const PAT=['v','a','a','j','a','v','a','j'];
-  all=[];Object.keys(byDate).sort().reverse().forEach(dt=>{const g=byDate[dt];for(const k in g)g[k].sort((x,y)=>(y[0].img?1:0)-(x[0].img?1:0));let i=0;while(g.a.length+g.j.length+g.v.length){const k=PAT[i++%PAT.length];if(g[k].length)all.push(g[k].shift())}});
-  $('list').innerHTML=all.length?all.map(([it,k])=>card(it,k)).join(''):'<p class="empty">Zatím nic.</p>';
-  $('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Každé ráno přibývají nové články, pozice a videa.';
-  try{localStorage.setItem('pf-seen',today())}catch(e){}
-}).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
+const order=d=>{
+  let all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).map(x=>[x,'v'])];
+  const by={};all.forEach(e=>(by[e[0].added]??={a:[],j:[],v:[]})[e[1]].push(e));
+  const PAT=['v','a','v','a','j','v','a','v','a'];const out=[];
+  Object.keys(by).sort().reverse().forEach(dt=>{const g=by[dt];for(const k in g)g[k].sort((x,y)=>(y[0].img?1:0)-(x[0].img?1:0));let i=0;while(g.a.length+g.j.length+g.v.length){const k=PAT[i++%PAT.length];if(g[k].length)out.push(g[k].shift())}});
+  return out;
+};
+/* video players: load when near, play muted when visible, pause when away */
+const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
+const load=f=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.loading='lazy';i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis)send(f,'playVideo')});f.append(i)};
+const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{rootMargin:'800px 0px'});
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(!f.dataset.yt)return;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.ready)send(f,'playVideo')}else{delete f.dataset.vis;if(f.dataset.ready)send(f,'pauseVideo')}}),{threshold:[0,.6]});
+const watch=root=>root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.observe(f);vis.observe(f)});
+let data=null,ids=new Set(),all=[];
+const ft=d=>{$('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Feed se obnovuje sám, nové příspěvky se objeví nahoře.'};
+function first(d){data=d;all=order(d);ids=new Set(all.map(e=>e[0].id));$('list').innerHTML=all.length?all.map(card).join(''):'<p class="empty">Zatím nic.</p>';watch($('list'));ft(d);try{localStorage.setItem('pf-seen',today())}catch(e){}}
+function merge(d){
+  const fresh=order(d).filter(e=>!ids.has(e[0].id));
+  const keep=new Set([...(d.articles||[]),...(d.jobs||[]),...(d.videos||[])].map(x=>x.id));
+  document.querySelectorAll('#list .it').forEach(n=>{if(!keep.has(n.dataset.id))n.remove()});
+  if(fresh.length){const t=document.createElement('template');t.innerHTML=fresh.map(([it,k])=>card([{...it,added:it.added>seen?it.added:'9999'},k])).join('');t.content.querySelectorAll('.meta').forEach(m=>{if(!m.querySelector('.nw'))m.insertAdjacentHTML('afterbegin','<span class="nw">Nové</span>')});const L=$('list');const y=window.scrollY,h=L.scrollHeight;L.prepend(t.content);watch(L);if(y>50)window.scrollTo(0,y+(L.scrollHeight-h));fresh.forEach(e=>ids.add(e[0].id))}
+  data=d;ft(d);
+}
+const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
+get().then(first).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
+const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))merge(d)}).catch(()=>{});
+setInterval(()=>{if(!document.hidden)poll()},120000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
 }
 </script>
 </body>
