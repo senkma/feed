@@ -191,9 +191,9 @@ const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;retu
 const ini=s=>{const w=String(s).replace(/[@(),·.]/g,' ').split(/\s+/).filter(x=>/^\p{L}/u.test(x));return((w[0]||'?')[0]+((w[1]||'')[0]||'')).toUpperCase()};
 const card=([it,kind])=>{
   let src,extra='',k;
-  if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue;if(it.topic!=='studium'&&it.date)extra=when(it.date)}
+  if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue;if(it.topic!=='studium')extra=it.date?when(it.date):'<span class="dt old">datum zatím nezjištěno</span>'}
   else if(kind==='j'){k='k-job';src=it.org+' · '+it.place;if(it.deadline){const d=days(it.deadline);extra=`<span class="${d<=14?'soon':''}">uzávěrka ${esc(fmt(it.deadline))}${d<=14?' ('+d+' dní)':''}</span>`}}
-  else{k='k-video';src=it.channel;if(it.date)extra=when(it.date)}
+  else{k='k-video';src=it.channel;if(it.platform!=='fbpage'&&it.platform!=='igprofile')extra=it.date?when(it.date):'<span class="dt old">datum zatím nezjištěno</span>'}
   const emb=kind==='v'?embedUrl(it):null;
   const yid=emb?ytId(it.url):null;
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
@@ -255,7 +255,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797609631';
+const VER='1797610390';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
