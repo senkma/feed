@@ -257,6 +257,11 @@ const ypShow=f=>{const id=f.dataset.yt;YP.cur=f;f.dataset.ready=1;
   ypPlace();ypEnsure()};
 const ypHide=f=>{if(YP.cur!==f)return;YP.cur=null;clearInterval(YP.t);ypSend('pauseVideo');if(YP.el)YP.el.style.visibility='hidden'};
 addEventListener('resize',()=>ypPlace());
+/* dlouhý příspěvek: když je text dočtený do konce (nebo na začátku), další tah prstem přejde na další (předchozí) příspěvek */
+const sib=(el,dir)=>{let n=el;do{n=dir>0?n.nextElementSibling:n.previousElementSibling}while(n&&!n.classList.contains('it'));return n};
+let tsw=null;
+LR.addEventListener('touchstart',e=>{const b=e.target.closest&&e.target.closest('.it .bd');tsw=b&&b.scrollHeight>b.clientHeight+2?{b,y:e.touches[0].clientY,top:b.scrollTop<=2,bot:b.scrollTop+b.clientHeight>=b.scrollHeight-3,done:false}:null},{passive:true});
+LR.addEventListener('touchmove',e=>{if(!tsw||tsw.done)return;const dy=e.touches[0].clientY-tsw.y,it=tsw.b.closest('.it');let t=null;if(dy<-35&&tsw.bot)t=sib(it,1);else if(dy>35&&tsw.top)t=sib(it,-1);if(t){tsw.done=true;LR.scrollTo({top:t.offsetTop,behavior:'smooth'})}},{passive:true});
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
 const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.yt){ypShow(f);return}load(f,true)}else{delete f.dataset.vis;if(f.dataset.yt){ypHide(f);return}clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
@@ -281,7 +286,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797613353';
+const VER='1797613474';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
