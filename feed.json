@@ -2461,63 +2461,7 @@
    "img_credit": "Facebook CARP"
   }
  ],
- "jobs": [
-  {
-   "id": "j-ecmwf-climate-app",
-   "added": "2026-12-18",
-   "region": "evropa",
-   "title": "Climate Application Scientist",
-   "org": "ECMWF",
-   "place": "Reading (UK) nebo Bonn (DE)",
-   "deadline": "2027-01-03",
-   "url": "https://jobs.ecmwf.int/Job/JobDetail?JobId=10451",
-   "note": "Smlouva do 09/2028, grade A2. Nežádá meteorologické vzdělání: stačí VŠ titul v klimatu, fyzice, matematice, vědách o životním prostředí, datech nebo IT; PhD není podmínkou."
-  },
-  {
-   "id": "j-bas-season",
-   "added": "2026-12-18",
-   "region": "polar",
-   "title": "Antarktické pozice BAS (sezóna 2027/28)",
-   "org": "British Antarctic Survey",
-   "place": "Rothera, Halley, Bird Island…",
-   "deadline": "",
-   "url": "https://www.antarctica.ac.uk/jobs/vacancies",
-   "note": "Antarktické role BAS zveřejňuje od prosince do března (meteorologický pozorovatel, field guide, oceánograf). Podpůrné role až v dubnu."
-  },
-  {
-   "id": "j-bas-oceanographer",
-   "added": "2026-12-18",
-   "region": "polar",
-   "title": "Field-going Oceanographer (ice–ocean interactions)",
-   "org": "British Antarctic Survey",
-   "place": "Cambridge + Antarktida",
-   "deadline": "",
-   "url": "https://www.cambridgenetwork.co.uk/jobs/oceanographer",
-   "note": "Pohovory v týdnu od 18. 1. 2027. Terénní měření pod šelfovými ledovci."
-  },
-  {
-   "id": "j-awipev-overwinter",
-   "added": "2026-12-18",
-   "region": "polar",
-   "title": "Scientist (meteorologie) – vedoucí zimujícího týmu AWIPEV, Ny-Ålesund",
-   "org": "Alfred-Wegener-Institut",
-   "place": "Svalbard",
-   "deadline": "",
-   "url": "https://jobijoba.de/detailanzeige/9/75668f1d2b2a3be959ad0d2a6cb7b874",
-   "note": "AWI každoročně od 1. ledna obsazuje do čela zimujícího týmu vědce z meteorologie nebo přírodních věd – meteorologické vzdělání tedy není podmínkou."
-  },
-  {
-   "id": "j-eumetsat",
-   "added": "2026-12-18",
-   "region": "evropa",
-   "title": "Aktuální pozice EUMETSAT (jedna s uzávěrkou 4. 1. 2027)",
-   "org": "EUMETSAT",
-   "place": "Darmstadt (DE)",
-   "deadline": "",
-   "url": "https://www.eumetsat.int/vacancies",
-   "note": "Přihlásit se mohou jen občané členských států – Česko mezi ně patří. Pozice často vyžadují aspoň základy francouzštiny."
-  }
- ],
+ "jobs": [],
  "videos": [
   {
    "id": "v-pbs-thwaites-voyage",

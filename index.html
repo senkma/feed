@@ -164,9 +164,9 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 </style>
 </head>
 <body>
-<div id="ptr"><span>Stáhni pro nové příspěvky</span></div>
+<div id="ptr"><span>Stažením dolů se načtou nové příspěvky</span></div>
 <div id="inst"><b>📲 Přidat na plochu</b><i aria-label="Zavřít">✕</i></div>
-<div id="ios"><div><h4>Přidat Feed na plochu</h4><ol><li>Dole (nebo nahoře) ťukni na <b>Sdílet</b> – čtvereček se šipkou nahoru ⬆️.</li><li>Sjeď níž a vyber <b>Přidat na plochu</b>.</li><li>Potvrď <b>Přidat</b>. Feed se pak otevírá jako aplikace přes celou obrazovku.</li></ol><button>Rozumím</button></div></div>
+<div id="ios"><div><h4>Přidat Feed na plochu</h4><ol><li>Dole (nebo nahoře) je tlačítko <b>Sdílet</b> – čtvereček se šipkou nahoru ⬆️.</li><li>Níž v nabídce je <b>Přidat na plochu</b>.</li><li>Po potvrzení tlačítkem <b>Přidat</b> se Feed otevírá jako aplikace přes celou obrazovku.</li></ol><button>Rozumím</button></div></div>
 <main id="list"><p class="empty">Načítám…</p></main>
 <footer id="ft"></footer>
 <script>
@@ -221,7 +221,7 @@ const weave=(list,fresh)=>{const g={};list.forEach(e=>(g[typ(e)]=g[typ(e)]||[]).
   return out};
 const srcKey=e=>{const x=e[0];return String(x.channel||x.org||(x.authors&&x.authors!=='Studijní karta'?x.authors:'')||x.venue||x.authors||'').split(/[(·,@]/)[0].trim().toLowerCase()||x.id};
 const order=d=>{
-  const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).filter(x=>x.platform!=='fbpage'&&x.platform!=='igprofile').map(x=>[x,'v'])];
+  const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.videos||[]).filter(x=>x.platform!=='fbpage'&&x.platform!=='igprofile').map(x=>[x,'v'])];
   const unseen=all.filter(e=>!seenIds.has(e[0].id)),seen=all.filter(e=>seenIds.has(e[0].id));
   return [...weave(unseen,true),...weave(seen,false)];
 };
@@ -231,12 +231,12 @@ let snd=true;try{snd=localStorage.getItem('pf-snd')!=='0'}catch(e){}
 let act=false;const activate=()=>{if(act)return;act=true;if(YP.cur)ypEnsure();document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};
 ['touchend','click','keydown'].forEach(ev=>addEventListener(ev,activate,{passive:true}));
 const sb=document.createElement('button');sb.id='snd';sb.setAttribute('aria-label','Zvuk');const sbu=()=>{sb.textContent=snd&&!(typeof noSnd!='undefined'&&noSnd)?'🔊':'🔇'};sbu();
-sb.onclick=e=>{e.stopPropagation();if(noSnd){tip('Zvuk zapneš klepnutím na video');return}snd=!snd;sbu();try{localStorage.setItem('pf-snd',snd?'1':'0')}catch(_){};document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};document.body.append(sb);sb.addEventListener('click',()=>{if(YP.cur){if(snd&&!noSnd){ypSend('unMute');ypSend('setVolume',[100])}else ypSend('mute')}});
+sb.onclick=e=>{e.stopPropagation();if(noSnd){tip('Zvuk se zapíná klepnutím na video');return}snd=!snd;sbu();try{localStorage.setItem('pf-snd',snd?'1':'0')}catch(_){};document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};document.body.append(sb);sb.addEventListener('click',()=>{if(YP.cur){if(snd&&!noSnd){ypSend('unMute');ypSend('setVolume',[100])}else ypSend('mute')}});
 var noSnd=false;const tip=t=>{let d=document.getElementById('tip');if(!d){d=document.createElement('div');d.id='tip';document.body.append(d)}d.textContent=t;d.classList.add('on');clearTimeout(d._t);d._t=setTimeout(()=>d.classList.remove('on'),3500)};
 addEventListener('message',e=>{if(/youtube/.test(e.origin)&&YP.ifr&&e.source===YP.ifr.contentWindow){let d;try{d=typeof e.data=='string'?JSON.parse(e.data):e.data}catch(_){return}if(d&&d.info){if(d.info.playerState!==undefined)YP.st=d.info.playerState;if(d.info.muted!==undefined)YP.m=d.info.muted}return}if(!/youtube/.test(e.origin))return;let d;try{d=typeof e.data=='string'?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.info)return;const f=[...document.querySelectorAll('.frame[data-yt]')].find(x=>x.querySelector('iframe')?.contentWindow===e.source);if(!f)return;if(d.info.playerState!==undefined)f._st=d.info.playerState;if(d.info.muted!==undefined)f._m=d.info.muted});
 const kick=f=>{let n=0,um=0;clearInterval(f._k);f._k=setInterval(()=>{const w=f.querySelector('iframe')?.contentWindow;if(!f.dataset.vis||++n>25){clearInterval(f._k);return}if(!w)return;w.postMessage(JSON.stringify({event:'listening',id:1}),'*');const want=snd&&act&&!noSnd;
 if(f._st===1&&(!want||f._m===false)){clearInterval(f._k);return}
-if(want){if(!um){send(f,'unMute');w.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[100]}),'*');um=n}else if(n-um>=4&&f._st!==1){noSnd=true;sbu();send(f,'mute');tip('Zvuk zapneš klepnutím na video')}}else send(f,'mute');
+if(want){if(!um){send(f,'unMute');w.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[100]}),'*');um=n}else if(n-um>=4&&f._st!==1){noSnd=true;sbu();send(f,'mute');tip('Zvuk se zapíná klepnutím na video')}}else send(f,'mute');
 send(f,'playVideo')},400)};
 const autoSrc=f=>f.dataset.emb+(f.dataset.yt?'&autoplay=1&playsinline=1':'');
 const load=(f,auto)=>{if(f.dataset.yt||f.querySelector('iframe'))return;const i=document.createElement('iframe');if(auto&&f.dataset.yt){f._auto=1;i.src=autoSrc(f)}else i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
@@ -247,7 +247,7 @@ const ypSend=(func,args=[])=>{const w=YP.ifr&&YP.ifr.contentWindow;if(w)w.postMe
 const ypPlace=()=>{const f=YP.cur;if(!f||!YP.el)return;const r=f.getBoundingClientRect(),l=LR.getBoundingClientRect();Object.assign(YP.el.style,{top:(r.top-l.top+LR.scrollTop)+'px',left:(r.left-l.left)+'px',width:r.width+'px',height:r.height+'px',visibility:'visible'})};
 const ypEnsure=()=>{let n=0;clearInterval(YP.t);YP.t=setInterval(()=>{if(!YP.cur||++n>30){clearInterval(YP.t);return}ypPlace();const w=YP.ifr.contentWindow;if(!w)return;w.postMessage(JSON.stringify({event:'listening',id:2}),'*');
   if(!snd){ypSend('mute')}else if(act&&!noSnd&&YP.m!==false&&n===2){ypSend('unMute');ypSend('setVolume',[100])}
-  if(YP.st===1){if(YP.m!==false&&!YP.tipped&&snd){YP.tipped=true;tip('Klepni ve videu na ikonu zvuku – pak zůstane zapnutý i u dalších videí')}if(n>8)clearInterval(YP.t);return}
+  if(YP.st===1){if(YP.m!==false&&!YP.tipped&&snd){YP.tipped=true;tip('Zvuk se zapne ikonou ve videu – pak zůstane zapnutý i u dalších videí')}if(n>8)clearInterval(YP.t);return}
   if(n>7&&YP.m===false&&snd&&!noSnd){noSnd=true;sbu();ypSend('mute')}
   ypSend('playVideo')},400)};
 const ypShow=f=>{const id=f.dataset.yt;YP.cur=f;f.dataset.ready=1;
@@ -277,11 +277,11 @@ function merge(d){setTimeout(ypPlace,50);
 /* pull to refresh */
 let y0=null,pulled=0,busy=false;const P=$('ptr'),PS=P.querySelector('span');
 addEventListener('touchstart',e=>{if(LR.scrollTop<=0&&!busy){y0=e.touches[0].clientY;pulled=0}},{passive:true});
-addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY-y0;if(pulled>0&&LR.scrollTop<=0){const t=Math.min(pulled/2,70);P.style.transition='none';P.style.transform=`translateY(${t-60}px)`;PS.textContent=pulled>110?'Pusť pro nové příspěvky':'Stáhni pro nové příspěvky'}},{passive:true});
+addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY-y0;if(pulled>0&&LR.scrollTop<=0){const t=Math.min(pulled/2,70);P.style.transition='none';P.style.transform=`translateY(${t-60}px)`;PS.textContent=pulled>110?'Pusť pro nové příspěvky':'Stažením dolů se načtou nové příspěvky'}},{passive:true});
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797613168';
+const VER='1797613353';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
