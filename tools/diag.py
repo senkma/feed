@@ -2,7 +2,7 @@ import os,math
 OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','img','k')
 BG='#0f1a26';INK='#e9f1f6';MUT='#8fa3b3';W,H=800,560
 def svg(name,body,title):
-    s=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Inter,Helvetica,Arial,sans-serif">
+    s=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Inter,Helvetica,Arial,sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>
 <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{INK}"/></marker></defs>
 <rect width="{W}" height="{H}" rx="0" fill="{BG}"/>

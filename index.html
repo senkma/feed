@@ -15,7 +15,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="claude:search" content="Osobní feed vědeckých článků, pracovních nabídek a videí z meteorologie, klimatologie, glaciologie a hydrologie Antarktidy. Jeden chronologický proud karet, některé s fotkou ze zdroje, nové položky zvýrazněné. Podobá se čtečce RSS nebo sociální zeď.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#071a24);--card:light-dark(#fff,#0d2734);--ink:light-dark(#0b2230,#e6f1f6);--mut:light-dark(#4c6573,#94b2c1);--ice:light-dark(#d9ecf5,#123545);--acc:#ff5a1f;--line:light-dark(#9fb4c2,#3b6375)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -135,6 +135,21 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .it:not(.rl):has(.frame){padding-left:0;padding-right:0}
 .it:not(.rl):has(.frame) .frame{margin-left:0;margin-right:0}
 .it:not(.rl):has(.frame) .bd{padding-left:max(16px,calc((100% - 560px)/2));padding-right:max(16px,calc((100% - 560px)/2))}
+
+/* vzhled v3 – střídmý, „nativní“ */
+.it{background:linear-gradient(180deg,color-mix(in srgb,var(--a) 9%,#0b0d10) 0%,#0b0d10 55%)}
+.it.hasimg{background:#0b0d10}
+.it::before{filter:blur(60px) saturate(1.1) brightness(.32)}
+.it h3,.k-studium h3{font:700 25px/1.2 -apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;letter-spacing:-.022em}
+.k-studium h3{font-size:28px}
+.av{background:hsl(var(--h) 28% 34%);box-shadow:none;font-weight:600}
+.who{color:rgba(255,255,255,.85);font-weight:600}
+.nw{background:#fff;color:#000!important}
+.mf b{color:rgba(255,255,255,.5);letter-spacing:.08em}
+.pts li{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.06)}
+.pts li::before{background:rgba(255,255,255,.9);color:#0b0d10}
+.it .med img{border-radius:12px;box-shadow:0 10px 30px -12px rgba(0,0,0,.8)}
+.it .med{flex:0 0 auto;width:100%}.it .med img{max-height:36vh;width:auto;height:auto;max-width:100%;object-fit:contain}.it .bd{flex:0 1 auto;min-height:0;overflow-y:auto}
 </style>
 </head>
 <body>
@@ -167,7 +182,7 @@ const card=([it,kind])=>{
   const yid=emb?ytId(it.url):null;
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
   const media=emb?`<div class="frame${it.reel?' reel':''}${/fbpage|igprofile/.test(it.platform||'')?' pg':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
-    :it.img?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
+    :it.img?`${it.url?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener">`:'<div class="med">'}<img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()">${it.url?'</a>':'</div>'}${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
   const whoName=kind==='v'?it.channel:kind==='j'?it.org:(it.authors&&it.authors!=='Studijní karta'?it.authors:it.venue);const who=`<div class="who"><span class="av" style="--h:${hue(whoName)}">${esc(ini(whoName))}</span><span>${esc(src)}</span></div>`;const bg=!emb&&it.img?` hasimg" style="--img:url(&quot;${esc(it.img)}&quot;)`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'');
   return `<article class="it ${k}${it.reel&&emb?' rl':''}${bg}" data-id="${esc(it.id)}">${media}<div class="bd">${who}<div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3>${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a>`:esc(it.title_cs||it.title)}</h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}${it.pts?`<ul class="pts">${it.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${it.note?`<p>${esc(it.note)}</p>`:''}</div></article>`;
@@ -214,7 +229,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797605020';
+const VER='1797605162';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());

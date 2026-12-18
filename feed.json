@@ -1810,19 +1810,6 @@
    "img_credit": "YouTube / National Geographic Česko"
   },
   {
-   "id": "v-yt-bas-discovery",
-   "added": "2026-12-18",
-   "platform": "youtube",
-   "title": "The Discovery Building: designing the future of Antarctic research",
-   "channel": "British Antarctic Survey",
-   "date": "2026-11",
-   "url": "https://www.youtube.com/watch?v=7ohwTtgroW8",
-   "note": "5 min o nové vědecké budově na stanici Rothera.",
-   "img": "img/v-yt-bas-discovery.jpg",
-   "img_alt": "Modrá budova Discovery na stanici Rothera",
-   "img_credit": "YouTube / British Antarctic Survey"
-  },
-  {
    "id": "v-yt-bas-ferry",
    "added": "2026-12-18",
    "platform": "youtube",
@@ -1847,19 +1834,6 @@
    "img": "img/v-yt-pbs-thwaites.jpg",
    "img_alt": "Vrtná souprava a vědci na ledovci Thwaites",
    "img_credit": "YouTube / PBS NewsHour"
-  },
-  {
-   "id": "v-yt-newscientist-thwaites",
-   "added": "2026-12-18",
-   "platform": "youtube",
-   "title": "Why scientists are terrified about what they're finding beneath Antarctica",
-   "channel": "New Scientist",
-   "date": "2026-06",
-   "url": "https://www.youtube.com/watch?v=GL3RZsT-Hwg",
-   "note": "27 min o ledovci Thwaites a průniku teplé oceánské vody pod led.",
-   "img": "img/v-yt-newscientist-thwaites.jpg",
-   "img_alt": "Telení ledovce a moderátor v bundě",
-   "img_credit": "YouTube / New Scientist"
   },
   {
    "id": "v-yt-bas-job",
