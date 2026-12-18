@@ -536,8 +536,9 @@
     "Proč na tom záleží: výška tropopauzy omezuje vertikální vývoj bouřkových oblaků (kovadlina)."
    ],
    "note": "",
-   "img": "img/k/atmosfera-vrstvy.svg",
-   "img_alt": "Schéma: Vertikální členění atmosféry"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Atmosphere_layers-cs.svg?width=960",
+   "img_alt": "Vertikální členění atmosféry",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-radiacni-bilance",
@@ -555,8 +556,9 @@
     "Na ledovci rozhoduje albedo: když sníh odtaje a obnaží tmavší led, pohltí se víc energie a tání se zrychlí (albedová zpětná vazba)."
    ],
    "note": "",
-   "img": "img/k/radiacni-bilance.svg",
-   "img_alt": "Schéma: Radiační bilance zemského povrchu"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_showing_the_Earth%27s_energy_budget%2C_which_includes_the_greenhouse_effect_%28NASA%29.png?width=960",
+   "img_alt": "Radiační bilance zemského povrchu",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-energeticka-bilance",
@@ -574,8 +576,9 @@
     "Föhn nebo teplá advekce zvýší H a tání i bez slunce."
    ],
    "note": "",
-   "img": "img/k/energeticka-bilance.svg",
-   "img_alt": "Schéma: Energetická bilance povrchu"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Global_Energy_Budget_Diagram.png?width=960",
+   "img_alt": "Energetická bilance povrchu",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-adiabaticky-gradient",
@@ -593,8 +596,9 @@
     "Stabilita: je-li skutečný gradient větší než adiabatický, vzduch je instabilní a stoupá dál (konvekce, bouřky)."
    ],
    "note": "",
-   "img": "img/k/adiabaticky-gradient.svg",
-   "img_alt": "Schéma: Adiabatický teplotní gradient"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Annotated_Skew_T_diagram.png?width=960",
+   "img_alt": "Adiabatický teplotní gradient",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-inverze",
@@ -612,8 +616,9 @@
     "Důsledky: smog a mlhy v kotlinách v zimě; nad antarktickým ledovým štítem je silná přízemní inverze téměř trvale."
    ],
    "note": "",
-   "img": "img/k/inverze.svg",
-   "img_alt": "Schéma: Teplotní inverze"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Haze_in_the_Po_Valley_%28MODIS_2019-10-15%29.jpg?width=960",
+   "img_alt": "Teplotní inverze",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-vlhkost",
@@ -631,9 +636,9 @@
     "Proto teplejší atmosféra unese víc vody a přívalové srážky s oteplením sílí."
    ],
    "note": "",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dewpoint-RH.svg/960px-Dewpoint-RH.svg.png",
-   "img_alt": "Rosný bod v závislosti na teplotě a relativní vlhkosti",
-   "img_credit": "Wikimedia Commons, Dewpoint-RH.svg"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dewpoint-RH.svg?width=960",
+   "img_alt": "Vlhkost vzduchu a rosný bod",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-oblaka",
@@ -650,7 +655,10 @@
     "S vertikálním vývojem: cumulus a cumulonimbus (bouřky, kroupy, kovadlina u tropopauzy).",
     "Postup cirrus → cirrostratus → altostratus → nimbostratus typicky ohlašuje teplou frontu."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_types_en.svg?width=960",
+   "img_alt": "Druhy oblaků",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-bergeron",
@@ -667,7 +675,10 @@
     "V teplých oblacích (tropy) převládá koalescence – srážení a splývání kapek.",
     "Většina srážek ve středních šířkách vzniká přes ledovou fázi."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bergeron_process.svg?width=960",
+   "img_alt": "Vznik srážek: Bergeronův–Findeisenův proces",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-tlak-vitr",
@@ -684,7 +695,10 @@
     "Ve výšce nastane rovnováha → geostrofický vítr vane podél izobar; u země ho tření stáčí k nízkému tlaku.",
     "Na jižní polokouli (Antarktida) se cyklony otáčejí po směru hodinových ručiček."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Geostrophic_Wind_Diagram.svg?width=960",
+   "img_alt": "Tlak vzduchu a geostrofický vítr",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-vzduchove-hmoty",
@@ -719,8 +733,9 @@
     "Přechod fronty poznáš na stanici podle skoku teploty, otočení větru a změny tlakové tendence."
    ],
    "note": "",
-   "img": "img/k/fronty.svg",
-   "img_alt": "Schéma: Atmosférické fronty"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cross_section_through_a_cold_front_and_warm_front.jpg?width=960",
+   "img_alt": "Atmosférické fronty",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-cyklona",
@@ -737,7 +752,10 @@
     "Ve výšce je spojená s tryskovým prouděním, které ji „vysává“ a prohlubuje.",
     "Kolem Antarktidy je pás velmi častých hlubokých níží (Amundsenova níže), které řídí počasí na Jižních Shetlandách."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Norwegian_cyclone_model_3_wave_intensifies%2C_3D_view.jpg?width=960",
+   "img_alt": "Mimotropická cyklona (tlaková níže)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-vseobecna-cirkulace",
@@ -755,8 +773,9 @@
     "Jižní oceán kolem 50–60° j. š. má nejsilnější západní větry na Zemi („řvoucí čtyřicítky, zuřivé padesátky“)."
    ],
    "note": "",
-   "img": "img/k/vseobecna-cirkulace.svg",
-   "img_alt": "Schéma: Všeobecná cirkulace atmosféry"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth_Global_Circulation_-_en.svg?width=960",
+   "img_alt": "Všeobecná cirkulace atmosféry",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-jet-stream",
@@ -773,7 +792,10 @@
     "Meandry (Rossbyho vlny) určují, kde jsou níže a výše; zablokované vlny = dlouhá vedra nebo deště.",
     "Na jižní polokouli je jet zonálnější a silnější, souvisí s módem SAM."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jetcrosssection.svg?width=960",
+   "img_alt": "Tryskové proudění",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-fohn",
@@ -791,8 +813,9 @@
     "Na Antarktickém poloostrově föhn způsobuje náhlá oteplení a tání šelfových ledovců (Larsen)."
    ],
    "note": "",
-   "img": "img/k/fohn.svg",
-   "img_alt": "Schéma: Föhn (fén)"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Foehn_effect_mechanisms.png?width=960",
+   "img_alt": "Föhn (fén)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-katabaticky-vitr",
@@ -810,8 +833,9 @@
     "Na ledovcích i v malém měřítku: ráno vítr od ledovce dolů údolím – na meteostanici u čela ledovce to uvidíš."
    ],
    "note": "",
-   "img": "img/k/katabaticky-vitr.svg",
-   "img_alt": "Schéma: Katabatický vítr"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Katabatic-winds-antarctica.svg?width=960",
+   "img_alt": "Katabatický vítr",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-koppen",
@@ -828,7 +852,10 @@
     "Česko leží většinou v Cfb/Dfb (mírně teplé až chladné, bez suchého období).",
     "Jižní Shetlandy (Nelsonův ostrov) mají klima ET – mořské polární, s teplotou léta lehce nad nulou."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6ppen-Geiger_Climate_Classification_Map_%281980%E2%80%932016%29_no_borders.png?width=960",
+   "img_alt": "Köppenova klasifikace klimatu",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-enso",
@@ -846,8 +873,9 @@
     "Přes atmosférické vlny ovlivňuje i Antarktidu – mění polohu Amundsenovy níže a tím teploty na poloostrově."
    ],
    "note": "",
-   "img": "img/k/enso.svg",
-   "img_alt": "Schéma: El Niño a La Niña (ENSO)"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/ENSO_-_El_Ni%C3%B1o-cs.svg?width=960",
+   "img_alt": "El Niño a La Niña (ENSO)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-sam",
@@ -864,7 +892,10 @@
     "Na severu Antarktického poloostrova kladný SAM znamená víc teplého vzduchu přes hory a víc föhnu na východní straně.",
     "Dlouhodobý trend ke kladnému SAM souvisí s ozonovou dírou a skleníkovými plyny."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Seasonal_Southern_Annular_Mode_%28SAM%29.png?width=960",
+   "img_alt": "Jižní anulární mód (SAM)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-nao",
@@ -881,7 +912,10 @@
     "Záporná NAO: blokování, studené vpády ze severovýchodu, mrazivé zimy.",
     "Je jedním z hlavních vysvětlení, proč se české zimy rok od roku tolik liší."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/North_atlantic_oscillation-ortega2015-en.svg?width=960",
+   "img_alt": "Severoatlantická oscilace (NAO)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-sklenikovy-efekt",
@@ -899,9 +933,9 @@
     "Klimatická citlivost (oteplení při 2× CO₂) je podle IPCC AR6 pravděpodobně 2,5–4 °C, nejlepší odhad 3 °C."
    ],
    "note": "",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Diagram_showing_the_Earth%27s_energy_budget%2C_which_includes_the_greenhouse_effect_%28NASA%29.png",
-   "img_alt": "Energetická bilance Země a skleníkový efekt",
-   "img_credit": "NASA / Wikimedia Commons"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Greenhouse_Effect-cs.svg?width=960",
+   "img_alt": "Skleníkový efekt a radiační působení",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-polarni-zesileni",
@@ -919,8 +953,9 @@
     "Česko se otepluje zhruba dvakrát rychleji než globální průměr – pevnina se ohřívá rychleji než oceán."
    ],
    "note": "",
-   "img": "img/k/albedo.svg",
-   "img_alt": "Schéma: Polární zesílení oteplování"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/The_43-year_Arctic_amplification_ratio_in_observations_and_climate_models.webp?width=960",
+   "img_alt": "Polární zesílení oteplování",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-reanalyza",
@@ -937,7 +972,10 @@
     "Výhoda: data i tam, kde se neměří (oceány, Antarktida). Nevýhoda: v řídké síti stanic závisí hlavně na modelu.",
     "Tvoje měření z Nelsonu můžeš porovnat s ERA5 a ukázat, jak dobře reanalýza sedí na místní poměry."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_North_American_heat_wave_ERA5-Land_reanalysis_maximum_temperature_map.png?width=960",
+   "img_alt": "Reanalýza (ERA5)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-spei",
@@ -972,8 +1010,9 @@
     "Měří se glaciologicky (ablační tyče, sněhové sondy), geodeticky (rozdíl DEM) nebo hydrologicky (odtok z povodí)."
    ],
    "note": "",
-   "img": "img/k/hmotova-bilance.svg",
-   "img_alt": "Schéma: Hmotová bilance ledovce"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Fig_1.2.10_Terminology_and_some_of_the_key_feedbacks-mountain_glacier_retreat.jpg?width=960",
+   "img_alt": "Hmotová bilance ledovce",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-ela",
@@ -991,8 +1030,9 @@
     "Stoupající ELA = ledovec ztrácí hmotu; na družicovém snímku z konce léta ji můžeš zmapovat."
    ],
    "note": "",
-   "img": "img/k/hmotova-bilance.svg",
-   "img_alt": "Schéma: Výška rovnovážné čáry (ELA)"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MassBalanceIceSheetVsValley.png?width=960",
+   "img_alt": "Výška rovnovážné čáry (ELA)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-firn",
@@ -1009,9 +1049,7 @@
     "V teplých přímořských podmínkách (tání a znovuzamrzání) proběhne přeměna za roky, ve vnitrozemí Antarktidy za stovky let.",
     "Hustotu firnu potřebuješ k přepočtu změny výšky ledovce na změnu hmoty."
    ],
-   "note": "",
-   "img": "img/k/firn.svg",
-   "img_alt": "Schéma: Od sněhu k ledovcovému ledu"
+   "note": ""
   },
   {
    "id": "k-tok-ledovce",
@@ -1029,8 +1067,9 @@
     "Tloušťka a sklon určují smykové napětí na bázi; dvojnásobná tloušťka → zhruba 16× rychlejší deformace."
    ],
    "note": "",
-   "img": "img/k/tok-ledovce.svg",
-   "img_alt": "Schéma: Jak ledovec teče"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctic_Peninsula_ice_flow_ESA360217.jpg?width=960",
+   "img_alt": "Jak ledovec teče",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-teplotni-rezim",
@@ -1064,7 +1103,10 @@
     "Ledovec na podloží svažujícím se do vnitrozemí (retrográdní) může ustupovat nestabilně (MISI).",
     "Čela ledovců v zátokách Nelsonova a Ostrova krále Jiřího mapuješ z družic (Sentinel-2, Landsat) jako linii voda–led."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubbard_Glacier_calving_Alaska._%2812027161386%29.jpg?width=960",
+   "img_alt": "Telení a ledovce končící v moři",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-surge",
@@ -1081,7 +1123,10 @@
     "Znaky: zvlněné mediánní morény, náhlý postup čela, silně rozpukaný povrch.",
     "Na Ostrově Jamese Rosse (stanice MU) se surge zkoumá z družicových rychlostí a DEM."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaspina_Glacier%2C_Alaska_%2822800052331%29.jpg?width=960",
+   "img_alt": "Surge (pulzující ledovec)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-self-ledovec",
@@ -1099,8 +1144,9 @@
     "Pevninský led (ledovce, ledové štíty) hladinu moře zvedá, když jeho hmota ubývá."
    ],
    "note": "",
-   "img": "img/k/self-ledovec.svg",
-   "img_alt": "Schéma: Mořský led × šelfový ledovec × ledovec"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctic_shelf_ice_hg.png?width=960",
+   "img_alt": "Mořský led × šelfový ledovec × ledovec",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-degree-day",
@@ -1117,9 +1163,7 @@
     "Jednoduchý, potřebuje jen teplotu – proto se hodí k propojení tvé meteostanice s táním ledovce.",
     "Slabina: ignoruje radiaci a vítr; přesnější je model energetické bilance."
    ],
-   "note": "",
-   "img": "img/k/energeticka-bilance.svg",
-   "img_alt": "Schéma: Model stupňodnů"
+   "note": ""
   },
   {
    "id": "k-permafrost",
@@ -1137,8 +1181,9 @@
     "MU (Hrbáček, Láska) monitoruje aktivní vrstvu na Ostrově Jamese Rosse – metodika teplotních čidel v profilech."
    ],
    "note": "",
-   "img": "img/k/permafrost.svg",
-   "img_alt": "Schéma: Permafrost a aktivní vrstva"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vertical_Temperature_Profile_in_Permafrost_%28English_Text%29.jpg?width=960",
+   "img_alt": "Permafrost a aktivní vrstva",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-hydrologie-ledovce",
@@ -1155,9 +1200,7 @@
     "Subglaciální: na bázi – distribuovaný (pomalý, vysoký tlak vody) nebo kanalizovaný (rychlé kanály, nízký tlak).",
     "Během léta se systém mění z distribuovaného na kanalizovaný → odtok reaguje na tání rychleji."
    ],
-   "note": "",
-   "img": "img/k/hydrologie-ledovce.svg",
-   "img_alt": "Schéma: Odvodnění ledovce"
+   "note": ""
   },
   {
    "id": "k-denni-chod-odtoku",
@@ -1174,9 +1217,7 @@
     "Hysterezní smyčky (průtok × vodivost nebo × plaveniny) ukazují, odkud voda přichází.",
     "Na Ostrově Jamese Rosse (Kavan et al.) denní chod silně koreloval s teplotou vzduchu i půdy – stejný návrh měření se hodí na Nelson."
    ],
-   "note": "",
-   "img": "img/k/denni-chod-odtoku.svg",
-   "img_alt": "Schéma: Denní chod odtoku z ledovce"
+   "note": ""
   },
   {
    "id": "k-vodivost",
@@ -1193,7 +1234,10 @@
     "Při vysokém průtoku vodivost klesá (ředění) – míchací model dvou složek odhadne podíl každé.",
     "Vodivost vždy přepočítej na 25 °C (EC25), jinak ovlivní měření teplota vody."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical_conductivity_meter.jpg?width=960",
+   "img_alt": "Elektrická vodivost jako stopovač",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-mereni-prutoku",
@@ -1210,9 +1254,7 @@
     "Měrná křivka: opakovaná měření Q proti vodní hladině → pak stačí kontinuálně logovat hladinu (tlakové čidlo).",
     "U ledovcových toků se koryto mění – měrnou křivku průběžně ověřuj."
    ],
-   "note": "",
-   "img": "img/k/mereni-prutoku.svg",
-   "img_alt": "Schéma: Měření průtoku v toku"
+   "note": ""
   },
   {
    "id": "k-meteostanice",
@@ -1229,7 +1271,10 @@
     "Záznam typicky každých 10–60 min; ukládej i napětí baterie a teplotu loggeru.",
     "Na ledovci: čidla se s táním „zvedají“ nad povrch – měř a zapisuj aktuální výšku nad povrchem."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Weather_observations_in_Antarctica.jpg?width=960",
+   "img_alt": "Standardy automatické meteostanice",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-dpz-cela",
@@ -1246,7 +1291,10 @@
     "Změnu měříš metodou boxu (plocha mezi čárami / šířka boxu) nebo podél transektů.",
     "Mraky jsou na Jižních Shetlandách častý problém → kombinuj s radarovým Sentinel-1."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-37_Upsala_Glacier_Retreat_and_Patagonia_Icefield.jpg?width=960",
+   "img_alt": "Mapování čel ledovců z družic",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "p-muni-expedice-2026",
@@ -1410,7 +1458,10 @@
     "S oteplováním počet i plocha ledovcových jezer celosvětově rostou; riziko se týká hlavně Himálaje, And a Alp.",
     "V terénu: u proglaciálních jezer a toků sleduj náhlé změny hladiny, zákalu a vodivosti – odtok z jezera tlumí denní chod průtoku."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacial_lakes%2C_Bhutan.jpg?width=960",
+   "img_alt": "Ledovcová jezera a povodně z jejich protržení (GLOF)",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-pocasi-podnebi",
@@ -1444,7 +1495,10 @@
     "Ozon O₃ se soustřeďuje ve stratosféře (asi 15–35 km) a pohlcuje UV záření – proto tam teplota s výškou roste.",
     "Aerosoly (prach, mořská sůl, sulfáty, saze) slouží jako kondenzační jádra pro vznik oblaků a ovlivňují radiační bilanci."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Atmosphere_gas_proportions.svg?width=960",
+   "img_alt": "Složení atmosféry",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-zmena-klimatu-cisla",
@@ -1462,7 +1516,10 @@
     "Arktida a Antarktický poloostrov se oteplují výrazně rychleji než průměr Země (polární zesílení).",
     "Pro Česko to znamená víc tropických dnů, méně sněhu v nížinách, delší vegetační období a vyšší výpar – a tím častější sucho i při podobném úhrnu srážek."
    ],
-   "note": ""
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/WMO_Global_average_temperature_anomaly_1850_2016.png?width=960",
+   "img_alt": "Změna klimatu v číslech",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-bazalni-tani-selfu",
@@ -1481,8 +1538,9 @@
     "Lehčí, sladká tavná voda pak stoupá podél spodní strany šelfu a vytváří proudovou ‚ledovou pumpu‘."
    ],
    "note": "",
-   "img": "img/k/self-ledovec.svg",
-   "img_alt": "Schéma: Tání šelfových ledovců zespodu"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier-ice_shelf_interactions.svg?width=960",
+   "img_alt": "Tání šelfových ledovců zespodu",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-rosny-bod",
@@ -1501,9 +1559,9 @@
     "Klesne-li v noci teplota k rosnému bodu, vzniká rosa nebo radiační mlha; pod 0 °C je to jinovatka."
    ],
    "note": "",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dewpoint-RH.svg/960px-Dewpoint-RH.svg.png",
-   "img_alt": "Rosný bod v závislosti na teplotě a relativní vlhkosti",
-   "img_credit": "Wikimedia Commons, Dewpoint-RH.svg"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dewpoint-RH.svg?width=960",
+   "img_alt": "Rosný bod",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "k-stabilita-atmosfery",
@@ -1521,9 +1579,7 @@
     "Inverze (teplota s výškou roste) je velmi stabilní vrstva: brání promíchávání, drží smog a nízkou oblačnost v kotlinách.",
     "Měří se radiosondami a vyjadřuje indexy jako CAPE (energie pro výstupné proudy) nebo Lifted Index."
    ],
-   "note": "",
-   "img": "img/k/stabilita-atmosfery.svg",
-   "img_alt": "Schéma: Stabilita atmosféry"
+   "note": ""
   },
   {
    "id": "k-albedo",
@@ -1542,8 +1598,9 @@
     "Albedo se měří albedometrem (dva pyranometry nahoru a dolů) nebo z družic (MODIS, Sentinel-2) – dobrý doplněk tvé meteostanice na ledovci."
    ],
    "note": "",
-   "img": "img/k/albedo.svg",
-   "img_alt": "Schéma: Albedo a jeho zpětná vazba"
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Albedo-e_hg.svg?width=960",
+   "img_alt": "Albedo a jeho zpětná vazba",
+   "img_credit": "Wikimedia Commons"
   },
   {
    "id": "p-carp-nedelcev-2025",
