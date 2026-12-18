@@ -75,6 +75,7 @@ main{max-width:none}
 .empty{position:fixed;inset:0;display:grid;place-items:center}
 footer{display:none}
 .orig{font-size:13px;line-height:1.35;color:var(--mut);margin-top:4px;font-style:italic}
+.pts{margin:8px 0 0;padding-left:20px}.pts li{margin:0 0 8px;font-size:16px;line-height:1.45}.k-studium h3{font-size:24px}
 </style>
 </head>
 <body>
@@ -107,7 +108,7 @@ const card=([it,kind])=>{
   const media=emb?`<div class="frame${it.reel?' reel':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
     :it.img?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'');
-  return `<article class="it ${k}${it.reel&&emb?' rl':''}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a></h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}<p>${esc(it.note)}</p></div></article>`;
+  return `<article class="it ${k}${it.reel&&emb?' rl':''}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3>${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a>`:esc(it.title_cs||it.title)}</h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}${it.pts?`<ul class="pts">${it.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${it.note?`<p>${esc(it.note)}</p>`:''}</div></article>`;
 };
 let seenIds=new Set();try{seenIds=new Set(JSON.parse(localStorage.getItem('pf-seenids')||'[]'))}catch(e){}
 const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...seenIds].slice(-3000)))}catch(e){}};
@@ -145,7 +146,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797600947';
+const VER='1797601123';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());

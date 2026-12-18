@@ -571,89 +571,6 @@
    "note": "Vznik ledovcových jezer a rizika jejich protržení (GLOF)."
   },
   {
-   "id": "s-nsidc-glaciers",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Glaciers – úvod do ledovců a ledových štítů",
-   "authors": "National Snow and Ice Data Center",
-   "venue": "NSIDC Learn",
-   "url": "https://nsidc.org/learn/parts-cryosphere/glaciers",
-   "note": "Srozumitelný úvod: co je ledovec a ledový štít, jak vznikají a kde jsou."
-  },
-  {
-   "id": "s-noaa-jetstream",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "JetStream – online škola počasí",
-   "authors": "NOAA / National Weather Service",
-   "venue": "NOAA JetStream",
-   "url": "https://www.noaa.gov/jetstream",
-   "note": "Kompletní volně dostupný kurz meteorologie: atmosféra, oblaka, fronty, bouřky, předpověď – od základů.",
-   "img": "https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2021-11/213011-tornadoes.png",
-   "img_alt": "JetStream – online škola počasí",
-   "img_credit": "NOAA JetStream"
-  },
-  {
-   "id": "s-ecmwf-elearning",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "ECMWF eLearning – kurzy o předpovědi, klimatu a datech",
-   "authors": "ECMWF",
-   "venue": "ECMWF eLearning",
-   "url": "https://learning.ecmwf.int/",
-   "note": "Online kurzy přímo od Evropského centra pro střednědobé předpovědi – numerické modely, ansámbly, data ERA5."
-  },
-  {
-   "id": "s-eumetrain",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "EUMeTrain – družicová meteorologie",
-   "authors": "EUMETSAT a partneři",
-   "venue": "EUMeTrain",
-   "url": "https://www.eumetrain.org/",
-   "note": "Tutoriály a případové studie, jak číst družicové snímky a poznat oblačné systémy."
-  },
-  {
-   "id": "s-cmes-slovnik",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Meteorologický slovník výkladový a terminologický",
-   "authors": "Česká meteorologická společnost",
-   "venue": "eMS – slovnik.cmes.cz",
-   "url": "https://slovnik.cmes.cz/",
-   "note": "Oficiální česká meteorologická terminologie – ideální k učení odborných pojmů česky."
-  },
-  {
-   "id": "s-ipcc-ar6-wg1",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "IPCC AR6 WG1 – Fyzikální základy změny klimatu",
-   "authors": "IPCC",
-   "venue": "IPCC Sixth Assessment Report",
-   "url": "https://www.ipcc.ch/report/ar6/wg1/",
-   "note": "Hlavní vědecká syntéza o klimatu; začni Summary for Policymakers a kapitolou 9 (oceán, kryosféra, hladina moří)."
-  },
-  {
-   "id": "s-metoffice-learn",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Met Office – Learn about weather",
-   "authors": "Met Office",
-   "venue": "metoffice.gov.uk",
-   "url": "https://www.metoffice.gov.uk/weather/learn-about",
-   "note": "Výkladové stránky o počasí a klimatu: oblaka, fronty, tlak, jet stream, klimatická změna."
-  },
-  {
-   "id": "s-muni-z0076",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Meteorologie a klimatologie (Z0076) – základní kurz fyzické geografie na MU",
-   "authors": "J. Řehoř, K. Láska – Geografický ústav PřF MU",
-   "venue": "IS MUNI, sylabus předmětu",
-   "url": "https://is.muni.cz/predmet/sci/Z0076",
-   "note": "Hlavní meteo/klima předmět fyzické geografie na MU: atmosféra, radiační bilance, voda v atmosféře, tlak, cirkulace, numerické modely, klima Země a IPCC. Povinná literatura: Bednář – Meteorologie."
-  },
-  {
    "id": "s-muni-z0076-p1",
    "added": "2026-12-18",
    "topic": "studium",
@@ -662,56 +579,6 @@
    "venue": "IS MUNI, studijní materiály (PDF)",
    "url": "https://is.muni.cz/el/sci/podzim2018/Z0076/um/met_prednaska_01.pdf?lang=cs",
    "note": "Veřejně dostupná první přednáška kurzu: meteorologie a klimatologie jako obory, historie (Bjerknes, Köppen), klimatický systém."
-  },
-  {
-   "id": "s-muni-z0075",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Měřicí technika v meteorologii a klimatologii (Z0075)",
-   "authors": "K. Láska – Geografický ústav PřF MU",
-   "venue": "IS MUNI, sylabus předmětu",
-   "url": "https://is.muni.cz/predmet/sci/Z0075",
-   "note": "Navazující magisterský předmět o meteorologických stanicích, čidlech a interpretaci měření – přímo k tvé meteostanici a měření na Nelsonu."
-  },
-  {
-   "id": "s-muni-z8076",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Metody FG 1 – klimatologie, meteorologie, hydrologie (Z8076)",
-   "authors": "P. Dobrovolný – Geografický ústav PřF MU",
-   "venue": "IS MUNI, sylabus předmětu",
-   "url": "https://is.muni.cz/predmet/sci/Z8076",
-   "note": "Magisterský předmět fyzické geografie: přízemní vrstva atmosféry, přístroje (balóny, UAV, ceilometr), hydrologické modely – metody, které budeš v magistru používat."
-  },
-  {
-   "id": "s-muni-z0103",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Regionální klimatologie (Z0103)",
-   "authors": "K. Láska – Geografický ústav PřF MU",
-   "venue": "IS MUNI, sylabus předmětu",
-   "url": "https://is.muni.cz/predmet/sci/Z0103",
-   "note": "Geografické a sezónní rozdíly klimatu podle přítoku sluneční energie a jejího transportu atmosférou a oceánem."
-  },
-  {
-   "id": "s-bednar-meteorologie",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Jan Bednář: Meteorologie (Portál, 2003)",
-   "authors": "Jan Bednář",
-   "venue": "Učebnice – povinná literatura Z0076 na MU",
-   "url": "https://is.muni.cz/predmet/sci/Z0076",
-   "note": "Česká učebnice meteorologie, kterou MU uvádí jako povinnou literaturu – dobrý start ještě před nástupem do magistra."
-  },
-  {
-   "id": "s-barry-chorley",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Barry & Chorley: Atmosphere, Weather and Climate",
-   "authors": "Roger G. Barry, Richard J. Chorley",
-   "venue": "Učebnice – literatura Z0076 na MU",
-   "url": "https://is.muni.cz/course/sci/autumn2005/Z0076",
-   "note": "Klasická anglická učebnice klimatologie pro geografy, kterou MU uvádí v literatuře kurzu."
   },
   {
    "id": "s-vysoudil-skripta",
@@ -744,15 +611,684 @@
    "note": "Tavná voda proniká ledovcem k bázi, teče pod ním do moře a vystupující plume taje čelo ledovce zespodu."
   },
   {
-   "id": "s-natgeo-climate101-glaciers",
+   "id": "k-atmosfera-vrstvy",
    "added": "2026-12-18",
    "topic": "studium",
-   "title": "Climate 101: Glaciers",
-   "authors": "National Geographic Education",
-   "venue": "National Geographic",
-   "url": "https://education.nationalgeographic.org/resource/climate-101-glaciers/",
-   "note": "Srozumitelný úvod do ledovců a jejich citlivosti na změnu klimatu.",
-   "title_cs": "Klima 101: Ledovce"
+   "title": "Atmospheric layers",
+   "title_cs": "Vertikální členění atmosféry",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Troposféra: do ~8 km nad póly a ~16–18 km nad rovníkem; teplota klesá s výškou v průměru o 6,5 °C/km; odehrává se v ní počasí.",
+    "Tropopauza odděluje troposféru od stratosféry, kde teplota roste díky pohlcování UV záření ozonem.",
+    "Mezosféra (~50–85 km) – teplota opět klesá; termosféra – teplota roste, polární záře.",
+    "Proč na tom záleží: výška tropopauzy omezuje vertikální vývoj bouřkových oblaků (kovadlina)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-radiacni-bilance",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Surface radiation balance",
+   "title_cs": "Radiační bilance zemského povrchu",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Q* = (K↓ − K↑) + (L↓ − L↑): krátkovlnné záření Slunce minus odražené + dlouhovlnné záření atmosféry minus vyzařování povrchu.",
+    "Albedo α = K↑/K↓. Čerstvý sníh 0,8–0,9, firn ~0,5–0,6, ledovcový led 0,3–0,5, moře ~0,06, tráva ~0,2.",
+    "Kladná bilance (den, léto) ohřívá povrch; záporná (noc, polární zima) ho ochlazuje.",
+    "Na ledovci rozhoduje albedo: když sníh odtaje a obnaží tmavší led, pohltí se víc energie a tání se zrychlí (albedová zpětná vazba)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-energeticka-bilance",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Surface energy balance",
+   "title_cs": "Energetická bilance povrchu",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Q* = H + LE + G (+ M na tajícím povrchu): čistá radiace se rozdělí na turbulentní tok citelného tepla H, latentního tepla LE, tok do půdy/ledu G a energii na tání M.",
+    "Bowenův poměr β = H/LE: v suché krajině vysoký, nad vodou a vlhkou půdou nízký.",
+    "Na ledovci: když je povrch na 0 °C, přebytek energie jde do tání M; 334 kJ roztaví 1 kg ledu.",
+    "Föhn nebo teplá advekce zvýší H a tání i bez slunce."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-adiabaticky-gradient",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Adiabatic lapse rate",
+   "title_cs": "Adiabatický teplotní gradient",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Suchoadiabatický: nenasycený vzduch se při výstupu ochlazuje o ~9,8 °C/km (prakticky 1 °C/100 m).",
+    "Vlhkoadiabatický: nasycený vzduch se ochlazuje pomaleji, ~4–7 °C/km, protože kondenzace uvolňuje latentní teplo.",
+    "Skutečný (environmentální) gradient je v průměru ~6,5 °C/km.",
+    "Stabilita: je-li skutečný gradient větší než adiabatický, vzduch je instabilní a stoupá dál (konvekce, bouřky)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-inverze",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Temperature inversion",
+   "title_cs": "Teplotní inverze",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Teplota s výškou roste místo aby klesala → velmi stabilní vrstva, brání promíchávání.",
+    "Radiační inverze: jasná klidná noc, povrch vyzařuje a chladne (typicky v údolích a kotlinách).",
+    "Subsidenční inverze: sestupný vzduch v tlakové výši se adiabaticky otepluje.",
+    "Důsledky: smog a mlhy v kotlinách v zimě; nad antarktickým ledovým štítem je silná přízemní inverze téměř trvale."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-vlhkost",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Humidity and dew point",
+   "title_cs": "Vlhkost vzduchu a rosný bod",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Relativní vlhkost = skutečný tlak vodní páry / tlak nasycené páry při dané teplotě (%).",
+    "Rosný bod = teplota, na kterou musí vzduch vychladnout, aby se nasytil (RH 100 %).",
+    "Nasycený tlak páry roste s teplotou exponenciálně (Clausius–Clapeyron): ~7 % na 1 °C.",
+    "Proto teplejší atmosféra unese víc vody a přívalové srážky s oteplením sílí."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-oblaka",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Cloud genera",
+   "title_cs": "Druhy oblaků",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Vysoká (nad ~6 km): cirrus, cirrocumulus, cirrostratus – z ledových krystalků.",
+    "Střední: altocumulus, altostratus. Nízká: stratocumulus, stratus, nimbostratus (trvalý déšť).",
+    "S vertikálním vývojem: cumulus a cumulonimbus (bouřky, kroupy, kovadlina u tropopauzy).",
+    "Postup cirrus → cirrostratus → altostratus → nimbostratus typicky ohlašuje teplou frontu."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-bergeron",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Bergeron–Findeisen process",
+   "title_cs": "Vznik srážek: Bergeronův–Findeisenův proces",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Ve smíšených oblacích (0 až −40 °C) je nad ledem nižší tlak nasycené páry než nad vodou.",
+    "Ledové krystalky proto rostou na úkor přechlazených kapek, ztěžknou a padají (sníh, po roztátí déšť).",
+    "V teplých oblacích (tropy) převládá koalescence – srážení a splývání kapek.",
+    "Většina srážek ve středních šířkách vzniká přes ledovou fázi."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-tlak-vitr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Pressure and geostrophic wind",
+   "title_cs": "Tlak vzduchu a geostrofický vítr",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Vzduch je tlačen z vyššího tlaku k nižšímu silou tlakového gradientu.",
+    "Coriolisova síla ho stáčí – na severní polokouli doprava, na jižní doleva.",
+    "Ve výšce nastane rovnováha → geostrofický vítr vane podél izobar; u země ho tření stáčí k nízkému tlaku.",
+    "Na jižní polokouli (Antarktida) se cyklony otáčejí po směru hodinových ručiček."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-vzduchove-hmoty",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Air masses",
+   "title_cs": "Vzduchové hmoty",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Velká masa vzduchu s podobnou teplotou a vlhkostí, získanou nad zdrojovou oblastí.",
+    "Arktický (A), polární (P), tropický (T), ekvatoriální (E); mořský (m) nebo pevninský (c).",
+    "Do Česka nejčastěji proudí mořský polární vzduch od Atlantiku (mírné zimy, vlhká léta).",
+    "Pevninský tropický vzduch přináší vlny veder, pevninský arktický silné mrazy."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-fronty",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Weather fronts",
+   "title_cs": "Atmosférické fronty",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Studená fronta: studený vzduch se podsouvá pod teplý → rychlý výstup, kupovitá oblaka, přeháňky a bouřky, pak vyjasnění a ochlazení.",
+    "Teplá fronta: teplý vzduch klouže po studeném → vrstevnatá oblačnost, dlouhý trvalý déšť.",
+    "Okluzní fronta: studená fronta dožene teplou, teplý sektor je vytlačen vzhůru.",
+    "Přechod fronty poznáš na stanici podle skoku teploty, otočení větru a změny tlakové tendence."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-cyklona",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Extratropical cyclone",
+   "title_cs": "Mimotropická cyklona (tlaková níže)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Vzniká na polární frontě; má teplý a studený sektor a frontální systém.",
+    "Vývoj: vlna na frontě → zralá cyklona → okluze → rozpad (norská škola, Bjerknes).",
+    "Ve výšce je spojená s tryskovým prouděním, které ji „vysává“ a prohlubuje.",
+    "Kolem Antarktidy je pás velmi častých hlubokých níží (Amundsenova níže), které řídí počasí na Jižních Shetlandách."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-vseobecna-cirkulace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "General circulation",
+   "title_cs": "Všeobecná cirkulace atmosféry",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Tři buňky na polokouli: Hadleyova (0–30°), Ferrelova (30–60°), polární (60–90°).",
+    "Pasáty u rovníku, západní větry ve středních šířkách, východní větry u pólů.",
+    "Subtropické tlakové výše (~30°) – pouště; subpolární níže (~60°) – deštivé a větrné.",
+    "Jižní oceán kolem 50–60° j. š. má nejsilnější západní větry na Zemi („řvoucí čtyřicítky, zuřivé padesátky“)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-jet-stream",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Jet stream",
+   "title_cs": "Tryskové proudění",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Úzký pás velmi silného větru (často 150–300 km/h) těsně pod tropopauzou.",
+    "Polární jet leží nad ostrým teplotním rozhraním mezi polárním a tropickým vzduchem.",
+    "Meandry (Rossbyho vlny) určují, kde jsou níže a výše; zablokované vlny = dlouhá vedra nebo deště.",
+    "Na jižní polokouli je jet zonálnější a silnější, souvisí s módem SAM."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-fohn",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Foehn wind",
+   "title_cs": "Föhn (fén)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Teplý suchý padavý vítr na závětrné straně hor.",
+    "Na návětří vzduch stoupá, ochlazuje se vlhkoadiabaticky a vyprší; v závětří klesá a otepluje se suchoadiabaticky (~1 °C/100 m).",
+    "Výsledek: v závětří tepleji a sušeji než ve stejné výšce na návětří.",
+    "Na Antarktickém poloostrově föhn způsobuje náhlá oteplení a tání šelfových ledovců (Larsen)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-katabaticky-vitr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Katabatic wind",
+   "title_cs": "Katabatický vítr",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Studený hustý vzduch stéká po svahu dolů vlivem gravitace.",
+    "Nad Antarktidou vzniká ochlazením vzduchu nad ledovým štítem a stéká k pobřeží.",
+    "Může dosahovat orkánové síly (Commonwealth Bay – jedno z největrnějších míst Země).",
+    "Na ledovcích i v malém měřítku: ráno vítr od ledovce dolů údolím – na meteostanici u čela ledovce to uvidíš."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-koppen",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Köppen climate classification",
+   "title_cs": "Köppenova klasifikace klimatu",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Pět hlavních skupin podle teploty a srážek: A tropické, B suché, C mírné, D boreální (kontinentální), E polární.",
+    "ET = tundra (nejteplejší měsíc 0–10 °C), EF = mrazové (nejteplejší měsíc pod 0 °C).",
+    "Česko leží většinou v Cfb/Dfb (mírně teplé až chladné, bez suchého období).",
+    "Jižní Shetlandy (Nelsonův ostrov) mají klima ET – mořské polární, s teplotou léta lehce nad nulou."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-enso",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "El Niño–Southern Oscillation",
+   "title_cs": "El Niño a La Niña (ENSO)",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Kolísání teploty povrchu Tichého oceánu a atmosférické cirkulace v rovníkovém Pacifiku.",
+    "El Niño: oslabené pasáty, teplá voda se šíří na východ → globálně tepleji, sucho v Austrálii, deště v Peru.",
+    "La Niña: opak, chladnější východní Pacifik.",
+    "Přes atmosférické vlny ovlivňuje i Antarktidu – mění polohu Amundsenovy níže a tím teploty na poloostrově."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-sam",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Southern Annular Mode",
+   "title_cs": "Jižní anulární mód (SAM)",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Hlavní mód proměnlivosti cirkulace jižní polokoule: rozdíl tlaku mezi středními šířkami a Antarktidou.",
+    "Kladný SAM: silnější a jižněji posunuté západní větry kolem Antarktidy.",
+    "Na severu Antarktického poloostrova kladný SAM znamená víc teplého vzduchu přes hory a víc föhnu na východní straně.",
+    "Dlouhodobý trend ke kladnému SAM souvisí s ozonovou dírou a skleníkovými plyny."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-nao",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "North Atlantic Oscillation",
+   "title_cs": "Severoatlantická oscilace (NAO)",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Rozdíl tlaku mezi islandskou níží a azorskou výší.",
+    "Kladná NAO v zimě: silné západní proudění → mírné a vlhké zimy ve střední Evropě.",
+    "Záporná NAO: blokování, studené vpády ze severovýchodu, mrazivé zimy.",
+    "Je jedním z hlavních vysvětlení, proč se české zimy rok od roku tolik liší."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-sklenikovy-efekt",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Greenhouse effect and radiative forcing",
+   "title_cs": "Skleníkový efekt a radiační působení",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Plyny jako CO₂, H₂O, CH₄ propouštějí sluneční záření, ale pohlcují dlouhovlnné záření Země a vyzařují ho zpět.",
+    "Bez nich by průměrná teplota Země byla asi −18 °C místo ~+15 °C.",
+    "Radiační působení (W/m²) měří změnu energetické bilance; zdvojnásobení CO₂ ≈ +3,7 W/m².",
+    "Klimatická citlivost (oteplení při 2× CO₂) je podle IPCC AR6 pravděpodobně 2,5–4 °C, nejlepší odhad 3 °C."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-polarni-zesileni",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Polar amplification",
+   "title_cs": "Polární zesílení oteplování",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Arktida se otepluje zhruba 3–4× rychleji než průměr Země.",
+    "Hlavní příčiny: úbytek sněhu a mořského ledu (albedová zpětná vazba), zpětná vazba teplotního gradientu, transport tepla.",
+    "Antarktida jako celek reaguje pomaleji (izolace oceánem a cirkulací), ale Antarktický poloostrov patří k rychle se oteplujícím oblastem.",
+    "Česko se otepluje zhruba dvakrát rychleji než globální průměr – pevnina se ohřívá rychleji než oceán."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-reanalyza",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Reanalysis",
+   "title_cs": "Reanalýza (ERA5)",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "Kombinace historických měření a numerického modelu → konzistentní 3D obraz atmosféry pro každou hodinu.",
+    "ERA5 (ECMWF/Copernicus): od roku 1940, rozlišení ~31 km, hodinová data.",
+    "Výhoda: data i tam, kde se neměří (oceány, Antarktida). Nevýhoda: v řídké síti stanic závisí hlavně na modelu.",
+    "Tvoje měření z Nelsonu můžeš porovnat s ERA5 a ukázat, jak dobře reanalýza sedí na místní poměry."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-spei",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Drought indices SPI and SPEI",
+   "title_cs": "Indexy sucha SPI a SPEI",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie a klimatický systém",
+   "url": "",
+   "pts": [
+    "SPI (standardizovaný srážkový index) porovnává srážky za období s dlouhodobým rozdělením; −1 až −1,5 mírné, pod −2 extrémní sucho.",
+    "SPEI navíc započítává výpar (srážky − potenciální evapotranspirace), takže zachytí vliv oteplení.",
+    "Počítá se pro různé délky (1, 3, 6, 12 měsíců) – krátké pro zemědělské, dlouhé pro hydrologické sucho.",
+    "CzechGlobe/InterSucho používá navíc modelovanou vlhkost půdy do hloubky 1 m."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-hmotova-bilance",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacier mass balance",
+   "title_cs": "Hmotová bilance ledovce",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Bilance = akumulace (sníh, převátý sníh, námraza) − ablace (tání, sublimace, telení).",
+    "Udává se v m vodního ekvivalentu (m w.e.) za rok na celou plochu ledovce.",
+    "Akumulační zóna nahoře (zisk), ablační zóna dole (ztráta).",
+    "Měří se glaciologicky (ablační tyče, sněhové sondy), geodeticky (rozdíl DEM) nebo hydrologicky (odtok z povodí)."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-ela",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Equilibrium line altitude",
+   "title_cs": "Výška rovnovážné čáry (ELA)",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Výška, kde je roční bilance přesně nulová – hranice mezi akumulační a ablační zónou.",
+    "Na konci léta ji přibližně ukazuje sněžná čára (hranice sněhu a obnaženého ledu).",
+    "AAR (accumulation area ratio) = podíl akumulační zóny; u ledovce v rovnováze typicky ~0,55–0,65.",
+    "Stoupající ELA = ledovec ztrácí hmotu; na družicovém snímku z konce léta ji můžeš zmapovat."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-firn",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Snow to firn to ice",
+   "title_cs": "Od sněhu k ledovcovému ledu",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Čerstvý sníh ~50–200 kg/m³ → firn (sníh, který přečkal léto) ~400–830 kg/m³ → led ~830–917 kg/m³.",
+    "Při ~830 kg/m³ se uzavřou póry; bubliny vzduchu pak uchovávají vzorky staré atmosféry (ledová jádra).",
+    "V teplých přímořských podmínkách (tání a znovuzamrzání) proběhne přeměna za roky, ve vnitrozemí Antarktidy za stovky let.",
+    "Hustotu firnu potřebuješ k přepočtu změny výšky ledovce na změnu hmoty."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-tok-ledovce",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacier flow",
+   "title_cs": "Jak ledovec teče",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Vnitřní deformace ledu (creep) podle Glenova zákona: rychlost deformace ~ napětí^n, n ≈ 3.",
+    "Bazální klouzání po podloží – hlavně když je na bázi voda (teplé ledovce).",
+    "Deformace měkkého podloží (sedimentů) pod ledovcem.",
+    "Tloušťka a sklon určují smykové napětí na bázi; dvojnásobná tloušťka → zhruba 16× rychlejší deformace."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-teplotni-rezim",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacier thermal regime",
+   "title_cs": "Teplotní režim ledovce",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Studený ledovec: celý pod bodem tání, přimrzlý k podloží, teče jen deformací, málo tavné vody uvnitř.",
+    "Teplý (temperovaný): led na bodu tání, voda na bázi, rychlé klouzání.",
+    "Polytermální: kombinace – studené okraje a povrch, teplé jádro (typické pro Svalbard i část Antarktidy).",
+    "Ledovce na Jižních Shetlandách jsou blízko bodu tání → citlivé na oteplení a tavná voda snadno odtéká."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-teleni",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Calving and marine-terminating glaciers",
+   "title_cs": "Telení a ledovce končící v moři",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Telení = odlamování ker z čela ledovce do vody.",
+    "Řízeno hloubkou vody u čela, trhlinami, táním čela teplou mořskou vodou a podemíláním.",
+    "Ledovec na podloží svažujícím se do vnitrozemí (retrográdní) může ustupovat nestabilně (MISI).",
+    "Čela ledovců v zátokách Nelsonova a Ostrova krále Jiřího mapuješ z družic (Sentinel-2, Landsat) jako linii voda–led."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-surge",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacier surge",
+   "title_cs": "Surge (pulzující ledovec)",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Krátké období (měsíce až roky) desetkrát až stokrát rychlejšího toku, pak dlouhá klidová fáze.",
+    "Spouští ho změna bazálního odvodnění nebo teplotního režimu, ne přímo klima.",
+    "Znaky: zvlněné mediánní morény, náhlý postup čela, silně rozpukaný povrch.",
+    "Na Ostrově Jamese Rosse (stanice MU) se surge zkoumá z družicových rychlostí a DEM."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-self-ledovec",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sea ice vs. ice shelf vs. glacier",
+   "title_cs": "Mořský led × šelfový ledovec × ledovec",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Mořský led vzniká zamrznutím mořské vody; tloušťka typicky 1–2 m; jeho tání nezvedá hladinu moře.",
+    "Šelfový ledovec = plovoucí pokračování pevninského ledu (stovky m); jeho tání hladinu téměř nezvedá, ale…",
+    "…šelf brzdí přítok ledu z pevniny (buttressing); po rozpadu šelfu (Larsen B 2002) se ledovce zrychlily několikanásobně.",
+    "Pevninský led (ledovce, ledové štíty) hladinu moře zvedá, když jeho hmota ubývá."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-degree-day",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Degree-day melt model",
+   "title_cs": "Model stupňodnů",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Tání M = DDF × Σ T⁺ (součet kladných průměrných denních teplot).",
+    "DDF (degree-day factor) pro sníh ~3–5 mm w.e./°C/den, pro led ~6–10 mm w.e./°C/den.",
+    "Jednoduchý, potřebuje jen teplotu – proto se hodí k propojení tvé meteostanice s táním ledovce.",
+    "Slabina: ignoruje radiaci a vítr; přesnější je model energetické bilance."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-permafrost",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Permafrost and active layer",
+   "title_cs": "Permafrost a aktivní vrstva",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "",
+   "pts": [
+    "Permafrost = půda nebo hornina trvale pod 0 °C nejméně 2 roky po sobě.",
+    "Aktivní vrstva = svrchní vrstva, která v létě rozmrzá a v zimě zamrzá (centimetry až metry).",
+    "Její mocnost závisí na teplotě vzduchu, sněhové pokrývce a vlhkosti půdy.",
+    "MU (Hrbáček, Láska) monitoruje aktivní vrstvu na Ostrově Jamese Rosse – metodika teplotních čidel v profilech."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-hydrologie-ledovce",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacier drainage system",
+   "title_cs": "Odvodnění ledovce",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Supraglaciální: potoky a jezírka na povrchu.",
+    "Englaciální: kanály a mlýny (moulins) uvnitř ledu.",
+    "Subglaciální: na bázi – distribuovaný (pomalý, vysoký tlak vody) nebo kanalizovaný (rychlé kanály, nízký tlak).",
+    "Během léta se systém mění z distribuovaného na kanalizovaný → odtok reaguje na tání rychleji."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-denni-chod-odtoku",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Diurnal discharge cycle",
+   "title_cs": "Denní chod odtoku z ledovce",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Průtok proglaciálního toku kopíruje tání se zpožděním několika hodin (maximum typicky odpoledne až večer).",
+    "Zpoždění se během léta zkracuje, jak se vyvíjí kanalizovaný odvodňovací systém.",
+    "Hysterezní smyčky (průtok × vodivost nebo × plaveniny) ukazují, odkud voda přichází.",
+    "Na Ostrově Jamese Rosse (Kavan et al.) denní chod silně koreloval s teplotou vzduchu i půdy – stejný návrh měření se hodí na Nelson."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-vodivost",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Electrical conductivity as tracer",
+   "title_cs": "Elektrická vodivost jako stopovač",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Vodivost (µS/cm) roste s množstvím rozpuštěných látek.",
+    "Čistá tavná voda z povrchu má nízkou vodivost; voda, která byla dlouho v kontaktu s podložím (subglaciální, podzemní), vysokou.",
+    "Při vysokém průtoku vodivost klesá (ředění) – míchací model dvou složek odhadne podíl každé.",
+    "Vodivost vždy přepočítej na 25 °C (EC25), jinak ovlivní měření teplota vody."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-mereni-prutoku",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Stream discharge measurement",
+   "title_cs": "Měření průtoku v toku",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Metoda rychlost–plocha: profil rozdělíš na svislice, v každé změříš hloubku a rychlost (vrtule, ADV/FlowTracker), Q = Σ v·A.",
+    "Ředicí metoda se solí: vliješ známé množství NaCl a měříš vodivost níže po toku; vhodné pro turbulentní ledovcové potoky.",
+    "Měrná křivka: opakovaná měření Q proti vodní hladině → pak stačí kontinuálně logovat hladinu (tlakové čidlo).",
+    "U ledovcových toků se koryto mění – měrnou křivku průběžně ověřuj."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-meteostanice",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Weather station standards",
+   "title_cs": "Standardy automatické meteostanice",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Teplota a vlhkost ve 2 m nad zemí v radiačním krytu (ventilovaném, jinak v létě přehřívání na slunci).",
+    "Vítr v 10 m (u terénních stanic často 2 m – vždy uveď výšku).",
+    "Záznam typicky každých 10–60 min; ukládej i napětí baterie a teplotu loggeru.",
+    "Na ledovci: čidla se s táním „zvedají“ nad povrch – měř a zapisuj aktuální výšku nad povrchem."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-dpz-cela",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Mapping glacier fronts from satellite",
+   "title_cs": "Mapování čel ledovců z družic",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie ledovců a terénní měření",
+   "url": "",
+   "pts": [
+    "Sentinel-2 (10 m, ~5 dní) a Landsat 8/9 (15–30 m, od 1972 archiv Landsat) – zdarma.",
+    "Čelo digitalizuješ jako linii led–voda nebo led–morény; NDSI/NDWI pomůžou oddělit sníh, led a vodu.",
+    "Změnu měříš metodou boxu (plocha mezi čárami / šířka boxu) nebo podél transektů.",
+    "Mraky jsou na Jižních Shetlandách častý problém → kombinuj s radarovým Sentinel-1."
+   ],
+   "note": ""
   }
  ],
  "jobs": [
