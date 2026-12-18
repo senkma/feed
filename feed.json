@@ -54,7 +54,7 @@
    "authors": "Dow, Maycock, Ross, Williams, Bracegirdle",
    "venue": "Weather and Climate Dynamics 7, 2026",
    "url": "https://wcd.copernicus.org/articles/7/2213/2026/",
-   "note": "Pět cirkulačních typů vedoucích k letním teplotním extrémům; všechny ženou na poloostrov severní proudění. Platí pro letní sezónu na Nelsonu i na Ostrově Jamese Rosse (Mendel).",
+   "note": "Pět cirkulačních typů vedoucích k letním teplotním extrémům; všechny ženou na poloostrov severní proudění.",
    "img": "img/a-dow-2026-wcd.jpg",
    "img_alt": "Mapy anomálie teploty a četnosti extrémů nad Antarktickým poloostrovem",
    "img_credit": "Dow et al. 2026, Weather Clim. Dynam., obr. 1, CC BY 4.0",
@@ -85,7 +85,7 @@
    "authors": "Jamanca-Flores, Castillo-Vergara, Loarte, Medina",
    "venue": "SCAR OSC 2026, Oslo (Zenodo)",
    "url": "https://zenodo.org/records/22923127",
-   "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope na Ostrově krále Jiřího – stejný postup jde použít pro sousední Nelsonův ostrov i pro ledovce na Svalbardu.",
+   "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope na Ostrově krále Jiřího – stejný postup jde použít pro sousední Nelsonův ostrov.",
    "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS.",
    "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023",
    "findings": "Ze 73 čel ledovců na Ostrově krále Jiřího bylo analyzováno 42 čel v kontaktu s mořem (15 končí přímo v moři, 27 smíšeně). Plocha těchto ledovců klesla z 914,25 km² (2016) na 873,73 km² (2023), tedy o 40,52 km² (4,43 %). Největší meziroční ústup byl v sezóně 2020–2021, asi 15,93 km².",
@@ -99,7 +99,7 @@
    "authors": "Park et al.",
    "venue": "Int. J. Applied Earth Observation and Geoinformation, 2026",
    "url": "https://www.sciencedirect.com/science/article/pii/S1569843225006764",
-   "note": "19 snímků za 66 let, 17 transektů podél čela. Ústup nelineární, kombinace atmosféry, oceánu a tvaru fjordu. Soused Nelsonu.",
+   "note": "19 snímků za 66 let, 17 transektů podél čela. Ústup nelineární, kombinace atmosféry, oceánu a tvaru fjordu.",
    "methods": "19 družicových a leteckých snímků z let 1956–2022, 17 transektů podél čela, terénní data a reanalýzy.",
    "findings": "Ústup je nelineární. Společně ho řídí oteplování atmosféry, teplo oceánu a tvar fjordu.",
    "title_cs": "Klimatické a geologické příčiny ústupu ledovců v zátoce Marian Cove (Ostrov krále Jiřího), 1956–2022",
@@ -113,7 +113,7 @@
    "authors": "Meredith et al.",
    "venue": "Phil. Trans. R. Soc. A, 2018",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5954464/",
-   "note": "Odtok z ledovce Fourcade do Potter Cove (Ostrov krále Jiřího) silně závisí na místní teplotě vzduchu. Starší práce, ale dobrý vzor pro propojení měření průtoku s meteostanicí – na Nelsonu, u Mendela i na Svalbardu.",
+   "note": "Odtok z ledovce Fourcade do Potter Cove silně závisí na místní teplotě vzduchu – dobrý vzor pro propojení měření průtoku s meteostanicí.",
    "methods": "Izotopové stopovače v mořské vodě během odtokové epizody.",
    "findings": "Odtok silně závisí na místní teplotě vzduchu. Tavná voda tvoří velmi tenkou vrstvu na hladině.",
    "title_cs": "Anatomie odtokové epizody ledovcové tavné vody v antarktické zátoce",
@@ -155,7 +155,7 @@
    "authors": "Bozkurt et al.",
    "venue": "JGR: Atmospheres, 2026",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD046802",
-   "note": "Rozbor bouří, které v lednu 2025 přerušily letní terénní kampaň na poloostrově: atmosférické řeky, cyklony, zesílení větru terénem, föhn. Užitečné pro plánování terénních sezón na Nelsonu i u Mendela.",
+   "note": "Rozbor bouří, které v lednu 2025 přerušily letní terénní kampaň na poloostrově: atmosférické řeky, cyklony, zesílení větru terénem, föhn.",
    "methods": "Rozbor dynamiky sledu bouří v lednu 2025 a jejich dlouhodobý kontext.",
    "findings": "Opakované atmosférické řeky a cyklony organizované tropicko-extratropickým působením. Terén zesiloval vítr a poslední bouře měla rysy föhnu.",
    "title_cs": "Atmosférické řeky a cyklony narušující terénní kampaň na Antarktickém poloostrově: dynamika, zesílení větru a dlouhodobý kontext",
@@ -200,7 +200,7 @@
    "authors": "Bernat, Berthier, Dehecq, Hugonnet et al.",
    "venue": "The Cryosphere 20, 3025–3049 (2026)",
    "url": "https://tc.copernicus.org/articles/20/3025/2026/",
-   "note": "Hmotová bilance poloostrova i okrajových ledovců z DEM. Užitečný rámec pro srovnání ledovců na Nelsonově ostrově.",
+   "note": "",
    "title_cs": "Změny hmoty ledového štítu Antarktického poloostrova a okrajových ledovců, 2007–2021",
    "findings": "Mezi lety 2007 a 2021 ztrácel ledový štít Antarktického poloostrova 28 ± 6 Gt ročně a okrajové ledovce dalších 14 ± 3 Gt ročně. Pro ledový štít je to 4–5× víc, než udával odhad IMBIE z družicové altimetrie (−5,2 ± 1,8 Gt/rok), a lépe to sedí s gravimetrií. Jemné rozlišení 30 m odhalí změny, které hrubší altimetrie (≥ 1 km) v hornatém terénu nevidí.",
    "date": "2026"
@@ -213,7 +213,7 @@
    "authors": "The Cryosphere 20, 4293–4311",
    "venue": "The Cryosphere, 2026",
    "url": "https://tc.copernicus.org/articles/20/4293/2026/",
-   "note": "Rychlost, změny výšky a polohy čel ledovců – identifikace surge na ostrově Jamese Rosse, kde má stanici MU.",
+   "note": "",
    "methods": "Rychlost povrchu ledovců, změny výšky a polohy čel.",
    "findings": "Na poloostrově byl dříve pozorován jen jeden surge. Studie hledá další a jejich vazbu na klima.",
    "title_cs": "Surge ledovců na Ostrově Jamese Rosse a jejich vztah ke klimatu",
@@ -244,7 +244,7 @@
    "authors": "Permafrost and Periglacial Processes 37",
    "venue": "Permafrost and Periglacial Processes, 2026",
    "url": "https://onlinelibrary.wiley.com/doi/10.1002/ppp.70046",
-   "note": "Datování kamenného ledovce na sousedním ostrově Livingston (36Cl, lichenometrie, Schmidtovo kladívko) – metody použitelné i na Nelsonu.",
+   "note": "",
    "methods": "Datování 36Cl u šesti balvanů, lichenometrie a Schmidtovo kladívko.",
    "findings": "Čelo se stabilizovalo nebo zpomalilo asi před 3–4 tisíci lety a pohyb se dál postupně zpomaluje.",
    "title_cs": "Multiproxy chronologie kamenného ledovce Hurd (Livingstonův ostrov, Jižní Shetlandy)",
@@ -504,7 +504,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122660",
    "methods": "Historické letecké snímky z roku 1989 a družicová data s vysokým rozlišením pro 203 ledovců (66–68° j. š.).",
    "findings": "V letech 1989–2020 dominovala ztráta hmoty na čelech ledovců.",
-   "note": "Metodika historických leteckých snímků – inspirace pro mapování čel na Nelsonu.",
+   "note": "",
    "title_cs": "Tři desetiletí změn ledovců na západě Antarktického poloostrova z historických leteckých a družicových snímků",
    "date": "2026"
   },
@@ -1446,7 +1446,7 @@
    "venue": "muni.cz – informace o projektu",
    "url": "https://www.muni.cz/en/research/projects/74388",
    "findings": "Mezi výstupy z roku 2026: „Atmospheric dynamics and thermal asymmetry in the Antarctic Peninsula region“ (Climate Dynamics) a studie o zesíleném tání sněhu na severu poloostrova v sezóně 2021/22 ze Sentinel-1 a měření in situ.",
-   "note": "Přehled aktuálních článků českého antarktického programu – výzkum u Mendela a na Nelsonu.",
+   "note": "",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1690,7 +1690,7 @@
    "url": "https://doi.org/10.1017/jog.2024.16",
    "methods": "Každoroční měření hmotové bilance (stakes) na Lookalike Glacier a Davies Dome od 2009 – třetí nejdelší řada na severu Antarktického poloostrova.",
    "findings": "Do 2014/15 byly ledovce zhruba v rovnováze, pak začaly ztrácet hmotu (−0,15 a −0,26 m w.e./rok). Čára rovnováhy vystoupala o 34–51 m. Letní teplota stoupla o 0,9 °C a teploty v sezóně tání jsou převážně nad nulou.",
-   "note": "Základní česká glaciologická řada z Antarktidy (Mendel); metodiku měření tyčemi lze přenést i na ledovce Nelsonova ostrova nebo Svalbardu.",
+   "note": "Nejdelší česká glaciologická řada z Antarktidy.",
    "date": "2024"
   },
   {
@@ -1718,7 +1718,7 @@
    "url": "https://doi.org/10.1002/qj.5052",
    "methods": "Staniční data, ERA5, Polar WRF (až 1 km) a model energetické bilance COSIPY pro leden a červenec 2013.",
    "findings": "Cyklony přinesly prudké ochlazení, silný vítr a intenzivní srážky; hmota ledovců krátkodobě rostla až o 8 mm w.e./den v létě a 26 mm w.e./den v zimě. Ochlazení způsobila advekce studeného vzduchu z Weddellova moře, srážky interakce níže s reliéfem.",
-   "note": "Jižní Shetlandy = tvůj Nelsonův ostrov. Ukazuje, jak počasí z Drakeova průlivu krmí ledovce.",
+   "note": "Studie se týká přímo Jižních Shetland, kam patří Nelsonův ostrov.",
    "date": "2025"
   },
   {
@@ -1732,7 +1732,7 @@
    "url": "https://doi.org/10.1002/joc.5832",
    "methods": "Měření teploty na 9 stanicích (10–539 m n. m.) v odledněné oblasti i na ledovcích, 2013–2016.",
    "findings": "Průměrný gradient 0,40 °C/100 m na volné ploše a 0,43 °C/100 m na ledovcích, v zimě výrazně menší než v létě. Mezi 10 a 56 m n. m. je skoro celoročně inverze (až 43 % času). Gradient silně závisí na směru větru: nejnižší při západojihozápadním (−2,83 °C/100 m), nejvyšší při východoseverovýchodním.",
-   "note": "Jak rozmístit síť teplotních čidel ve výškovém profilu – vzor pro měření u Mendela, na Nelsonu i na Svalbardu.",
+   "note": "Vzor, jak rozmístit teplotní čidla ve výškovém profilu.",
    "date": "2019"
   },
   {
@@ -1760,7 +1760,7 @@
    "url": "https://doi.org/10.1080/1088937x.2024.2434744",
    "methods": "Srovnání ERA5-Land s daty tří automatických stanic (Mendel, Abernethy Flats, Johnson Mesa).",
    "findings": "Korelace 0,88–0,92, ale ERA5-Land má menší variabilitu; RMSE nejnižší u Johnson Mesa (2,7 °C vzduch, 4,9 °C půda v 5 cm). Největší chyby v létě. Model chybně počítá s trvalou sněhovou pokrývkou, a proto podhodnocuje teplotu půdy – data je nutné korigovat.",
-   "note": "Důležité, než použiješ ERA5 místo vlastních měření na Nelsonu.",
+   "note": "Ukazuje, nakolik se dá ERA5 věřit tam, kde chybí vlastní měření.",
    "date": "2024"
   },
   {
@@ -1816,7 +1816,7 @@
    "url": "https://www.comnap.aq/annual-general-meeting",
    "methods": "Výroční zasedání Rady manažerů národních antarktických programů.",
    "findings": "COMNAP sdružuje manažery národních programů (za Česko CARP) – řeší logistiku, bezpečnost, letecký a lodní provoz a stanice. Spolu s AGM38 proběhl šestý workshop o pátrání a záchraně (SAR). Hned potom byla v Oslu konference SCAR OSC 2026. AGM39 bude 6.–9. 7. 2027 v Brestu (Francie).",
-   "note": "COMNAP sdílí postupy bezpečnosti a logistiky národních programů – důležité pro chod Mendela i tábora na Nelsonu.",
+   "note": "",
    "date": "2026-08-07"
   },
   {
@@ -1874,7 +1874,7 @@
    "venue": "Advances in Atmospheric Sciences (2026)",
    "methods": "Přehledová a programová studie mezinárodního týmu o tom, co se v polárních oblastech v zimě měří a co chybí.",
    "findings": "Zimní procesy jsou kvůli drsným podmínkám a logistice měřené mnohem méně než letní, a modely zemského systému jsou proto v zimě nejistější. Autoři vymezují tři priority: aerosoly a jejich vliv na oblačnost, bouře a jejich vazbu na mořský led a oceán, a dálkové vazby mezi póly a nižšími šířkami. Doporučují koordinované zimní kampaně, mimo jiné v rámci 5. Mezinárodního polárního roku a programu Antarctica InSync.",
-   "note": "Podklad pro úvahy, jestli a jak rozšířit měření na Nelsonu a u Mendela i mimo letní sezonu.",
+   "note": "",
    "url": "https://doi.org/10.1007/s00376-026-6256-5",
    "added": "2026-12-18"
   },
@@ -1888,7 +1888,7 @@
    "venue": "Communications Earth & Environment (2026)",
    "methods": "Experimenty „pseudo-globálního oteplení“ se spřaženým modelem sníh–atmosféra CRYOWRF, srovnání dnešního a předindustriálního klimatu.",
    "findings": "V dnešním klimatu zesílily zpětné vazby oblačnosti a vodní páry přízemní oteplení o až 10 °C, tedy asi o 25 % proti předindustriálním podmínkám. Globální modely to kvůli hrubému rozlišení pravděpodobně podceňují. S dalším oteplením zesílení roste hlavně na pobřeží, kde ubývá vzduchu ve firnu, tající voda prosakuje a ledové čočky sílí – to ohrožuje šelfové ledovce.",
-   "note": "Stejný mechanismus atmosférických řek a teplých advekcí ovlivňuje i Antarktický poloostrov a ostrov Jamese Rosse.",
+   "note": "",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs43247-026-03485-0/MediaObjects/43247_2026_3485_Fig1_HTML.png",
    "url": "https://doi.org/10.1038/s43247-026-03485-0",
    "added": "2026-12-18",
@@ -1964,7 +1964,7 @@
    "venue": "Atmospheric Chemistry and Physics (2022)",
    "methods": "Soupis 64 zdrojů prachu v Arktidě i Antarktidě (včetně Svalbardu), mapa intenzity zdrojů G-SDS-SBM a transportní model SILAM.",
    "findings": "Plochy s vysokou intenzitou zdroje (SI ≥ 0,5) zabírají přes 1,67 mil. km²; v Arktidě nad 60° s. š. je to 5,5 % pevniny. Zhruba 1 % světové emise prachu pochází z vysokých šířek a asi 57 % tohoto prachu dopadá na sníh a led v Arktidě. Na jihu jsou podmínky pro zvedání prachu příznivé po celý rok.",
-   "note": "Prach na sněhu snižuje albedo – téma pro Svalbard i odledněná území na ostrově Jamese Rosse.",
+   "note": "",
    "img": "https://acp.copernicus.org/articles/22/11889/2022/acp-22-11889-2022-f01-web.png",
    "url": "https://doi.org/10.5194/acp-22-11889-2022",
    "added": "2026-12-18",
@@ -2054,7 +2054,7 @@
    "venue": "Czech Polar Reports (2022)",
    "methods": "Měření změn výšky povrchu ledovce s geotextilií a bez ní během sezony 2021/22.",
    "findings": "Celková ablace za sezonu byla 1,3–1,6 m. Za první polovinu sezony povrch klesl o 0,5 m v zastíněné horní části a o 0,8 m na otevřeném povrchu. Geotextilie snížila tání o 40–69 %, méně v zastíněném místě, kde je tání slabší.",
-   "note": "Jednoduchý terénní experiment, který ukazuje, jak moc tání ledovců u Mendela závisí na místním zastínění.",
+   "note": "",
    "url": "https://doi.org/10.5817/cpr2022-2-19",
    "added": "2026-12-18"
   },
@@ -2068,7 +2068,7 @@
    "venue": "The Cryosphere (2020)",
    "methods": "Model teploty na stropě permafrostu (TTOP) pro roky 2000–2017 poháněný družicovou teplotou povrchu a zjemněnou reanalýzou ERA-Interim, ověřený na 40 vrtech.",
    "findings": "Chyba proti vrtům je 1,9 °C (RMSE). Nejnižší teplota −36 °C vyšla na Mount Markham, což je nejchladnější permafrost na Zemi. V horách nad ledovým štítem je typicky −23 až −18 °C, na pobřeží −14 až −8 °C. Chyby až 4 °C jsou tam, kde vítr přerozděluje sníh.",
-   "note": "Mapa ukazuje, jak teplý je pobřežní permafrost Poloostrova včetně ostrova Jamese Rosse.",
+   "note": "",
    "img": "https://tc.copernicus.org/articles/14/497/2020/tc-14-497-2020-f01-web.png",
    "url": "https://doi.org/10.5194/tc-14-497-2020",
    "added": "2026-12-18",
@@ -2158,7 +2158,7 @@
    "venue": "Atmosphere (2020)",
    "methods": "Čistá radiace z radiometru, citelné teplo ze sonického anemometru a tok tepla do půdy z tepelných desek, leden–březen 2018.",
    "findings": "Průměrná čistá radiace byla 102,5 W/m². Největší složkou byl tok latentního tepla (výpar), citelné teplo bylo jen o 0,4 W/m² menší. Tok do půdy byl v průměru 0,4 W/m², ale ve 47 % období záporný. Bilance ovlivňovala teplotu půdy do 50 cm a po třech dnech záporného toku činná vrstva zamrzala i v létě.",
-   "note": "Jedno z mála měření kompletní energetické bilance na Poloostrově – ukazuje, proč je u Mendela důležitá vlhkost půdy.",
+   "note": "",
    "url": "https://doi.org/10.3390/atmos11080877",
    "added": "2026-12-18"
   },
@@ -2187,7 +2187,7 @@
    "url": "https://www.nationaltribune.com.au/antarctic-sea-ice-extent-hits-new-low-27-november-2026/",
    "methods": "Družicová data o rozsahu mořského ledu od roku 1979, vyhodnocení australského antarktického programu.",
    "findings": "Zimní maximum 17,72 mil. km² přišlo 11. září 2026 a je třetí nejnižší od roku 1979. Za další čtyři týdny ubylo asi 1,3 mil. km² a v polovině října byl rozsah o 2,3 mil. km² (12 %) pod dlouhodobým průměrem – nejméně v daném období za celou řadu, méně i než v říjnu 2023. Čtyři nejnižší zimní maxima připadají na poslední čtyři roky a ledová sezona se místy zkrátila o 3–4 měsíce.",
-   "note": "Méně mořského ledu kolem Poloostrova znamená teplejší a vlhčí vzduch nad Jižními Shetlandami i nad ostrovem Jamese Rosse.",
+   "note": "",
    "added": "2026-12-18"
   },
   {
@@ -2215,7 +2215,7 @@
    "url": "https://www.meteored.cl/noticias/actualidad/a-4-860-metros-de-altitud-chile-instala-la-estacion-meteorologica-mas-alta-de-la-antartica.html",
    "methods": "Expedice Vinson Summit 2026 instalovala dvě automatické stanice na Mount Vinson v pohoří Ellsworth (solární panely, gelové baterie, satelitní přenos).",
    "findings": "Vrcholová stanice stojí ve výšce asi 4 860 m, 32 m pod vrcholem (4 892 m), a 1. prosince poslala první hodnotu −24,8 °C. Měří teplotu vzduchu, krátkovlnné i infračervené záření a teplotu půdy. Stanice v High Campu (3 785 m) navíc vlhkost, tlak, vítr a teplotu půdy do 40 cm. Chilská antarktická síť má teď 19 stanic a data půjdou do databáze WMO.",
-   "note": "Ukazuje, jak INACH buduje síť automatických stanic – stejný typ měření se dělá na Nelsonu i u Mendela, jen v nížinách.",
+   "note": "",
    "added": "2026-12-18"
   },
   {
@@ -2257,7 +2257,7 @@
    "url": "https://doi.org/10.33275/1727-7485.1.2026.756",
    "methods": "Měření dopadajícího slunečního záření a sněhové pokrývky na stanovištích rostlin v okolí stanice Vernadskij.",
    "findings": "V létě dopadá typicky 200–500 W/m² s odchylkami až ±60 % mezi stanovišti. Bezsněžné období na místech s rostlinami trvá 90–200 dní.",
-   "note": "Ukazuje, jak velké jsou mikroklimatické rozdíly na pár stovkách metrů – podobně jako u Nelsonu.",
+   "note": "",
    "added": "2026-12-18"
   },
   {
@@ -2271,8 +2271,134 @@
    "url": "https://uac.gov.ua/en/2026/",
    "methods": "Měření ukrajinské stanice Akademik Vernadskij na ostrově Galindez (západ Antarktického poloostrova), řada od 50. let.",
    "findings": "V říjnu 2026 vystoupala teplota na +11,1 °C. Předchozí říjnový rekord byl +7,9 °C z roku 1968, takže byl překonán o 3,2 °C. Nejvyšší teplota v okolí stanice vůbec je +12,7 °C z února 2022.",
-   "note": "Vernadskij má jednu z nejdelších řad na Poloostrově – srovnání pro extrémy na Nelsonu i u Mendela.",
+   "note": "",
    "added": "2026-12-18"
+  },
+  {
+   "id": "k-ozonosfera",
+   "title": "Ozone layer",
+   "title_cs": "Ozonová vrstva (ozonosféra)",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_ozone.svg?width=960",
+   "img_alt": "Koncentrace ozonu s výškou a pohlcování UV záření",
+   "pts": [
+    "Asi 90 % atmosférického ozonu je ve stratosféře, nejvíc ve výškách zhruba 15–35 km. Celkové množství se udává v Dobsonových jednotkách (DU); běžně je to kolem 300 DU, což by u země odpovídalo vrstvě čistého ozonu jen asi 3 mm silné.",
+    "Ozon vzniká a zaniká v Chapmanově cyklu: UV záření štěpí O₂ na atomy kyslíku, ty se slučují s O₂ na O₃ a ozon se dalším UV opět rozkládá. Přitom pohlcuje veškeré UV-C a většinu UV-B a ohřívá stratosféru – proto v ní teplota s výškou roste.",
+    "Ozonová díra = oblast pod 220 DU. Nad Antarktidou se tvoří každé jaro (září–říjen): v polárním víru vznikají polární stratosférická oblaka, na nich se uvolňuje chlor z freonů a se slunečním světlem rychle ničí ozon.",
+    "Montrealský protokol (1987) zakázal hlavní látky poškozující ozon; podle hodnocení WMO/UNEP se ozon nad Antarktidou vrátí na úroveň roku 1980 kolem roku 2066.",
+    "Troposférický ozon je naopak znečišťující látka a skleníkový plyn – „dobrý nahoře, špatný dole“. Na Antarktickém poloostrově (Marambio, Mendel) znamená jarní ozonová díra výrazně vyšší UV dávky."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-milankovic",
+   "title": "Milankovitch cycles",
+   "title_cs": "Milankovičovy cykly",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Milankovitch_Variations.png?width=960",
+   "img_alt": "Kolísání excentricity, sklonu osy a precese a jejich vliv na insolaci",
+   "pts": [
+    "Astronomické klimatotvorné faktory: pravidelné změny oběžné dráhy a osy Země mění, kolik slunečního záření dopadá na jednotlivé šířky a v jaké roční době.",
+    "Excentricita (protáhlost dráhy) kolísá s periodami asi 100 tis. a 400 tis. let. Sklon zemské osy (obliquita) se mění mezi 22,1° a 24,5° s periodou asi 41 tis. let. Precese (kolébání osy) mění dobu přísluní s periodou zhruba 19–23 tis. let.",
+    "Rozhodující je letní insolace na vysokých severních šířkách (kolem 65° s. š.): když je léto chladné, sníh nestihne roztát a ledovce rostou.",
+    "Samotná změna insolace je malá; doby ledové a meziledové vznikají až zesílením přes zpětné vazby – albedo ledu, CO₂ a oceánskou cirkulaci. Posledních zhruba 800 tis. let se střídají s rytmem kolem 100 tis. let (ledová jádra z Antarktidy).",
+    "Na dnešní oteplování Milankovičovy cykly vliv nemají – působí v tisíciletích, kdežto současná změna proběhla za desítky let."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-briza",
+   "title": "Sea and land breeze",
+   "title_cs": "Bríza a další místní cirkulace",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Land_Breeze.svg?width=960",
+   "img_alt": "Schéma denní mořské a noční pevninské brízy",
+   "pts": [
+    "Bríza je místní cirkulace na pobřeží, kterou pohání rozdílné zahřívání pevniny a vody. Voda má velkou tepelnou kapacitu a teplo promíchává do hloubky, pevnina se ohřívá i ochlazuje rychleji.",
+    "Ve dne se pevnina ohřeje, vzniká nad ní nižší tlak a u země vane chladnější vzduch od moře (mořská bríza); ve výšce se proudění vrací. Bývá silnější (několik m/s) a může zasahovat desítky km do vnitrozemí. V noci se směr obrátí na slabší pevninskou brízu.",
+    "Na stejném principu funguje horské a údolní proudění: ve dne vzduch stoupá podél osluněných svahů (anabatický vítr), v noci chladný vzduch stéká do údolí (katabatický vítr).",
+    "Místní cirkulace se nejlépe projeví za slabého tlakového gradientu (anticyklona); při silném synoptickém proudění je přehluší.",
+    "V Krkonoších patří místní cirkulace k anemo-orografickým systémům; na pobřeží Antarktidy převládá katabatický odtok z ledovců a bríza se uplatní jen v klidných letních dnech."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-stratifikace-jezer",
+   "title": "Lake thermal stratification",
+   "title_cs": "Teplotní stratifikace jezer",
+   "venue": "Hydrologie (Z0059)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Stratification_%28Just_The_Zones%29.jpg?width=960",
+   "img_alt": "Epilimnion, metalimnion a hypolimnion v jezeře",
+   "pts": [
+    "V létě se hlubší jezero rozdělí na teplý promíchávaný epilimnion, metalimnion s prudkým poklesem teploty (termoklina, obvykle aspoň 1 °C na metr) a chladný hypolimnion u dna.",
+    "Příčinou je hustota vody: nejhustší je při 4 °C. Teplejší a lehčí voda zůstává nahoře a vítr ji promíchá jen do určité hloubky.",
+    "Na jaře a na podzim se teplota v celém sloupci vyrovná a vítr jezero promíchá celé – jarní a podzimní cirkulace (dimiktická jezera mírného pásu). V zimě pod ledem je u dna teplejší voda (4 °C) a u hladiny chladnější – obrácená stratifikace.",
+    "Stratifikace odděluje hypolimnion od atmosféry, takže v něm může během léta ubývat kyslíku; v nádržích to ovlivňuje kvalitu vody i eutrofizaci.",
+    "Mělká polární jezera, například na odledněných územích ostrova Jamese Rosse, vítr často promíchává celá a výrazná stratifikace se v nich obvykle nevytvoří."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-tropicka-cyklona",
+   "title": "Tropical cyclone",
+   "title_cs": "Tropická cyklona",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurricane-en.svg?width=960",
+   "img_alt": "Řez tropickou cyklonou: oko, oční stěna, spirální pásy",
+   "pts": [
+    "Tropická cyklona je nízký tlak bez front, poháněný latentním teplem z kondenzace vodní páry nad teplým oceánem.",
+    "Podmínky vzniku: teplota mořské vody aspoň asi 26,5 °C do hloubky kolem 50 m, vlhká troposféra, slabý vertikální střih větru a dostatečná Coriolisova síla – proto ne blíž než asi 5° od rovníku.",
+    "Uprostřed je oko s klesajícím vzduchem a často jasnou oblohou (desítky km), kolem něj oční stěna s nejsilnějším větrem a srážkami a dál spirální pásy oblačnosti.",
+    "Za hurikán / tajfun se považuje cyklona s průměrným větrem aspoň 33 m/s (119 km/h); nejvyšší kategorie 5 Saffir-Simpsonovy stupnice začíná na 70 m/s (252 km/h). Největší škody bývají od bouřlivého přílivu a srážek, ne od větru.",
+    "Nad pevninou nebo studenou vodou cyklona slábne; ve středních šířkách se může přeměnit na mimotropickou cyklonu s frontami."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-gcm-rcm",
+   "title": "Global and regional climate models",
+   "title_cs": "Globální a regionální klimatické modely (GCM, RCM)",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AtmosphericModelSchematic.png?width=960",
+   "img_alt": "Schéma trojrozměrné mřížky klimatického modelu",
+   "pts": [
+    "Klimatický model řeší fyzikální rovnice pohybu, energie a vody na trojrozměrné mřížce. Procesy menší než buňka mřížky (oblaka, konvekce, turbulence) se nahrazují zjednodušenými vztahy – parametrizacemi.",
+    "Globální modely (GCM, v projektu CMIP6) mají buňky zhruba 100–250 km. Dobře zachytí globální oteplení, polohu tryskového proudění nebo monzuny, ale ne místní srážky v horách.",
+    "Downscaling zjemňuje výstupy: dynamický regionálním modelem (RCM, v Evropě EURO-CORDEX s rozlišením asi 12,5 km) nebo statistický pomocí vztahů mezi velkým a místním měřítkem. Modely s rozlišením pod ~4 km už počítají konvekci přímo.",
+    "Projekce se počítají pro scénáře SSP (od SSP1-2.6 po SSP5-8.5) a jako ansámbl více modelů a běhů – rozptyl ukazuje nejistotu z emisí, z citlivosti klimatu a z vnitřní variability.",
+    "Pro Česko vycházejí projekce ČHMÚ a CzechGlobe z regionálních modelů; pro Antarktický poloostrov se používají polární verze modelů (např. Polar WRF) kvůli složitému terénu a mořskému ledu."
+   ],
+   "added": "2026-12-18",
+   "topic": "studium",
+   "authors": "Studijní karta",
+   "url": "",
+   "note": "",
+   "img_credit": "Wikimedia Commons"
   }
  ],
  "jobs": [
