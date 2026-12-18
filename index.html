@@ -89,7 +89,7 @@ footer{display:none}
 html,body{background:#05080c;color:var(--ink)}
 body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .it{position:relative;isolation:isolate;--a:#5aa9ff;background:radial-gradient(130% 75% at 90% -5%,color-mix(in srgb,var(--a) 46%,transparent),transparent 62%),radial-gradient(100% 60% at -10% 105%,color-mix(in srgb,var(--a) 26%,transparent),transparent 66%),#070b11;color:var(--ink);gap:14px}
-.k-meteo{--a:#5aa9ff}.k-glacio{--a:#5fd9ea}.k-hydro{--a:#3fd3a2}.k-sucho{--a:#f2a54a}.k-polar{--a:#8fb8ff}.k-studium{--a:#b18cff}.k-job{--a:#ffb36b}.k-video{--a:#ff6f91}
+.k-meteo{--a:#5aa9ff}.k-glacio{--a:#5fd9ea}.k-hydro{--a:#3fd3a2}.k-sucho{--a:#f2a54a}.k-polar{--a:#8fb8ff}.k-studium{--a:#b18cff}.k-job{--a:#ffb36b}.k-video{--a:#ff6f91}.k-udrz{--a:#7fd36b;--t:light-dark(#f4fbf2,#0e1f12)}
 .it::before{content:'';position:absolute;inset:-80px;z-index:-1;background:var(--img,none) center/cover;filter:blur(46px) saturate(1.5) brightness(.42);opacity:.95;pointer-events:none}
 .it.hasimg{background:#070b11}
 .it .med{margin:0 auto;max-width:100%;flex:0 1 auto;display:flex;justify-content:center}
@@ -213,17 +213,23 @@ const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a
 const typ=e=>{const[x,k]=e;if(k==='j')return'job';if(k==='v')return'video';if(x.topic==='studium')return'karta';if(x.topic==='fakt'||x.topic==='vtip')return'fun';if(/-fb-/.test(x.id))return'fb';return'clanek'};
 /* pevný poměr typů nezávisle na jejich počtu; stejný typ nikdy dvakrát za sebou; stejný autor nejdřív po ~14 příspěvcích */
 const MIX={video:.34,clanek:.34,karta:.24,fun:.05,fb:.03};
-const weave=(unseen,seen)=>{const g={};
-  const add=(list,fresh)=>{const t={};list.forEach(e=>(t[typ(e)]=t[typ(e)]||[]).push(e));
-    for(const k in t){if(fresh){t[k].sort((x,y)=>(y[0].added||'').localeCompare(x[0].added||''));for(let i=0;i<t[k].length-1;i++)if(Math.random()<.35)[t[k][i],t[k][i+1]]=[t[k][i+1],t[k][i]]}else shuffle(t[k]);(g[k]=g[k]||[]).push(...t[k])}};
+const isU=e=>e[0].theme==='udrz'||e[0].topic==='udrz';
+const USHARE=.25; /* udržitelnost: zhruba čtvrtina feedu */
+const weave=(unseen,seen)=>{const g={},u={};
+  const add=(list,fresh)=>{const t={};list.forEach(e=>{const key=typ(e)+(isU(e)?'|u':'');(t[key]=t[key]||[]).push(e)});
+    for(const key in t){if(fresh){t[key].sort((x,y)=>(y[0].added||'').localeCompare(x[0].added||''));for(let i=0;i<t[key].length-1;i++)if(Math.random()<.35)[t[key][i],t[key][i+1]]=[t[key][i+1],t[key][i]]}else shuffle(t[key]);
+      const [k,f]=key.split('|');const tgt=f?u:g;(tgt[k]=tgt[k]||[]).push(...t[key])}};
   add(unseen,true);add(seen,false);
-  const out=[],last=new Map(),cnt={};let prev='',prev2='';
-  while(true){const ks=Object.keys(g).filter(k=>g[k].length&&MIX[k]);if(!ks.length)break;
+  const out=[],last=new Map(),cnt={};let prev='',prev2='',uc=0;
+  const len=k=>(g[k]||[]).length+(u[k]||[]).length;
+  while(true){const ks=Object.keys(MIX).filter(k=>len(k));if(!ks.length)break;
     let cand=ks.filter(k=>k!==prev);if(!cand.length)cand=ks;
     const n=out.length+1;let k=cand[0],best=-1e9;
     for(const c of cand){const sc=MIX[c]*n-(cnt[c]||0)+(Math.random()-.5)*1.2-(c===prev2?.35:0);if(sc>best){best=sc;k=c}}
-    const arr=g[k];let bi=0,bg=-1;for(let i=0;i<Math.min(arr.length,40);i++){const s=srcKey(arr[i]);const gp=last.has(s)?out.length-last.get(s):1e9;if(gp>=14){bi=i;break}if(gp>bg){bg=gp;bi=i}}
-    const e=arr.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e);cnt[k]=(cnt[k]||0)+1;prev2=prev;prev=k}
+    const wantU=USHARE*n-uc+(Math.random()-.5)*1.5>0;
+    let arr=wantU&&(u[k]||[]).length?u[k]:(g[k]||[]).length?g[k]:u[k];
+    let bi=0,bg=-1;for(let i=0;i<Math.min(arr.length,40);i++){const s=srcKey(arr[i]);const gp=last.has(s)?out.length-last.get(s):1e9;if(gp>=14){bi=i;break}if(gp>bg){bg=gp;bi=i}}
+    const e=arr.splice(bi,1)[0];if(isU(e))uc++;last.set(srcKey(e),out.length);out.push(e);cnt[k]=(cnt[k]||0)+1;prev2=prev;prev=k}
   return out};
 const srcKey=e=>{const x=e[0];return String(x.channel||x.org||(x.authors&&x.authors!=='Studijní karta'?x.authors:'')||x.venue||x.authors||'').split(/[(·,@]/)[0].trim().toLowerCase()||x.id};
 const order=d=>{
@@ -305,10 +311,10 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797616039';
+const VER='1797617715';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
-const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json','data/zabava.json'];
+const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json','data/zabava.json','data/udrzitelnost.json'];
 const get=()=>{const t=Date.now();return Promise.all(PARTS.map(p=>fetch(p+'?t='+t,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(ds=>{const m={updated:'',articles:[],jobs:[],videos:[]},seen=new Set();if(!ds[0])throw 0;ds.forEach(d=>{if(!d)return;if((d.updated||'')>m.updated)m.updated=d.updated;['articles','jobs','videos'].forEach(k=>(d[k]||[]).forEach(x=>{if(x&&x.id&&!seen.has(x.id)){seen.add(x.id);m[k].push(x)}}))});return m})};
 get().then(first).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
 const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))merge(d)}).catch(()=>{});
