@@ -2410,7 +2410,10 @@
    "venue": "Facebook CARP",
    "url": "https://www.facebook.com/polar.sci.muni.cz",
    "text": "Prezident republiky jmenoval na návrh Vědecké rady MU vedoucího CARP Daniela Nývlta profesorem v oboru fyzická geografie; dekret převzal 15. prosince v Karolinu. Profesorem v oboru anesteziologie a intenzivní medicína se stal také Jan Máca, který vede medicínský výzkum na Mendelově stanici.",
-   "note": ""
+   "note": "",
+   "img": "img/fb-carp-nyvlt-profesor.jpg",
+   "img_alt": "Daniel Nývlt přebírá jmenovací dekret v Karolinu",
+   "img_credit": "Facebook CARP"
   },
   {
    "id": "n-carp-fb-natgeo-podcast",
@@ -2422,7 +2425,10 @@
    "venue": "Facebook CARP",
    "url": "https://www.facebook.com/polar.sci.muni.cz",
    "text": "Hosty podcastu National Geographic Česko byli Daniel Nývlt, Kamil Láska a Peter Váczi. Mluví o tom, jak vznikala Mendelova stanice, jak se antarktická krajina mění s úbytkem ledovců a vody, co do výzkumu přinášejí nové technologie a jak zkušenost z Antarktidy ovlivňuje samotné vědce. Rozhovor vyšel pod názvem „Lekce z české stanice v Antarktidě: Co děláme dnes, děláme pro vnoučata“.",
-   "note": ""
+   "note": "",
+   "img": "img/fb-carp-natgeo-podcast.jpg",
+   "img_alt": "Natáčení podcastu National Geographic s vědci CARP",
+   "img_credit": "Facebook CARP"
   },
   {
    "id": "n-carp-fb-den-antarktidy-senat",
@@ -2434,7 +2440,10 @@
    "venue": "Facebook CARP",
    "url": "https://www.facebook.com/polar.sci.muni.cz",
    "text": "Kulatý stůl „Český výzkum Antarktidy a mezinárodní spolupráce“ uspořádal CARP s Českým antarktickým nadačním fondem v Senátu. Daniel Nývlt mluvil o významu mezinárodní spolupráce, Stanislava Bezdíček Králová o antarktických mikroorganismech, Jan Kavan (JU) o přípravách 5. Mezinárodního polárního roku 2032–2033 a Filip Hrbáček o iniciativě Antarctica InSync pro koordinaci dlouhodobého výzkumu v Antarktidě a Jižním oceánu. Pamětní plaketu prof. Pavla Proška dostal bývalý velvyslanec v Chile Pavel Bechný.",
-   "note": ""
+   "note": "",
+   "img": "img/fb-carp-den-antarktidy-senat.jpg",
+   "img_alt": "Kulatý stůl ke Dni Antarktidy v Senátu",
+   "img_credit": "Facebook CARP"
   },
   {
    "id": "n-carp-fb-prednaska-pickering",
@@ -2445,8 +2454,11 @@
    "authors": "Český antarktický výzkumný program",
    "venue": "Facebook CARP",
    "url": "https://www.facebook.com/polar.sci.muni.cz",
-   "text": "Zahraniční kolega CARP Ben Pickering přednášel ve středu 2. prosince od 10:00 na Geografickém ústavu PřF MU v Brně.",
-   "note": ""
+   "text": "Ben Pickering, zakladatel a ředitel firmy Wx Labs a výzkumník University of Leeds, přednášel 2. prosince v 10:00 v posluchárně Z2 Geografického ústavu PřF MU na téma „From droplets to drones: innovations in atmospheric sensing across scales“ – o nových způsobech měření atmosféry od kapek po drony.",
+   "note": "",
+   "img": "img/fb-carp-prednaska-pickering.jpg",
+   "img_alt": "Pozvánka na přednášku Bena Pickeringa",
+   "img_credit": "Facebook CARP"
   }
  ],
  "jobs": [
