@@ -483,6 +483,132 @@
    "img": "https://www.antarcticglaciers.org/wp-content/uploads/2026/02/Chinstrap-and-chick-Elephant-Island-by-Bethan-Davies-scaled.jpg",
    "img_alt": "Tučňák uzdičkový s mládětem, Elephant Island",
    "img_credit": "Bethan Davies / AntarcticGlaciers.org"
+  },
+  {
+   "id": "s-ag-snow-firn",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Od sněhu přes firn k ledovcovému ledu",
+   "authors": "Bethan Davies",
+   "venue": "AntarcticGlaciers.org – Glacier Processes",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/from-snow-to-glacier-ice/",
+   "note": "Základ glaciologie: jak se sníh mění na firn a led, hustoty a časové škály.",
+   "img": "https://www.antarcticglaciers.org/wp-content/uploads/2020/12/Debris-Covered-Glacier-at-Sagarmatha-National-Park-scaled.jpg",
+   "img_alt": "Od sněhu přes firn k ledovcovému ledu",
+   "img_credit": "AntarcticGlaciers.org – Glacier Processes"
+  },
+  {
+   "id": "s-ag-flow",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Jak ledovce tečou (Glacier flow)",
+   "authors": "Bethan Davies",
+   "venue": "AntarcticGlaciers.org – Glacier Processes",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/glacier-flow-2/",
+   "note": "Deformace ledu, bazální klouzání a deformace podloží – klíč k pochopení rychlosti ledovců."
+  },
+  {
+   "id": "s-ag-mass-balance",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Hmotová bilance ledovce",
+   "authors": "Bethan Davies",
+   "venue": "AntarcticGlaciers.org – Glacier Processes",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/mass-balance/",
+   "note": "Akumulace, ablace, ELA – přesně to, co budeš na Nelsonu měřit nepřímo přes tavné toky."
+  },
+  {
+   "id": "s-ag-hydrology",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Hydrologie ledovců",
+   "authors": "Bethan Davies",
+   "venue": "AntarcticGlaciers.org – Glacier Processes",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/glacier-hydrology/",
+   "note": "Supraglaciální, englaciální a subglaciální odvodnění – teorie k tvému měření průtoku, teploty a vodivosti."
+  },
+  {
+   "id": "s-ag-lakes",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ledovcová jezera",
+   "authors": "Bethan Davies",
+   "venue": "AntarcticGlaciers.org – Glacier Processes",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/glacial-lakes/",
+   "note": "Vznik ledovcových jezer a rizika jejich protržení (GLOF)."
+  },
+  {
+   "id": "s-nsidc-glaciers",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glaciers – úvod do ledovců a ledových štítů",
+   "authors": "National Snow and Ice Data Center",
+   "venue": "NSIDC Learn",
+   "url": "https://nsidc.org/learn/parts-cryosphere/glaciers",
+   "note": "Srozumitelný úvod: co je ledovec a ledový štít, jak vznikají a kde jsou."
+  },
+  {
+   "id": "s-noaa-jetstream",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "JetStream – online škola počasí",
+   "authors": "NOAA / National Weather Service",
+   "venue": "NOAA JetStream",
+   "url": "https://www.noaa.gov/jetstream",
+   "note": "Kompletní volně dostupný kurz meteorologie: atmosféra, oblaka, fronty, bouřky, předpověď – od základů.",
+   "img": "https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2021-11/213011-tornadoes.png",
+   "img_alt": "JetStream – online škola počasí",
+   "img_credit": "NOAA JetStream"
+  },
+  {
+   "id": "s-ecmwf-elearning",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "ECMWF eLearning – kurzy o předpovědi, klimatu a datech",
+   "authors": "ECMWF",
+   "venue": "ECMWF eLearning",
+   "url": "https://learning.ecmwf.int/",
+   "note": "Online kurzy přímo od Evropského centra pro střednědobé předpovědi – numerické modely, ansámbly, data ERA5."
+  },
+  {
+   "id": "s-eumetrain",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "EUMeTrain – družicová meteorologie",
+   "authors": "EUMETSAT a partneři",
+   "venue": "EUMeTrain",
+   "url": "https://www.eumetrain.org/",
+   "note": "Tutoriály a případové studie, jak číst družicové snímky a poznat oblačné systémy."
+  },
+  {
+   "id": "s-cmes-slovnik",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Meteorologický slovník výkladový a terminologický",
+   "authors": "Česká meteorologická společnost",
+   "venue": "eMS – slovnik.cmes.cz",
+   "url": "https://slovnik.cmes.cz/",
+   "note": "Oficiální česká meteorologická terminologie – ideální k učení odborných pojmů česky."
+  },
+  {
+   "id": "s-ipcc-ar6-wg1",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "IPCC AR6 WG1 – Fyzikální základy změny klimatu",
+   "authors": "IPCC",
+   "venue": "IPCC Sixth Assessment Report",
+   "url": "https://www.ipcc.ch/report/ar6/wg1/",
+   "note": "Hlavní vědecká syntéza o klimatu; začni Summary for Policymakers a kapitolou 9 (oceán, kryosféra, hladina moří)."
+  },
+  {
+   "id": "s-metoffice-learn",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Met Office – Learn about weather",
+   "authors": "Met Office",
+   "venue": "metoffice.gov.uk",
+   "url": "https://www.metoffice.gov.uk/weather/learn-about",
+   "note": "Výkladové stránky o počasí a klimatu: oblaka, fronty, tlak, jet stream, klimatická změna."
   }
  ],
  "jobs": [
