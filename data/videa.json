@@ -24,6 +24,28 @@
    "date": "2019-11-18",
    "url": "https://www.youtube.com/watch?v=xCC9e_jNKww",
    "note": "Animované vysvětlení kontinuální asimilace dat, kterou ECMWF zavedlo s verzí předpovědního systému 46r1. Ukazuje, jak se pozorování průběžně zapracovávají do výchozího stavu numerického modelu."
+  },
+  {
+   "id": "v-yt-j_bEBSlHTB4",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": false,
+   "title": "Weather 101: Numerical Weather Prediction",
+   "channel": "WFMJ (21 WFMJ Weather, Ohio)",
+   "date": "2025-10-20",
+   "url": "https://www.youtube.com/watch?v=j_bEBSlHTB4",
+   "note": "Krátké vysvětlení numerické předpovědi počasí z meteorologické redakce televize WFMJ. Ukazuje, jak meteorologové s pomocí superpočítačů a předpovědních modelů počítají budoucí stav atmosféry dřív, než počasí skutečně nastane."
+  },
+  {
+   "id": "v-yt-SWaFxv00KN4",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": false,
+   "title": "How supercomputers see hurricanes coming",
+   "channel": "Sci NC",
+   "date": "2025-09-10",
+   "url": "https://www.youtube.com/watch?v=SWaFxv00KN4",
+   "note": "Sedmiminutový pořad o tom, jak se předpovídají hurikány a jejich dopady daleko za pobřežím – přívalové deště, záplavy a vítr. Představuje superpočítače, strojové učení a 3D simulace, které mapují vzdutí moře a srážky."
   }
  ]
 }
