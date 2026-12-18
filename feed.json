@@ -11,7 +11,8 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126171",
    "note": "Zimní oteplení květen–červen 2026: teploty nad nulou na více stanicích, lokální anomálie až +22 °C. Hnací mechanismus: zesílená Amundsen Sea Low napojená na Indický oceán.",
    "methods": "Staniční pozorování a rozbor atmosférické cirkulace a teplot povrchu moře.",
-   "findings": "Zimní oteplení 2026 bylo rekordní (anomálie až +22 °C). Hnala ho zesílená Amundsen Sea Low, kterou vyvolaly anomálie teploty moře ve východním tropickém Indickém oceánu."
+   "findings": "Zimní oteplení 2026 bylo rekordní (anomálie až +22 °C). Hnala ho zesílená Amundsen Sea Low, kterou vyvolaly anomálie teploty moře ve východním tropickém Indickém oceánu.",
+   "title_cs": "Rekordní zimní „vlna veder“ na Antarktickém poloostrově v roce 2026 spojená hlavně s anomáliemi teploty moře ve východním tropickém Indickém oceánu"
   },
   {
    "id": "a-zhang-2026-aas",
@@ -26,7 +27,8 @@
    "findings": "Esperanza zaznamenala 15,4 °C, o 19,1 °C nad normálem 1991–2020. Denní průměr zůstal 8 dní nad nulou.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00376-026-6545-z/MediaObjects/376_2026_6545_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Zhang et al., Adv. Atmos. Sci., obr. 1"
+   "img_credit": "Zhang et al., Adv. Atmos. Sci., obr. 1",
+   "title_cs": "Rekordně vysoké zimní teploty na Antarktickém poloostrově v červnu 2026"
   },
   {
    "id": "a-hofsteenge-2026-preprint",
@@ -38,7 +40,8 @@
    "url": "https://essopenarchive.org/doi/full/10.22541/essoar.15010902/v1",
    "note": "Regionální klimatický model: rekordní zimní déšť a tání na šelfových ledovcích, změny sněhového profilu přetrvaly. Propojuje meteorologii s glaciologií.",
    "methods": "Simulace regionálním klimatickým modelem a projekce pro scénář SSP3-7.0.",
-   "findings": "Rekordní zimní déšť a tání na šelfových ledovcích Wilkins, Bach a George VI. Sněhový profil se oteplil a zhutnil. Podobné události budou v tomto století častější."
+   "findings": "Rekordní zimní déšť a tání na šelfových ledovcích Wilkins, Bach a George VI. Sněhový profil se oteplil a zhutnil. Podobné události budou v tomto století častější.",
+   "title_cs": "Zimní déšť a povrchové tání na Antarktickém poloostrově během vlny veder v červnu 2026"
   },
   {
    "id": "a-dow-2026-wcd",
@@ -53,7 +56,8 @@
    "img_alt": "Mapy anomálie teploty a četnosti extrémů nad Antarktickým poloostrovem",
    "img_credit": "Dow et al. 2026, Weather Clim. Dynam., obr. 1, CC BY 4.0",
    "methods": "Shlukování (k-means) anomálií tlaku při teplotních extrémech.",
-   "findings": "Pět cirkulačních typů. Čtyři souvisejí s rychle sílícími planetárními vlnami, pátý připomíná negativní SAM. Všechny ženou severní proudění na poloostrov."
+   "findings": "Pět cirkulačních typů. Čtyři souvisejí s rychle sílícími planetárními vlnami, pátý připomíná negativní SAM. Všechny ženou severní proudění na poloostrov.",
+   "title_cs": "Dynamické předchůdce letních teplotních extrémů na Antarktickém poloostrově"
   },
   {
    "id": "a-hughes-2026-frontiers",
@@ -65,7 +69,8 @@
    "url": "https://doi.org/10.3389/fenvs.2025.1730203",
    "note": "Přehledový článek – ideální úvod do kapitoly o klimatu regionu. Mimo jiné nárůst srážek o ~29 % do konce století.",
    "methods": "Přehled literatury a projekcí pro nízké, středně vysoké a velmi vysoké emisní scénáře.",
-   "findings": "Do konce století roční srážky vzrostou zhruba o 29 %."
+   "findings": "Do konce století roční srážky vzrostou zhruba o 29 %.",
+   "title_cs": "Antarktický poloostrov v dnešním klimatu a při nízkých, středně vysokých a velmi vysokých emisních scénářích"
   },
   {
    "id": "a-jamanca-2026-kgi",
@@ -76,7 +81,8 @@
    "venue": "SCAR OSC 2026, Oslo (Zenodo)",
    "url": "https://zenodo.org/records/22923127",
    "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope – přesně metoda, kterou můžeš rozšířit o Nelsonův ostrov a ověřit terénem.",
-   "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS."
+   "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS.",
+   "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023"
   },
   {
    "id": "a-mariancove-ijaeog",
@@ -88,7 +94,8 @@
    "url": "https://www.sciencedirect.com/science/article/pii/S1569843225006764",
    "note": "19 snímků za 66 let, 17 transektů podél čela. Ústup nelineární, kombinace atmosféry, oceánu a tvaru fjordu. Soused Nelsonu.",
    "methods": "19 družicových a leteckých snímků z let 1956–2022, 17 transektů podél čela, terénní data a reanalýzy.",
-   "findings": "Ústup je nelineární. Společně ho řídí oteplování atmosféry, teplo oceánu a tvar fjordu."
+   "findings": "Ústup je nelineární. Společně ho řídí oteplování atmosféry, teplo oceánu a tvar fjordu.",
+   "title_cs": "Klimatické a geologické příčiny ústupu ledovců v zátoce Marian Cove (Ostrov krále Jiřího), 1956–2022"
   },
   {
    "id": "a-fourcade-potter",
@@ -100,7 +107,8 @@
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5954464/",
    "note": "Odtok z ledovce Fourcade do Potter Cove (King George Island) silně závisí na místní teplotě vzduchu. Starší, ale přímo k tvé myšlence tok + meteostanice.",
    "methods": "Izotopové stopovače v mořské vodě během odtokové epizody.",
-   "findings": "Odtok silně závisí na místní teplotě vzduchu. Tavná voda tvoří velmi tenkou vrstvu na hladině."
+   "findings": "Odtok silně závisí na místní teplotě vzduchu. Tavná voda tvoří velmi tenkou vrstvu na hladině.",
+   "title_cs": "Anatomie odtokové epizody ledovcové tavné vody v antarktické zátoce"
   },
   {
    "id": "a-kavan-2017-jri",
@@ -112,7 +120,8 @@
    "url": "https://files01.core.ac.uk/download/pdf/83942863.pdf",
    "note": "Česká metodická klasika (MU): průtok, teplota, sediment u Bohemian a Algal Stream, korelace s teplotou vzduchu a půdy. Vzor pro tvůj terénní design.",
    "methods": "Kontinuální měření průtoku, ruční měření ADV Flowtracker a odběry plavenin, leden–únor 2015.",
-   "findings": "Průměrný průtok 0,19 a 0,06 m³/s. Denní režim silně koreloval s teplotou vzduchu i půdy."
+   "findings": "Průměrný průtok 0,19 a 0,06 m³/s. Denní režim silně koreloval s teplotou vzduchu i půdy.",
+   "title_cs": "Sezónní dynamika odtoku a transportu plavenin v proglaciálních tocích na Ostrově Jamese Rosse"
   },
   {
    "id": "a-mcmurdo-q-ec-t",
@@ -123,7 +132,8 @@
    "venue": "Hydrological Processes, 2016",
    "url": "https://www.researchgate.net/publication/294278354",
    "note": "Průtok (Q), vodivost (EC) a teplota (T) z 18 toků – referenční práce pro vztah vodivost–průtok.",
-   "methods": "Dlouhé řady průtoku, vodivosti a teploty z 18 toků."
+   "methods": "Dlouhé řady průtoku, vodivosti a teploty z 18 toků.",
+   "title_cs": "Hydrologická propojenost v McMurdových suchých údolích: syntéza 20 let hydrologických dat"
   },
   {
    "id": "a-bozkurt-2026-jgr",
@@ -135,7 +145,8 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD046802",
    "note": "Rozbor bouří, které v lednu 2025 rozbily letní terénní kampaň na poloostrově: atmosférické řeky + cyklony, zesílení větru terénem, föhn. Přímo k plánování tvé terénní sezóny.",
    "methods": "Rozbor dynamiky sledu bouří v lednu 2025 a jejich dlouhodobý kontext.",
-   "findings": "Opakované atmosférické řeky a cyklony organizované tropicko-extratropickým působením. Terén zesiloval vítr a poslední bouře měla rysy föhnu."
+   "findings": "Opakované atmosférické řeky a cyklony organizované tropicko-extratropickým působením. Terén zesiloval vítr a poslední bouře měla rysy föhnu.",
+   "title_cs": "Atmosférické řeky a cyklony narušující terénní kampaň na Antarktickém poloostrově: dynamika, zesílení větru a dlouhodobý kontext"
   },
   {
    "id": "a-torres-2025-qjrms",
@@ -147,7 +158,8 @@
    "url": "https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.5052",
    "note": "Staniční data + ERA5 + model: jak mezoměřítkové cyklony ovlivňují počasí a ablaci ledovců na Jižních Shetlandách. Nejbližší studie k tvé lokalitě.",
    "methods": "Měření in situ, ERA5 a modelování ve vysokém rozlišení.",
-   "findings": "Ochlazení přinesla advekce studeného vzduchu od Weddellova moře. Vyšší srážky a vítr způsobila interakce tlakových níží s terénem."
+   "findings": "Ochlazení přinesla advekce studeného vzduchu od Weddellova moře. Vyšší srážky a vítr způsobila interakce tlakových níží s terénem.",
+   "title_cs": "Odlišné dopady dvou mezoměřítkových cyklon na ledovce Jižních Shetland"
   },
   {
    "id": "a-zou-2026-natcomm",
@@ -162,7 +174,8 @@
    "findings": "Föhnové oteplení šelfu Larsen C souvisí se čtyřmi tvary atmosférických řek. Ne každá řeka ohřeje celý šelf.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-71359-2/MediaObjects/41467_2026_71359_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Zou et al., Nature Communications, obr. 1"
+   "img_credit": "Zou et al., Nature Communications, obr. 1",
+   "title_cs": "Föhnové tání šelfu Larsen C řízené tvarem, směrem a místem dopadu atmosférické řeky"
   },
   {
    "id": "a-bernat-2026-tc",
@@ -172,7 +185,8 @@
    "authors": "Bernat, Berthier, Dehecq, Hugonnet et al.",
    "venue": "The Cryosphere 20, 3025–3049 (2026)",
    "url": "https://tc.copernicus.org/articles/20/3025/2026/",
-   "note": "Hmotová bilance poloostrova i okrajových ledovců z DEM. Užitečný rámec pro srovnání ledovců na Nelsonově ostrově."
+   "note": "Hmotová bilance poloostrova i okrajových ledovců z DEM. Užitečný rámec pro srovnání ledovců na Nelsonově ostrově.",
+   "title_cs": "Změny hmoty ledového štítu Antarktického poloostrova a okrajových ledovců, 2007–2021"
   },
   {
    "id": "a-jri-surges-2026-tc",
@@ -184,7 +198,8 @@
    "url": "https://tc.copernicus.org/articles/20/4293/2026/",
    "note": "Rychlost, změny výšky a polohy čel ledovců – identifikace surge na ostrově Jamese Rosse, kde má stanici MU.",
    "methods": "Rychlost povrchu ledovců, změny výšky a polohy čel.",
-   "findings": "Na poloostrově byl dříve pozorován jen jeden surge. Studie hledá další a jejich vazbu na klima."
+   "findings": "Na poloostrově byl dříve pozorován jen jeden surge. Studie hledá další a jejich vazbu na klima.",
+   "title_cs": "Surge ledovců na Ostrově Jamese Rosse a jejich vztah ke klimatu"
   },
   {
    "id": "a-sugiyama-2026-natcomm",
@@ -199,7 +214,8 @@
    "findings": "Rychlost ledovce vzrostla o 10–20 % a povrch se zvedl asi o 0,1 m. Subglaciální voda byla sladká a propojená s dutinou pod šelfem.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-72724-x/MediaObjects/41467_2026_72724_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Sugiyama et al., Nature Communications, obr. 1"
+   "img_credit": "Sugiyama et al., Nature Communications, obr. 1",
+   "title_cs": "Zrychlení antarktického výstupního ledovce po přítoku povrchové tavné vody k bázi"
   },
   {
    "id": "a-hurd-2026-ppp",
@@ -211,7 +227,8 @@
    "url": "https://onlinelibrary.wiley.com/doi/10.1002/ppp.70046",
    "note": "Datování kamenného ledovce na sousedním ostrově Livingston (36Cl, lichenometrie, Schmidtovo kladívko) – metody použitelné i na Nelsonu.",
    "methods": "Datování 36Cl u šesti balvanů, lichenometrie a Schmidtovo kladívko.",
-   "findings": "Čelo se stabilizovalo nebo zpomalilo asi před 3–4 tisíci lety a pohyb se dál postupně zpomaluje."
+   "findings": "Čelo se stabilizovalo nebo zpomalilo asi před 3–4 tisíci lety a pohyb se dál postupně zpomaluje.",
+   "title_cs": "Multiproxy chronologie kamenného ledovce Hurd (Livingstonův ostrov, Jižní Shetlandy)"
   },
   {
    "id": "a-pig-attribution-2026",
@@ -223,7 +240,8 @@
    "url": "https://phys.org/news/2026-06-human-driven-retreat-antarctica-fastest.html",
    "note": "První přímá atribuce ústupu velkého antarktického ledovce lidské činnosti: emise zvětšily ústup Pine Island zhruba o 18–20 % od 40. let.",
    "methods": "Atribuce změn velkého výstupního ledovce lidskému vlivu.",
-   "findings": "Emise skleníkových plynů zvětšily ústup ledovce Pine Island od 40. let asi o 18–20 %."
+   "findings": "Emise skleníkových plynů zvětšily ústup ledovce Pine Island od 40. let asi o 18–20 %.",
+   "title_cs": "Lidská činnost stojí za ústupem nejrychleji tajícího antarktického ledovce (Pine Island)"
   },
   {
    "id": "a-zahradnicek-2026-cz-drought-heat",
@@ -235,7 +253,8 @@
    "url": "https://doi.org/10.5281/zenodo.24794168",
    "methods": "Vymezení vln veder na 185 stanicích ČHMÚ v letech 1961–2024 a jejich souběh se suchem v půdě.",
    "findings": "Souběžné vlny veder a půdní sucho se v Česku během nedávného oteplování zesilují.",
-   "note": "Česká klimatologie z Brna (CzechGlobe, MU) s otevřenými daty – vzor práce se staniční sítí ČHMÚ."
+   "note": "Česká klimatologie z Brna (CzechGlobe, MU) s otevřenými daty – vzor práce se staniční sítí ČHMÚ.",
+   "title_cs": "Zesilování souběžného půdního sucha a vln veder v Česku během nedávného oteplování"
   },
   {
    "id": "a-c3s-2026-11",
@@ -250,7 +269,8 @@
    "note": "Světový kontext: první měsíc v historii nad hranicí 2 °C, mimo jiné kvůli rekordnímu El Niñu.",
    "img": "https://climate.copernicus.eu/sites/default/files/styles/og_image/public/2026-12/Thumb_NOVEMBER_26.jpg?itok=0gSZ2AVB",
    "img_alt": "Copernicus: teplotní anomálie listopad 2026",
-   "img_credit": "Copernicus Climate Change Service / ECMWF"
+   "img_credit": "Copernicus Climate Change Service / ECMWF",
+   "title_cs": "Listopad 2026: první měsíc o více než 2 °C teplejší než předindustriální období"
   },
   {
    "id": "a-trok-2026-grl",
@@ -262,7 +282,8 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125079",
    "methods": "Atribuce konkrétních událostí pomocí generativního difúzního modelu.",
    "findings": "S pravděpodobností přes 95 % emise od Pařížské dohody zesílily evropské letní teplotní extrémy od roku 2021.",
-   "note": "Evropa: nový přístup k atribuci s využitím AI."
+   "note": "Evropa: nový přístup k atribuci s využitím AI.",
+   "title_cs": "Globální emise od Pařížské dohody zesílily nedávné evropské vlny veder"
   },
   {
    "id": "a-chen-2026-heat-mortality",
@@ -277,7 +298,8 @@
    "note": "Evropa: dopady léta 2026 v číslech.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44360-026-00220-z/MediaObjects/44360_2026_220_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Chen et al. et al., Nature Health, obr. 1"
+   "img_credit": "Chen et al. et al., Nature Health, obr. 1",
+   "title_cs": "Úmrtnost ve městech způsobená horkem, kterou lze v létě 2026 v Evropě přičíst změně klimatu"
   },
   {
    "id": "a-huntingford-2026-erl",
@@ -289,7 +311,8 @@
    "url": "https://www.rmets.org/sites/default/files/2026-05/huntingfordetal_2026_environ._res._lett._10.1088_1748-9326_ae6d18.pdf",
    "methods": "Velké ansámbly sedmi modelů (LESFMIP), reanalýza a samoorganizující se mapy pro cirkulační typy.",
    "findings": "Nárůst četnosti evropských vln veder táhnou hlavně skleníkové plyny, úbytek aerosolů ho zesiluje.",
-   "note": "Evropa: proč se vlny veder zrychlují víc, než by odpovídalo samotnému oteplení."
+   "note": "Evropa: proč se vlny veder zrychlují víc, než by odpovídalo samotnému oteplení.",
+   "title_cs": "Nárůst letních vln veder v Evropě způsobený skleníkovými plyny a zesílený poklesem emisí aerosolů"
   },
   {
    "id": "a-wwa-2026-drought",
@@ -301,7 +324,8 @@
    "url": "https://www.czu.cz/en/r-9189-science-research/r-10636-news/it-s-not-just-less-rain-climate-change-is-intensifying-droug.html",
    "methods": "Atribuční analýza srážek, teplot a výparu.",
    "findings": "Sucho 2026 vzniklo kombinací podprůměrných srážek a rekordních teplot, které zvýšily výpar. Půdní sucha ve východní Evropě jsou díky oteplení asi 11× pravděpodobnější.",
-   "note": "Česko a střední Evropa: Labe jako příklad dopadu na řeky."
+   "note": "Česko a střední Evropa: Labe jako příklad dopadu na řeky.",
+   "title_cs": "Změna klimatu zesiluje sucho v Evropě (World Weather Attribution, 2026)"
   },
   {
    "id": "a-huang-2026-npj-centroid",
@@ -316,7 +340,8 @@
    "note": "Svět: zajímavý nový pohled nad rámec globálního průměru.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41612-026-01602-6/MediaObjects/41612_2026_1602_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Huang et al., npj Clim. Atmos. Sci., obr. 1"
+   "img_credit": "Huang et al., npj Clim. Atmos. Sci., obr. 1",
+   "title_cs": "Zužující se sezónní dráha těžiště globální povrchové teploty při antropogenním oteplování"
   },
   {
    "id": "a-trnka-2026-ef-wheat",
@@ -328,7 +353,8 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025EF006095",
    "methods": "Nový ukazatel silného nedostatku vody (SWS): plocha orné půdy zasažená suchem v citlivých fázích růstu, na základě indexu SPEI.",
    "findings": "Rozsah silného nedostatku vody v pšeničných oblastech úzce souvisí se světovou cenou pšenice. S oteplováním mohou být takové cenové šoky častější a silnější.",
-   "note": "Prof. Miroslav Trnka z CzechGlobe: sucho od půdní vlhkosti až po globální ekonomiku."
+   "note": "Prof. Miroslav Trnka z CzechGlobe: sucho od půdní vlhkosti až po globální ekonomiku.",
+   "title_cs": "Silný nedostatek vody vyvolaný klimatem jako předzvěst světové ceny pšenice"
   },
   {
    "id": "a-moravec-2026-gdj-catalogue",
@@ -340,7 +366,8 @@
    "url": "https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.70108",
    "methods": "Datový článek: katalog událostí půdního sucha na pevninách celého světa (ČZU, CzechGlobe, UFZ).",
    "findings": "",
-   "note": "Česká data o suchu v globálním měřítku – použitelné jako kontext i ke srovnání."
+   "note": "Česká data o suchu v globálním měřítku – použitelné jako kontext i ke srovnání.",
+   "title_cs": "Katalog událostí půdního sucha na pevninách světa"
   },
   {
    "id": "a-hlavsova-2026-egusphere",
@@ -352,7 +379,8 @@
    "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3041/egusphere-2026-3041.pdf",
    "methods": "Doplňování evropských databází dopadů sucha z vícejazyčných online zdrojů.",
    "findings": "",
-   "note": "CzechGlobe a slovenští kolegové: jak lépe mapovat skutečné dopady sucha."
+   "note": "CzechGlobe a slovenští kolegové: jak lépe mapovat skutečné dopady sucha.",
+   "title_cs": "Doplnění databází dopadů sucha z vícejazyčných online zdrojů: evropský experiment"
   },
   {
    "id": "a-intersucho-2026-08",
@@ -439,7 +467,8 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122660",
    "methods": "Historické letecké snímky z roku 1989 a družicová data s vysokým rozlišením pro 203 ledovců (66–68° j. š.).",
    "findings": "V letech 1989–2020 dominovala ztráta hmoty na čelech ledovců.",
-   "note": "Metodika historických leteckých snímků – inspirace pro mapování čel na Nelsonu."
+   "note": "Metodika historických leteckých snímků – inspirace pro mapování čel na Nelsonu.",
+   "title_cs": "Tři desetiletí změn ledovců na západě Antarktického poloostrova z historických leteckých a družicových snímků"
   },
   {
    "id": "a-zhang-2026-natcomm-melt",
@@ -452,7 +481,8 @@
    "note": "Proč v posledních letech na poloostrově roste povrchové tání – termodynamika vs. cirkulace.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76310-z/MediaObjects/41467_2026_76310_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Zhang et al., Nature Communications, obr. 1"
+   "img_credit": "Zhang et al., Nature Communications, obr. 1",
+   "title_cs": "Nedávné zesílení povrchového tání na Antarktickém poloostrově řídí termodynamika"
   },
   {
    "id": "a-naughten-2026-ncc",
@@ -467,7 +497,8 @@
    "note": "Svět: první odhad bodů zvratu pro dva největší antarktické šelfy.",
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41558-026-02809-4/MediaObjects/41558_2026_2809_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
-   "img_credit": "Naughten et al., Nature Climate Change, obr. 1"
+   "img_credit": "Naughten et al., Nature Climate Change, obr. 1",
+   "title_cs": "Omezení oteplení může odvrátit body zvratu pro dva největší antarktické šelfové ledovce"
   },
   {
    "id": "a-davies-2026-ap-future",
@@ -482,7 +513,8 @@
    "note": "Srozumitelný přehled budoucnosti Antarktického poloostrova.",
    "img": "https://www.antarcticglaciers.org/wp-content/uploads/2026/02/Chinstrap-and-chick-Elephant-Island-by-Bethan-Davies-scaled.jpg",
    "img_alt": "Tučňák uzdičkový s mládětem, Elephant Island",
-   "img_credit": "Bethan Davies / AntarcticGlaciers.org"
+   "img_credit": "Bethan Davies / AntarcticGlaciers.org",
+   "title_cs": "Budoucnost Antarktického poloostrova (Davies et al., 2026) – přehled"
   },
   {
    "id": "s-ag-snow-firn",
@@ -505,7 +537,8 @@
    "authors": "Bethan Davies",
    "venue": "AntarcticGlaciers.org – Glacier Processes",
    "url": "https://www.antarcticglaciers.org/glacier-processes/glacier-flow-2/",
-   "note": "Deformace ledu, bazální klouzání a deformace podloží – klíč k pochopení rychlosti ledovců."
+   "note": "Deformace ledu, bazální klouzání a deformace podloží – klíč k pochopení rychlosti ledovců.",
+   "title_cs": "Jak ledovce tečou"
   },
   {
    "id": "s-ag-mass-balance",
@@ -609,6 +642,117 @@
    "venue": "metoffice.gov.uk",
    "url": "https://www.metoffice.gov.uk/weather/learn-about",
    "note": "Výkladové stránky o počasí a klimatu: oblaka, fronty, tlak, jet stream, klimatická změna."
+  },
+  {
+   "id": "s-muni-z0076",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Meteorologie a klimatologie (Z0076) – základní kurz fyzické geografie na MU",
+   "authors": "J. Řehoř, K. Láska – Geografický ústav PřF MU",
+   "venue": "IS MUNI, sylabus předmětu",
+   "url": "https://is.muni.cz/predmet/sci/Z0076",
+   "note": "Hlavní meteo/klima předmět fyzické geografie na MU: atmosféra, radiační bilance, voda v atmosféře, tlak, cirkulace, numerické modely, klima Země a IPCC. Povinná literatura: Bednář – Meteorologie."
+  },
+  {
+   "id": "s-muni-z0076-p1",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Úvod do studia meteorologie a klimatologie – přednáška 1 (Z0076)",
+   "authors": "Geografický ústav PřF MU",
+   "venue": "IS MUNI, studijní materiály (PDF)",
+   "url": "https://is.muni.cz/el/sci/podzim2018/Z0076/um/met_prednaska_01.pdf?lang=cs",
+   "note": "Veřejně dostupná první přednáška kurzu: meteorologie a klimatologie jako obory, historie (Bjerknes, Köppen), klimatický systém."
+  },
+  {
+   "id": "s-muni-z0075",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Měřicí technika v meteorologii a klimatologii (Z0075)",
+   "authors": "K. Láska – Geografický ústav PřF MU",
+   "venue": "IS MUNI, sylabus předmětu",
+   "url": "https://is.muni.cz/predmet/sci/Z0075",
+   "note": "Navazující magisterský předmět o meteorologických stanicích, čidlech a interpretaci měření – přímo k tvé meteostanici a měření na Nelsonu."
+  },
+  {
+   "id": "s-muni-z8076",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Metody FG 1 – klimatologie, meteorologie, hydrologie (Z8076)",
+   "authors": "P. Dobrovolný – Geografický ústav PřF MU",
+   "venue": "IS MUNI, sylabus předmětu",
+   "url": "https://is.muni.cz/predmet/sci/Z8076",
+   "note": "Magisterský předmět fyzické geografie: přízemní vrstva atmosféry, přístroje (balóny, UAV, ceilometr), hydrologické modely – metody, které budeš v magistru používat."
+  },
+  {
+   "id": "s-muni-z0103",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Regionální klimatologie (Z0103)",
+   "authors": "K. Láska – Geografický ústav PřF MU",
+   "venue": "IS MUNI, sylabus předmětu",
+   "url": "https://is.muni.cz/predmet/sci/Z0103",
+   "note": "Geografické a sezónní rozdíly klimatu podle přítoku sluneční energie a jejího transportu atmosférou a oceánem."
+  },
+  {
+   "id": "s-bednar-meteorologie",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Jan Bednář: Meteorologie (Portál, 2003)",
+   "authors": "Jan Bednář",
+   "venue": "Učebnice – povinná literatura Z0076 na MU",
+   "url": "https://is.muni.cz/predmet/sci/Z0076",
+   "note": "Česká učebnice meteorologie, kterou MU uvádí jako povinnou literaturu – dobrý start ještě před nástupem do magistra."
+  },
+  {
+   "id": "s-barry-chorley",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Barry & Chorley: Atmosphere, Weather and Climate",
+   "authors": "Roger G. Barry, Richard J. Chorley",
+   "venue": "Učebnice – literatura Z0076 na MU",
+   "url": "https://is.muni.cz/course/sci/autumn2005/Z0076",
+   "note": "Klasická anglická učebnice klimatologie pro geografy, kterou MU uvádí v literatuře kurzu."
+  },
+  {
+   "id": "s-vysoudil-skripta",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Vysoudil: Základy fyzické geografie 1 – Meteorologie a klimatologie (skripta UP, PDF)",
+   "authors": "Miroslav Vysoudil",
+   "venue": "Univerzita Palackého v Olomouci",
+   "url": "https://geography.upol.cz/soubory/lide/vysoudil/METEO/Meteo_klimat.pdf",
+   "note": "Volně dostupná česká skripta celé meteorologie a klimatologie pro geografy – ideální k samostudiu."
+  },
+  {
+   "id": "s-tolasz-zmena-klimatu",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Radim Tolasz: Změna klimatu – čísla a fakta (přednáška na MU)",
+   "authors": "Radim Tolasz (ČHMÚ, zástupce ČR v IPCC)",
+   "venue": "IS MUNI, E1000, 2024 (PDF)",
+   "url": "https://is.muni.cz/el/sci/podzim2024/E1000/um/E1000_06_Tolasz_Climate_change.pdf",
+   "note": "Přednáška klimatologa ČHMÚ o změně klimatu v Česku a ve světě – data, grafy a souvislosti."
+  },
+  {
+   "id": "s-nasa-glacier-below",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Jak ledovec taje zespodu (animace NASA)",
+   "authors": "NASA Scientific Visualization Studio",
+   "venue": "NASA SVS",
+   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013761/script_30531_00.html",
+   "note": "Tavná voda proniká ledovcem k bázi, teče pod ním do moře a vystupující plume taje čelo ledovce zespodu."
+  },
+  {
+   "id": "s-natgeo-climate101-glaciers",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Climate 101: Glaciers",
+   "authors": "National Geographic Education",
+   "venue": "National Geographic",
+   "url": "https://education.nationalgeographic.org/resource/climate-101-glaciers/",
+   "note": "Srozumitelný úvod do ledovců a jejich citlivosti na změnu klimatu.",
+   "title_cs": "Klima 101: Ledovce"
   }
  ],
  "jobs": [
@@ -2436,6 +2580,171 @@
    "date": "",
    "url": "https://www.youtube.com/shorts/DxU7i-FaluM",
    "note": "Meteoroložka NOAA o své kariéře."
+  },
+  {
+   "id": "r-yt-s6EC8f2hjWk",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Lidé špatně rozumí předpovědi počasí, meteorologové zase lidem. Proč?",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/s6EC8f2hjWk",
+   "note": "Komunikace předpovědí a výstrah."
+  },
+  {
+   "id": "r-yt-1msGJq1iNis",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Proč se i dnešní supermoderní předpověď počasí někdy splete?",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/1msGJq1iNis",
+   "note": "Meze numerické předpovědi."
+  },
+  {
+   "id": "r-yt-uz4C9sD1WuM",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Výstrahy ČHMÚ před povodněmi a bouřkami jsou taky adaptační opatření",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/uz4C9sD1WuM",
+   "note": "Výstražná služba jako adaptace na změnu klimatu."
+  },
+  {
+   "id": "r-yt-dN3Pv8q7lvE",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Postup cyklony Éowyn západní Evropou 23.–25. ledna 2025",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/dN3Pv8q7lvE",
+   "note": "Družicová animace mohutné atlantské cyklony."
+  },
+  {
+   "id": "r-yt-lPtmhoZrq1Q",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Postup studené fronty Českem 24. 9. 2024",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/lPtmhoZrq1Q",
+   "note": "Jak vypadá přechod studené fronty na radaru/družici."
+  },
+  {
+   "id": "r-yt-aPelXjAhd88",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Postup tlakové níže Amy, která ovlivní počasí i v Česku",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/aPelXjAhd88",
+   "note": "Animace vývoje tlakové níže."
+  },
+  {
+   "id": "r-yt-QIr-eX0ifb0",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Do Česka dorazí od jihu tlaková níže plná vody!",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/QIr-eX0ifb0",
+   "note": "Středomořská níže a riziko vydatných srážek."
+  },
+  {
+   "id": "r-yt-e0ovW_fFAcM",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Bouřky z horka nad Českem",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/e0ovW_fFAcM",
+   "note": "Vznik bouřek z tepla v létě."
+  },
+  {
+   "id": "r-yt-Z310TtdLSRo",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Západem Čech se ženou silné bouřky, meteorologové varují před kroupami",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/Z310TtdLSRo",
+   "note": "Radarová situace při silných bouřkách."
+  },
+  {
+   "id": "r-yt-jkOzE3yUT-8",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Českem se prohnaly bouřky, silný vítr lámal stromy",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/jkOzE3yUT-8",
+   "note": "Dopady silných bouřek v Česku."
+  },
+  {
+   "id": "r-yt-3_vxGS-Z0-8",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Supercells: what you need to know",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/3_vxGS-Z0-8",
+   "note": "Co je supercela a proč je nebezpečná."
+  },
+  {
+   "id": "r-yt-0G54pr_eJus",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "How a supercell becomes a tornado: explained",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/0G54pr_eJus",
+   "note": "Jak ze supercely vzniká tornádo."
+  },
+  {
+   "id": "r-yt-P_SpL7jlTDY",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "The anatomy of a supercell tornado formation",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/P_SpL7jlTDY",
+   "note": "Stavba supercely – mezocyklóna, RFD, wall cloud."
+  },
+  {
+   "id": "r-yt-ZpY4Fvufsec",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Witnessing a supercell's perfect tornado-forming structure",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/ZpY4Fvufsec",
+   "note": "Záběr klasické struktury supercely."
+  },
+  {
+   "id": "r-yt-6n1o_E1xnes",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": true,
+   "title": "Nine out of ten supercells produced tornadoes",
+   "channel": "",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/6n1o_E1xnes",
+   "note": "Den, kdy téměř každá supercela měla tornádo."
   }
  ]
 }
