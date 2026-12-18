@@ -171,10 +171,13 @@ const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...see
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const mix=(list,rand)=>{const g={a:[],j:[],v:[]};list.forEach(e=>g[e[1]].push(e));for(const k in g){if(rand)shuffle(g[k]);else g[k].sort((x,y)=>y[0].added.localeCompare(x[0].added)||(y[0].img?1:0)-(x[0].img?1:0))}
   const PAT=['v','a','v','a','j','v','a','v','a'],out=[];let i=0;while(g.a.length+g.j.length+g.v.length){const k=PAT[i++%PAT.length];if(g[k].length)out.push(g[k].shift())}return out};
+const srcKey=e=>{const x=e[0];return String(x.channel||x.org||(x.authors&&x.authors!=='Studijní karta'?x.authors:'')||x.venue||x.authors||'').split(/[(·,@]/)[0].trim().toLowerCase()};
+/* rozprostření: stejný autor/kanál nejdřív po ~14 příspěvcích, jinak ten nejdéle neviděný */
+const spread=list=>{const rest=[...list],out=[],last=new Map();while(rest.length){let bi=0,bg=-1;for(let i=0;i<Math.min(rest.length,80);i++){const k=srcKey(rest[i]);const g=last.has(k)?out.length-last.get(k):1e9;if(g>=14){bi=i;break}if(g>bg){bg=g;bi=i}}const e=rest.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e)}return out};
 const order=d=>{
   const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).map(x=>[x,'v'])];
   const unseen=all.filter(e=>!seenIds.has(e[0].id)),seen=all.filter(e=>seenIds.has(e[0].id));
-  return [...mix(unseen,false),...mix(seen,true)];
+  return [...spread(mix(unseen,false)),...spread(mix(seen,true))];
 };
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
@@ -204,7 +207,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797603983';
+const VER='1797604059';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
