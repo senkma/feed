@@ -162,6 +162,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 #tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,10px);background:rgba(20,20,22,.88);color:#fff;font:500 14px/1.2 system-ui,sans-serif;padding:9px 14px;border-radius:20px;opacity:0;transition:.25s;pointer-events:none;z-index:60}#tip.on{opacity:1;transform:translate(-50%,0)}
 #yp{position:absolute;z-index:4;visibility:hidden;background:#000;overflow:hidden}#yp iframe{width:100%;height:100%;border:0;display:block}
 #lb{position:fixed;inset:0;z-index:2147483000;background:#000;display:none;align-items:center;justify-content:center;touch-action:none;overflow:hidden}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center;transition:transform .12s ease-out;will-change:transform;user-select:none;-webkit-user-select:none}#lb button{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:20px}.med img{cursor:zoom-in}
+#snd{display:none!important}
 </style>
 </head>
 <body>
@@ -300,7 +301,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797614422';
+const VER='1797614772';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
