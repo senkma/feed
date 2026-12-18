@@ -151,10 +151,17 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .it .med img{border-radius:12px;box-shadow:0 10px 30px -12px rgba(0,0,0,.8)}
 .it .med{flex:0 0 auto;width:100%}.it .med img{max-height:36vh;width:auto;height:auto;max-width:100%;object-fit:contain}.it .bd{flex:0 1 auto;min-height:0;overflow-y:auto}
 #snd{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:20;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:18px;line-height:40px;padding:0;color:#fff}
+#inst{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));z-index:20;display:none;align-items:center;gap:8px;height:40px;padding:0 6px 0 14px;border-radius:20px;background:#fff;color:#000;font:600 14px Inter,system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+#inst.on{display:flex}#inst b{font-weight:600;cursor:pointer}#inst i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#eee;cursor:pointer}
+#ios{position:fixed;inset:0;z-index:30;display:none;align-items:flex-end;background:rgba(0,0,0,.55)}#ios.on{display:flex}
+#ios div{width:100%;background:#16181c;color:#f2f5f7;border-radius:18px 18px 0 0;padding:22px 22px max(26px,env(safe-area-inset-bottom));font:16px/1.5 Inter,system-ui,sans-serif}
+#ios h4{margin:0 0 10px;font-size:19px}#ios ol{margin:0 0 16px;padding-left:22px}#ios li{margin-bottom:8px}#ios button{width:100%;height:46px;border:0;border-radius:12px;background:#fff;color:#000;font:600 16px Inter,sans-serif}
 </style>
 </head>
 <body>
 <div id="ptr"><span>Stáhni pro nové příspěvky</span></div>
+<div id="inst"><b>📲 Přidat na plochu</b><i aria-label="Zavřít">✕</i></div>
+<div id="ios"><div><h4>Přidat Feed na plochu</h4><ol><li>Dole (nebo nahoře) ťukni na <b>Sdílet</b> – čtvereček se šipkou nahoru ⬆️.</li><li>Sjeď níž a vyber <b>Přidat na plochu</b>.</li><li>Potvrď <b>Přidat</b>. Feed se pak otevírá jako aplikace přes celou obrazovku.</li></ol><button>Rozumím</button></div></div>
 <main id="list"><p class="empty">Načítám…</p></main>
 <footer id="ft"></footer>
 <script>
@@ -235,7 +242,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797608342';
+const VER='1797608497';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
@@ -244,6 +251,19 @@ const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))
 setInterval(()=>{if(!document.hidden){poll();chkVer()}},120000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){poll();chkVer()}});
 }
+
+/* přidat na plochu */
+{const I=document.getElementById('inst'),O=document.getElementById('ios');
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let dp=null,hid=false;try{hid=localStorage.getItem('pf-inst-hide')==='1'}catch(e){}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(!standalone&&!hid)I.classList.add('on')});
+if(!standalone&&!hid&&ios)I.classList.add('on');
+I.querySelector('b').onclick=async()=>{if(dp){dp.prompt();const r=await dp.userChoice;dp=null;if(r.outcome==='accepted')I.classList.remove('on')}else O.classList.add('on')};
+I.querySelector('i').onclick=()=>{I.classList.remove('on');try{localStorage.setItem('pf-inst-hide','1')}catch(e){}};
+O.onclick=e=>{if(e.target===O||e.target.tagName==='BUTTON')O.classList.remove('on')};
+addEventListener('appinstalled',()=>I.classList.remove('on'));}
 </script>
 </body>
 </html>
