@@ -23,7 +23,10 @@
    "url": "https://link.springer.com/article/10.1007/s00376-026-6545-z",
    "note": "Esperanza 15,4 °C (o 19,1 °C nad normálem 1991–2020), denní průměr nad nulou 8 dní. ERA5 + staniční data – dobrý vzor práce se stanicemi.",
    "methods": "Reanalýza ERA5 a staniční pozorování.",
-   "findings": "Esperanza zaznamenala 15,4 °C, o 19,1 °C nad normálem 1991–2020. Denní průměr zůstal 8 dní nad nulou."
+   "findings": "Esperanza zaznamenala 15,4 °C, o 19,1 °C nad normálem 1991–2020. Denní průměr zůstal 8 dní nad nulou.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00376-026-6545-z/MediaObjects/376_2026_6545_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Zhang et al., Adv. Atmos. Sci., obr. 1"
   },
   {
    "id": "a-hofsteenge-2026-preprint",
@@ -156,7 +159,10 @@
    "url": "https://www.nature.com/articles/s41467-026-71359-2",
    "note": "Polar WRF simulace: čtyři tvary atmosférických řek, které vedou k föhnovému oteplení šelfu Larsen C. Open access.",
    "methods": "Simulace Polar WRF ve vysokém rozlišení pro letní sezóny.",
-   "findings": "Föhnové oteplení šelfu Larsen C souvisí se čtyřmi tvary atmosférických řek. Ne každá řeka ohřeje celý šelf."
+   "findings": "Föhnové oteplení šelfu Larsen C souvisí se čtyřmi tvary atmosférických řek. Ne každá řeka ohřeje celý šelf.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-71359-2/MediaObjects/41467_2026_71359_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Zou et al., Nature Communications, obr. 1"
   },
   {
    "id": "a-bernat-2026-tc",
@@ -190,7 +196,10 @@
    "url": "https://www.nature.com/articles/s41467-026-72724-x",
    "note": "Terénní měření: po přísunu tavné vody k bázi zrychlil ledovec o 10–20 % a povrch se zvedl asi o 0,1 m. Přímá vazba tání → hydrologie → dynamika.",
    "methods": "Terénní měření na výstupním ledovci.",
-   "findings": "Rychlost ledovce vzrostla o 10–20 % a povrch se zvedl asi o 0,1 m. Subglaciální voda byla sladká a propojená s dutinou pod šelfem."
+   "findings": "Rychlost ledovce vzrostla o 10–20 % a povrch se zvedl asi o 0,1 m. Subglaciální voda byla sladká a propojená s dutinou pod šelfem.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-72724-x/MediaObjects/41467_2026_72724_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Sugiyama et al., Nature Communications, obr. 1"
   },
   {
    "id": "a-hurd-2026-ppp",
@@ -238,7 +247,10 @@
    "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels",
    "methods": "Reanalýza ERA5.",
    "findings": "Listopad 2026 byl o 2,05 °C teplejší než předindustriální období, nejteplejší byl i podzim. Rok 2026 má přes 70% šanci vyrovnat nebo překonat rok 2024.",
-   "note": "Světový kontext: první měsíc v historii nad hranicí 2 °C, mimo jiné kvůli rekordnímu El Niñu."
+   "note": "Světový kontext: první měsíc v historii nad hranicí 2 °C, mimo jiné kvůli rekordnímu El Niñu.",
+   "img": "https://climate.copernicus.eu/sites/default/files/styles/og_image/public/2026-12/Thumb_NOVEMBER_26.jpg?itok=0gSZ2AVB",
+   "img_alt": "Copernicus: teplotní anomálie listopad 2026",
+   "img_credit": "Copernicus Climate Change Service / ECMWF"
   },
   {
    "id": "a-trok-2026-grl",
@@ -262,7 +274,10 @@
    "url": "https://www.nature.com/articles/s44360-026-00220-z",
    "methods": "Pravděpodobnostní atribuce a vztahy teplota–úmrtnost podle měst a věku pro 854 evropských měst, červen–srpen.",
    "findings": "Asi 50 391 úmrtí navíc kvůli horku, zhruba dvě třetiny připadají na změnu klimatu.",
-   "note": "Evropa: dopady léta 2026 v číslech."
+   "note": "Evropa: dopady léta 2026 v číslech.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44360-026-00220-z/MediaObjects/44360_2026_220_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Chen et al. et al., Nature Health, obr. 1"
   },
   {
    "id": "a-huntingford-2026-erl",
@@ -298,7 +313,10 @@
    "url": "https://www.nature.com/articles/s41612-026-01602-6",
    "methods": "Nová metrika: teplotně vážené těžiště globální povrchové teploty a jeho sezónní pohyb.",
    "findings": "Sezónní dráha teplotního těžiště se při oteplování zužuje.",
-   "note": "Svět: zajímavý nový pohled nad rámec globálního průměru."
+   "note": "Svět: zajímavý nový pohled nad rámec globálního průměru.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41612-026-01602-6/MediaObjects/41612_2026_1602_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Huang et al., npj Clim. Atmos. Sci., obr. 1"
   },
   {
    "id": "a-trnka-2026-ef-wheat",
@@ -346,7 +364,10 @@
    "url": "https://english.radio.cz/three-highest-levels-drought-affect-88-percent-czechia-8894697",
    "methods": "Model půdní vlhkosti InterSucho do hloubky 1 m.",
    "findings": "Výrazné až výjimečné sucho na více než 88 % území, extrémní na 60 %. Podle Trnky letošek s loňskem tvoří výrazné suché období, minima let 2015–2019 ale zatím nepřekonal.",
-   "note": "Kontext k sezóně 2026. Týdenní aktuality vycházejí na intersucho.cz."
+   "note": "Kontext k sezóně 2026. Týdenní aktuality vycházejí na intersucho.cz.",
+   "img": "https://english.radio.cz/sites/default/files/images/4f5197446b1f6808606b2a0aab5e5a67.png",
+   "img_alt": "Ilustrační obrázek ke zprávě o suchu",
+   "img_credit": "Radio Prague International"
   },
   {
    "id": "a-zahradnicek-2026-horke-dny",
@@ -428,7 +449,10 @@
    "authors": "Zhang, Huai, Wang, Noël, van den Broeke, Fettweis, Kittel et al.",
    "venue": "Nature Communications 17, 9368 (2026)",
    "url": "https://doi.org/10.1038/s41467-026-76310-z",
-   "note": "Proč v posledních letech na poloostrově roste povrchové tání – termodynamika vs. cirkulace."
+   "note": "Proč v posledních letech na poloostrově roste povrchové tání – termodynamika vs. cirkulace.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76310-z/MediaObjects/41467_2026_76310_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Zhang et al., Nature Communications, obr. 1"
   },
   {
    "id": "a-naughten-2026-ncc",
@@ -440,7 +464,10 @@
    "url": "https://doi.org/10.1038/s41558-026-02809-4",
    "methods": "Model UKESM se svázaným ledovým štítem, oceánem a atmosférou.",
    "findings": "Pod šelfy Ross a Filchner-Ronne může oteplení spustit náhlý přechod k teplejší vodě; prahy vyšly kolem 4 a 5,5 °C globálního oteplení.",
-   "note": "Svět: první odhad bodů zvratu pro dva největší antarktické šelfy."
+   "note": "Svět: první odhad bodů zvratu pro dva největší antarktické šelfy.",
+   "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41558-026-02809-4/MediaObjects/41558_2026_2809_Fig1_HTML.png",
+   "img_alt": "Obrázek 1 z článku",
+   "img_credit": "Naughten et al., Nature Climate Change, obr. 1"
   },
   {
    "id": "a-davies-2026-ap-future",
@@ -452,7 +479,10 @@
    "url": "https://www.antarcticglaciers.org/glaciers-and-climate/changing-antarctica/the-changing-antarctic-peninsula/",
    "methods": "Ansámblové projekce mořského ledu, šelfů a pevninského ledu pro různé scénáře.",
    "findings": "Vyšší emise zvýší povrchové tání na ledovcích a šelfech poloostrova a uspíší tání mořského ledu.",
-   "note": "Srozumitelný přehled budoucnosti Antarktického poloostrova."
+   "note": "Srozumitelný přehled budoucnosti Antarktického poloostrova.",
+   "img": "https://www.antarcticglaciers.org/wp-content/uploads/2026/02/Chinstrap-and-chick-Elephant-Island-by-Bethan-Davies-scaled.jpg",
+   "img_alt": "Tučňák uzdičkový s mládětem, Elephant Island",
+   "img_credit": "Bethan Davies / AntarcticGlaciers.org"
   }
  ],
  "jobs": [
