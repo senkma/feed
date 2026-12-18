@@ -371,40 +371,7 @@
    "place": "Reading (UK) nebo Bonn (DE)",
    "deadline": "2027-01-03",
    "url": "https://jobs.ecmwf.int/Job/JobDetail?JobId=10451",
-   "note": "Smlouva do 09/2028, grade A2. Požaduje VŠ titul v oboru klimatu či atmosféry; PhD není podmínkou."
-  },
-  {
-   "id": "j-ecmwf-ghg",
-   "added": "2026-12-18",
-   "region": "evropa",
-   "title": "Scientist – Evaluation of Global Greenhouse Gas Products",
-   "org": "ECMWF",
-   "place": "Bonn (DE)",
-   "deadline": "2027-01-03",
-   "url": "https://www.unjobnet.org/organizations/ECMWF/jobs",
-   "note": "Entry Professional (A2)."
-  },
-  {
-   "id": "j-chmu-predpoved",
-   "added": "2026-12-18",
-   "region": "cesko",
-   "title": "Meteorolog předpovědní a výstražné služby",
-   "org": "ČHMÚ",
-   "place": "Česko",
-   "deadline": "",
-   "url": "https://www.chmi.cz/o-chmu/nabidka-zamestnani",
-   "note": "Aktuálně na webu ČHMÚ. Dlouhodobě se hledá i v Ústí nad Labem."
-  },
-  {
-   "id": "j-chmu-klima",
-   "added": "2026-12-18",
-   "region": "cesko",
-   "title": "Odborný pracovník na oddělení všeobecné klimatologie",
-   "org": "ČHMÚ",
-   "place": "Česko",
-   "deadline": "",
-   "url": "https://www.chmi.cz/o-chmu/nabidka-zamestnani",
-   "note": "Klimatologie – nejblíž tvému hlavnímu zájmu."
+   "note": "Smlouva do 09/2028, grade A2. Nežádá meteorologické vzdělání: stačí VŠ titul v klimatu, fyzice, matematice, vědách o životním prostředí, datech nebo IT; PhD není podmínkou."
   },
   {
    "id": "j-bas-season",
@@ -429,17 +396,6 @@
    "note": "Pohovory v týdnu od 18. 1. 2027. Terénní měření pod šelfovými ledovci."
   },
   {
-   "id": "j-sanap-met",
-   "added": "2026-12-18",
-   "region": "polar",
-   "title": "Assistant Meteorological Technician – Marion Island 2027–28",
-   "org": "SANAP (Jihoafrický antarktický program)",
-   "place": "Marion Island",
-   "deadline": "",
-   "url": "https://www.sanap.ac.za/category/jobs",
-   "note": "Celoroční přezimování. Ověř podmínky – pravděpodobně jen pro občany JAR."
-  },
-  {
    "id": "j-awipev-overwinter",
    "added": "2026-12-18",
    "region": "polar",
@@ -448,7 +404,7 @@
    "place": "Svalbard",
    "deadline": "",
    "url": "https://jobijoba.de/detailanzeige/9/75668f1d2b2a3be959ad0d2a6cb7b874",
-   "note": "AWI každoročně od 1. ledna obsazuje vědce (meteorologie či přírodní vědy) do čela zimujícího týmu německo-francouzské arktické stanice."
+   "note": "AWI každoročně od 1. ledna obsazuje do čela zimujícího týmu vědce z meteorologie nebo přírodních věd – meteorologické vzdělání tedy není podmínkou."
   },
   {
    "id": "j-eumetsat",
