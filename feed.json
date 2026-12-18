@@ -517,100 +517,6 @@
    "title_cs": "Budoucnost Antarktického poloostrova (Davies et al., 2026) – přehled"
   },
   {
-   "id": "s-ag-snow-firn",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Od sněhu přes firn k ledovcovému ledu",
-   "authors": "Bethan Davies",
-   "venue": "AntarcticGlaciers.org – Glacier Processes",
-   "url": "https://www.antarcticglaciers.org/glacier-processes/from-snow-to-glacier-ice/",
-   "note": "Základ glaciologie: jak se sníh mění na firn a led, hustoty a časové škály.",
-   "img": "https://www.antarcticglaciers.org/wp-content/uploads/2020/12/Debris-Covered-Glacier-at-Sagarmatha-National-Park-scaled.jpg",
-   "img_alt": "Od sněhu přes firn k ledovcovému ledu",
-   "img_credit": "AntarcticGlaciers.org – Glacier Processes"
-  },
-  {
-   "id": "s-ag-flow",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Jak ledovce tečou (Glacier flow)",
-   "authors": "Bethan Davies",
-   "venue": "AntarcticGlaciers.org – Glacier Processes",
-   "url": "https://www.antarcticglaciers.org/glacier-processes/glacier-flow-2/",
-   "note": "Deformace ledu, bazální klouzání a deformace podloží – klíč k pochopení rychlosti ledovců.",
-   "title_cs": "Jak ledovce tečou"
-  },
-  {
-   "id": "s-ag-mass-balance",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Hmotová bilance ledovce",
-   "authors": "Bethan Davies",
-   "venue": "AntarcticGlaciers.org – Glacier Processes",
-   "url": "https://www.antarcticglaciers.org/glacier-processes/mass-balance/",
-   "note": "Akumulace, ablace, ELA – přesně to, co budeš na Nelsonu měřit nepřímo přes tavné toky."
-  },
-  {
-   "id": "s-ag-hydrology",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Hydrologie ledovců",
-   "authors": "Bethan Davies",
-   "venue": "AntarcticGlaciers.org – Glacier Processes",
-   "url": "https://www.antarcticglaciers.org/glacier-processes/glacier-hydrology/",
-   "note": "Supraglaciální, englaciální a subglaciální odvodnění – teorie k tvému měření průtoku, teploty a vodivosti."
-  },
-  {
-   "id": "s-ag-lakes",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Ledovcová jezera",
-   "authors": "Bethan Davies",
-   "venue": "AntarcticGlaciers.org – Glacier Processes",
-   "url": "https://www.antarcticglaciers.org/glacier-processes/glacial-lakes/",
-   "note": "Vznik ledovcových jezer a rizika jejich protržení (GLOF)."
-  },
-  {
-   "id": "s-muni-z0076-p1",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Úvod do studia meteorologie a klimatologie – přednáška 1 (Z0076)",
-   "authors": "Geografický ústav PřF MU",
-   "venue": "IS MUNI, studijní materiály (PDF)",
-   "url": "https://is.muni.cz/el/sci/podzim2018/Z0076/um/met_prednaska_01.pdf?lang=cs",
-   "note": "Veřejně dostupná první přednáška kurzu: meteorologie a klimatologie jako obory, historie (Bjerknes, Köppen), klimatický systém."
-  },
-  {
-   "id": "s-vysoudil-skripta",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Vysoudil: Základy fyzické geografie 1 – Meteorologie a klimatologie (skripta UP, PDF)",
-   "authors": "Miroslav Vysoudil",
-   "venue": "Univerzita Palackého v Olomouci",
-   "url": "https://geography.upol.cz/soubory/lide/vysoudil/METEO/Meteo_klimat.pdf",
-   "note": "Volně dostupná česká skripta celé meteorologie a klimatologie pro geografy – ideální k samostudiu."
-  },
-  {
-   "id": "s-tolasz-zmena-klimatu",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Radim Tolasz: Změna klimatu – čísla a fakta (přednáška na MU)",
-   "authors": "Radim Tolasz (ČHMÚ, zástupce ČR v IPCC)",
-   "venue": "IS MUNI, E1000, 2024 (PDF)",
-   "url": "https://is.muni.cz/el/sci/podzim2024/E1000/um/E1000_06_Tolasz_Climate_change.pdf",
-   "note": "Přednáška klimatologa ČHMÚ o změně klimatu v Česku a ve světě – data, grafy a souvislosti."
-  },
-  {
-   "id": "s-nasa-glacier-below",
-   "added": "2026-12-18",
-   "topic": "studium",
-   "title": "Jak ledovec taje zespodu (animace NASA)",
-   "authors": "NASA Scientific Visualization Studio",
-   "venue": "NASA SVS",
-   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013761/script_30531_00.html",
-   "note": "Tavná voda proniká ledovcem k bázi, teče pod ním do moře a vystupující plume taje čelo ledovce zespodu."
-  },
-  {
    "id": "k-atmosfera-vrstvy",
    "added": "2026-12-18",
    "topic": "studium",
@@ -1435,6 +1341,148 @@
    "note": "Logistika a počasí – praktická zkušenost pro vedoucího expedic.",
    "added": "2026-12-18",
    "topic": "polar"
+  },
+  {
+   "id": "k-ledovcova-jezera",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacial lakes and GLOFs",
+   "title_cs": "Ledovcová jezera a povodně z jejich protržení (GLOF)",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie",
+   "url": "https://www.antarcticglaciers.org/glacier-processes/glacial-lakes/",
+   "pts": [
+    "Ledovcová jezera vznikají při ústupu ledovců: voda se hromadí za morénovou hrází, v prohlubni vyhloubené ledovcem, na povrchu ledovce (supraglaciální) nebo je hrazená samotným ledem.",
+    "GLOF (glacial lake outburst flood) je náhlé protržení hráze – morény nebo ledu. Spouštěčem bývá sesuv či lavina do jezera, vlna přelije hráz, nebo tání ledového jádra morény.",
+    "Průtok při GLOF může krátce dosáhnout tisíců m³/s, tedy řádově víc než běžné letní tání – voda nese i velké množství sedimentu.",
+    "S oteplováním počet i plocha ledovcových jezer celosvětově rostou; riziko se týká hlavně Himálaje, And a Alp.",
+    "V terénu: u proglaciálních jezer a toků sleduj náhlé změny hladiny, zákalu a vodivosti – odtok z jezera tlumí denní chod průtoku."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-pocasi-podnebi",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Weather vs. climate; climate-forming factors",
+   "title_cs": "Počasí, podnebí a klimatotvorné faktory",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Počasí = okamžitý stav atmosféry na určitém místě (teplota, tlak, vítr, oblačnost, srážky). Podnebí (klima) = dlouhodobý režim počasí, obvykle hodnocený za 30leté normálové období (dnes 1991–2020).",
+    "Meteorologie studuje fyzikální děje v atmosféře a předpovídá počasí; klimatologie zkoumá dlouhodobé charakteristiky, jejich rozložení a změny.",
+    "Klimatotvorné faktory: zeměpisná šířka (příjem záření), vzdálenost od oceánu (kontinentalita), nadmořská výška (asi −0,65 °C na 100 m), reliéf a expozice svahů, mořské proudy, všeobecná cirkulace atmosféry a charakter povrchu (albedo).",
+    "Příklad: Sněžka (1603 m) má průměrnou roční teplotu kolem 0–1 °C, Praha zhruba 9–10 °C – hlavně kvůli výšce a návětrné poloze hřebene."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-slozeni-atmosfery",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Composition of the atmosphere",
+   "title_cs": "Složení atmosféry",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Suchý vzduch tvoří hlavně dusík N₂ (78 %), kyslík O₂ (21 %) a argon Ar (0,93 %). Oxid uhličitý má dnes kolem 0,042 % (asi 420 ppm), před průmyslovou revolucí kolem 280 ppm.",
+    "Vodní pára je proměnlivá: od téměř 0 v polárním mrazu po asi 4 % objemu v tropech. Je nejvýznamnějším skleníkovým plynem a přenáší obrovské množství latentního tepla.",
+    "Ozon O₃ se soustřeďuje ve stratosféře (asi 15–35 km) a pohlcuje UV záření – proto tam teplota s výškou roste.",
+    "Aerosoly (prach, mořská sůl, sulfáty, saze) slouží jako kondenzační jádra pro vznik oblaků a ovlivňují radiační bilanci."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-zmena-klimatu-cisla",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Climate change – key numbers",
+   "title_cs": "Změna klimatu v číslech",
+   "authors": "Studijní karta",
+   "venue": "Klimatologie / Změna klimatu",
+   "url": "",
+   "pts": [
+    "Globální teplota je dnes asi o 1,3–1,5 °C vyšší než v předindustriálním období (1850–1900); roky 2023–2026 patří k nejteplejším v historii měření.",
+    "Pevnina se otepluje rychleji než oceán. V Česku vzrostla průměrná roční teplota od 60. let 20. století zhruba o 2 °C, tedy přibližně o 0,3 °C za desetiletí.",
+    "Hlavní příčinou je růst koncentrace CO₂ ze ~280 ppm na ~420 ppm, k tomu metan a oxid dusný ze spalování fosilních paliv, zemědělství a změn využití krajiny.",
+    "Arktida a Antarktický poloostrov se oteplují výrazně rychleji než průměr Země (polární zesílení).",
+    "Pro Česko to znamená víc tropických dnů, méně sněhu v nížinách, delší vegetační období a vyšší výpar – a tím častější sucho i při podobném úhrnu srážek."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-bazalni-tani-selfu",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Basal melting of ice shelves",
+   "title_cs": "Tání šelfových ledovců zespodu",
+   "authors": "Studijní karta",
+   "venue": "Glaciologie / Oceánografie",
+   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013761/script_30531_00.html",
+   "pts": [
+    "Šelfový ledovec je plovoucí pokračování pevninského ledu. Nejvíc ledu ztrácí ne na povrchu, ale zespodu, kde je v kontaktu s oceánem.",
+    "Teplejší a slanější Cirkumpolární hlubinná voda (asi +1 °C až +2 °C) proniká po dně kontinentálního šelfu až k linii uzemnění (grounding line), kde ledovec začíná plavat, a taje ho.",
+    "Bod tání ledu pod šelfem klesá s tlakem (asi o 0,75 °C na 1 km hloubky), takže i voda kolem 0 °C v hloubce led rozpouští.",
+    "Ztenčení šelfu oslabí jeho podpírající (opěrný) efekt a pevninský led za ním zrychlí – proto je bazální tání klíčové pro vzestup hladiny moří (Thwaites, Pine Island).",
+    "Lehčí, sladká tavná voda pak stoupá podél spodní strany šelfu a vytváří proudovou ‚ledovou pumpu‘."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-rosny-bod",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Dew point",
+   "title_cs": "Rosný bod",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Rosný bod je teplota, na kterou musíme vzduch ochladit (při stálém tlaku a obsahu vodní páry), aby se nasytil a pára začala kondenzovat.",
+    "Rozdíl teploty a rosného bodu (deficit rosného bodu) ukazuje, jak daleko je vzduch od nasycení: 0 °C znamená 100% relativní vlhkost, tedy mlhu nebo oblak.",
+    "Na rozdíl od relativní vlhkosti se rosný bod přes den skoro nemění – dobře tedy popisuje skutečné množství vláhy ve vzduchu. Rosný bod nad 16–18 °C lidé vnímají jako dusno.",
+    "Prakticky: výška základny kupovitých oblaků je zhruba 125 m × (T − Td). Při T = 24 °C a Td = 12 °C vychází asi 1500 m.",
+    "Klesne-li v noci teplota k rosnému bodu, vzniká rosa nebo radiační mlha; pod 0 °C je to jinovatka."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-stabilita-atmosfery",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Atmospheric stability",
+   "title_cs": "Stabilita atmosféry",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Stabilita říká, co udělá vzduchová částice, když ji vychýlíme nahoru: vrátí se zpět (stabilní), stoupá dál (instabilní), nebo zůstane (indiferentní).",
+    "Rozhoduje porovnání skutečného vertikálního teplotního gradientu okolí s adiabatickým: suchý vzduch se při výstupu ochlazuje o ~1 °C/100 m, nasycený jen o ~0,5–0,7 °C/100 m.",
+    "Pokles teploty okolí rychlejší než 1 °C/100 m = absolutní instabilita. Mezi 0,6 a 1 °C/100 m = podmíněná instabilita, kdy je vzduch instabilní jen po nasycení – typické pro letní bouřky.",
+    "Inverze (teplota s výškou roste) je velmi stabilní vrstva: brání promíchávání, drží smog a nízkou oblačnost v kotlinách.",
+    "Měří se radiosondami a vyjadřuje indexy jako CAPE (energie pro výstupné proudy) nebo Lifted Index."
+   ],
+   "note": ""
+  },
+  {
+   "id": "k-albedo",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Albedo",
+   "title_cs": "Albedo a jeho zpětná vazba",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie / Glaciologie",
+   "url": "",
+   "pts": [
+    "Albedo je podíl odraženého slunečního záření z dopadajícího (0–1).",
+    "Typické hodnoty: čerstvý sníh 0,8–0,9, firn 0,5–0,6, ledovcový led 0,3–0,4, špinavý led 0,1–0,2, oceán asi 0,06, les 0,1–0,2, tráva 0,2–0,25.",
+    "Zpětná vazba led–albedo: když sníh a led tají, odhalí se tmavší povrch, ten pohltí víc záření a tání se dál zrychlí. Je to hlavní příčina polárního zesílení.",
+    "Na ledovci je proto hranice sněhu klíčová: pod ní tmavý led taje několikrát rychleji. Prach, saze a řasy na povrchu albedo ještě snižují.",
+    "Albedo se měří albedometrem (dva pyranometry nahoru a dolů) nebo z družic (MODIS, Sentinel-2) – dobrý doplněk tvé meteostanice na ledovci."
+   ],
+   "note": ""
   }
  ],
  "jobs": [
