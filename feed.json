@@ -3706,6 +3706,61 @@
    "date": "2026-12",
    "url": "https://www.instagram.com/p/Dgfs01BDQep/",
    "note": "Historie emisních povolenek od USA po EU ETS (karusel)."
+  },
+  {
+   "id": "fb-carp",
+   "added": "2026-12-18",
+   "platform": "fbpage",
+   "reel": true,
+   "title": "Český antarktický výzkumný program – Facebook",
+   "channel": "CARP MU (Facebook)",
+   "date": "",
+   "url": "https://www.facebook.com/polar.sci.muni.cz",
+   "note": "Živý přehled příspěvků CARP z Facebooku – expedice, Mendel, Nelson. Posouváním uvnitř uvidíš starší."
+  },
+  {
+   "id": "fb-krnap",
+   "added": "2026-12-18",
+   "platform": "fbpage",
+   "reel": true,
+   "title": "Krkonošský národní park – Facebook",
+   "channel": "Správa KRNAP (Facebook)",
+   "date": "",
+   "url": "https://www.facebook.com/spravakrnap",
+   "note": "Živé příspěvky Správy KRNAP – příroda Krkonoš, tundra, videa."
+  },
+  {
+   "id": "fb-chmu",
+   "added": "2026-12-18",
+   "platform": "fbpage",
+   "reel": true,
+   "title": "Český hydrometeorologický ústav – Facebook",
+   "channel": "ČHMÚ (Facebook)",
+   "date": "",
+   "url": "https://www.facebook.com/chmi.cz",
+   "note": "Živé příspěvky ČHMÚ – výstrahy, předpovědi, sucho, klima."
+  },
+  {
+   "id": "ig-klimatomluva",
+   "added": "2026-12-18",
+   "platform": "igprofile",
+   "reel": true,
+   "title": "Daniel Kortus – nejnovější na Instagramu",
+   "channel": "Daniel Kortus (@klimatomluva, Instagram)",
+   "date": "",
+   "url": "https://www.instagram.com/klimatomluva/",
+   "note": "Posledních 6 příspěvků Klimatomluvy, vždy aktuálně."
+  },
+  {
+   "id": "ig-shlukbunek",
+   "added": "2026-12-18",
+   "platform": "igprofile",
+   "reel": true,
+   "title": "Rozárie Haškovcová – nejnovější na Instagramu",
+   "channel": "Rozárie Haškovcová (@shluk.bunek, Instagram)",
+   "date": "",
+   "url": "https://www.instagram.com/shluk.bunek/",
+   "note": "Posledních 6 příspěvků, vždy aktuálně."
   }
  ]
 }
