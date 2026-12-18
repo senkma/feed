@@ -237,10 +237,11 @@ const kick=f=>{let n=0,um=0;clearInterval(f._k);f._k=setInterval(()=>{const w=f.
 if(f._st===1&&(!want||f._m===false)){clearInterval(f._k);return}
 if(want){if(!um){send(f,'unMute');w.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[100]}),'*');um=n}else if(n-um>=4&&f._st!==1){noSnd=true;sbu();send(f,'mute');tip('Zvuk zapneš klepnutím na video')}}else send(f,'mute');
 send(f,'playVideo')},400)};
-const load=f=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
+const autoSrc=f=>f.dataset.emb+(f.dataset.yt?'&autoplay=1&playsinline=1':'');
+const load=(f,auto)=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');if(auto&&f.dataset.yt){f._auto=1;i.src=autoSrc(f)}else i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
 const LR=document.getElementById('list');
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
-const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;load(f);if(f.dataset.ready&&f.dataset.yt)kick(f)}else{delete f.dataset.vis;clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;const ex=f.querySelector('iframe');if(ex&&f.dataset.yt&&!f._auto){f._auto=1;delete f.dataset.ready;f._st=undefined;ex.src=autoSrc(f)}else load(f,true);if(f.dataset.ready&&f.dataset.yt)kick(f)}else{delete f.dataset.vis;clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
 document.documentElement.classList.add('anim');
 const onObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{root:LR,threshold:.35});
@@ -263,7 +264,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797611889';
+const VER='1797612165';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
