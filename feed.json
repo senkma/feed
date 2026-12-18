@@ -2399,6 +2399,54 @@
    "url": "",
    "note": "",
    "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "n-carp-fb-nyvlt-profesor",
+   "added": "2026-12-18",
+   "date": "2026-12-16",
+   "topic": "polar",
+   "title": "Daniel Nývlt jmenován profesorem fyzické geografie",
+   "authors": "Český antarktický výzkumný program",
+   "venue": "Facebook CARP",
+   "url": "https://www.facebook.com/polar.sci.muni.cz",
+   "text": "Prezident republiky jmenoval na návrh Vědecké rady MU vedoucího CARP Daniela Nývlta profesorem v oboru fyzická geografie; dekret převzal 15. prosince v Karolinu. Profesorem v oboru anesteziologie a intenzivní medicína se stal také Jan Máca, který vede medicínský výzkum na Mendelově stanici.",
+   "note": ""
+  },
+  {
+   "id": "n-carp-fb-natgeo-podcast",
+   "added": "2026-12-18",
+   "date": "2026-12-10",
+   "topic": "polar",
+   "title": "Český antarktický výzkum v podcastu National Geographic",
+   "authors": "Český antarktický výzkumný program",
+   "venue": "Facebook CARP",
+   "url": "https://www.facebook.com/polar.sci.muni.cz",
+   "text": "Hosty podcastu National Geographic Česko byli Daniel Nývlt, Kamil Láska a Peter Váczi. Mluví o tom, jak vznikala Mendelova stanice, jak se antarktická krajina mění s úbytkem ledovců a vody, co do výzkumu přinášejí nové technologie a jak zkušenost z Antarktidy ovlivňuje samotné vědce. Rozhovor vyšel pod názvem „Lekce z české stanice v Antarktidě: Co děláme dnes, děláme pro vnoučata“.",
+   "note": ""
+  },
+  {
+   "id": "n-carp-fb-den-antarktidy-senat",
+   "added": "2026-12-18",
+   "date": "2026-12-01",
+   "topic": "polar",
+   "title": "Mezinárodní den Antarktidy v Senátu: kulatý stůl o mezinárodní spolupráci",
+   "authors": "Český antarktický výzkumný program",
+   "venue": "Facebook CARP",
+   "url": "https://www.facebook.com/polar.sci.muni.cz",
+   "text": "Kulatý stůl „Český výzkum Antarktidy a mezinárodní spolupráce“ uspořádal CARP s Českým antarktickým nadačním fondem v Senátu. Daniel Nývlt mluvil o významu mezinárodní spolupráce, Stanislava Bezdíček Králová o antarktických mikroorganismech, Jan Kavan (JU) o přípravách 5. Mezinárodního polárního roku 2032–2033 a Filip Hrbáček o iniciativě Antarctica InSync pro koordinaci dlouhodobého výzkumu v Antarktidě a Jižním oceánu. Pamětní plaketu prof. Pavla Proška dostal bývalý velvyslanec v Chile Pavel Bechný.",
+   "note": ""
+  },
+  {
+   "id": "n-carp-fb-prednaska-pickering",
+   "added": "2026-12-18",
+   "date": "2026-11-30",
+   "topic": "polar",
+   "title": "Přednáška Bena Pickeringa na Geografickém ústavu MU",
+   "authors": "Český antarktický výzkumný program",
+   "venue": "Facebook CARP",
+   "url": "https://www.facebook.com/polar.sci.muni.cz",
+   "text": "Zahraniční kolega CARP Ben Pickering přednášel ve středu 2. prosince od 10:00 na Geografickém ústavu PřF MU v Brně.",
+   "note": ""
   }
  ],
  "jobs": [
@@ -4644,17 +4692,6 @@
    "date": "2026-12",
    "url": "https://www.instagram.com/p/Dgfs01BDQep/",
    "note": "Historie emisních povolenek od USA po EU ETS (karusel)."
-  },
-  {
-   "id": "fb-carp",
-   "added": "2026-12-18",
-   "platform": "fbpage",
-   "reel": true,
-   "title": "Český antarktický výzkumný program – Facebook",
-   "channel": "CARP MU (Facebook)",
-   "date": "",
-   "url": "https://www.facebook.com/polar.sci.muni.cz",
-   "note": "Živý přehled příspěvků CARP z Facebooku – expedice, Mendel, Nelson. Posouváním uvnitř uvidíš starší."
   },
   {
    "id": "fb-krnap",
