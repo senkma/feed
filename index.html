@@ -55,6 +55,25 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 footer{color:var(--mut);font-size:13px;padding-block:12px 30px;border-top:1px solid var(--line)}
 #ptr{position:fixed;top:0;left:0;right:0;display:flex;justify-content:center;pointer-events:none;z-index:9;transform:translateY(-60px);transition:transform .2s}
 #ptr span{margin-top:10px;background:var(--acc);color:#fff;font:600 14px Inter,sans-serif;padding:8px 16px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+
+/* full-screen snap feed */
+html,body{height:100%;overflow:hidden}
+#list{position:fixed;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#list::-webkit-scrollbar{display:none}
+main{max-width:none}
+.it{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:0;padding:max(16px,env(safe-area-inset-top)) max(16px,calc((100% - 560px)/2)) max(20px,env(safe-area-inset-bottom))}
+.it .bd{overflow-y:auto;flex:0 1 auto;max-height:100%}
+.it h3{font-size:22px}
+.it p{font-size:16px}.it p.mf{font-size:15px}
+.it img{max-height:42vh;border-radius:6px}
+.it .frame{flex:0 0 auto}
+.it.rl{background:#000;color:#f2f2f2;padding:0;justify-content:flex-start}
+.it.rl .frame.reel{flex:1 1 auto;aspect-ratio:auto;max-width:none;width:100%;border-radius:0;margin:0}
+.it.rl .bd{flex:0 0 auto;padding:10px 16px max(16px,env(safe-area-inset-bottom));max-height:30vh}
+.it.rl .src,.it.rl .meta{color:#b9c3c8}.it.rl .tag{background:#333;color:#fff}
+.it.rl h3{font-size:17px}.it.rl p{font-size:14px}
+.empty{position:fixed;inset:0;display:grid;place-items:center}
+footer{display:none}
 </style>
 </head>
 <body>
@@ -87,7 +106,7 @@ const card=([it,kind])=>{
   const media=emb?`<div class="frame${it.reel?' reel':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
     :it.img?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'');
-  return `<article class="it ${k}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3><div class="src">${esc(src)}</div>${mf}<p>${esc(it.note)}</p></div></article>`;
+  return `<article class="it ${k}${it.reel&&emb?' rl':''}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3><div class="src">${esc(src)}</div>${mf}<p>${esc(it.note)}</p></div></article>`;
 };
 let seenIds=new Set();try{seenIds=new Set(JSON.parse(localStorage.getItem('pf-seenids')||'[]'))}catch(e){}
 const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...seenIds].slice(-3000)))}catch(e){}};
@@ -102,9 +121,10 @@ const order=d=>{
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
 const load=f=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.loading='lazy';i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis)send(f,'playVideo')});f.append(i)};
-const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{rootMargin:'3000px 0px'});
-const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(!f.dataset.yt)return;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.ready)send(f,'playVideo')}else{delete f.dataset.vis;if(f.dataset.ready)send(f,'pauseVideo')}}),{threshold:[0,.6]});
-const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{threshold:.5});
+const LR=document.getElementById('list');
+const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(!f.dataset.yt)return;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.ready)send(f,'playVideo')}else{delete f.dataset.vis;if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
+const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
 const watch=root=>{root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.observe(f);vis.observe(f)});root.querySelectorAll('.it').forEach(a=>seenObs.observe(a))};
 let data=null,ids=new Set(),all=[];
 const ft=d=>{$('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Feed se obnovuje sám, nové příspěvky se objeví nahoře.'};
@@ -113,17 +133,17 @@ function merge(d){
   const fresh=order(d).filter(e=>!ids.has(e[0].id));
   const keep=new Set([...(d.articles||[]),...(d.jobs||[]),...(d.videos||[])].map(x=>x.id));
   document.querySelectorAll('#list .it').forEach(n=>{if(!keep.has(n.dataset.id))n.remove()});
-  if(fresh.length){const t=document.createElement('template');t.innerHTML=fresh.map(([it,k])=>card([{...it,added:it.added>seen?it.added:'9999'},k])).join('');t.content.querySelectorAll('.meta').forEach(m=>{if(!m.querySelector('.nw'))m.insertAdjacentHTML('afterbegin','<span class="nw">Nové</span>')});const L=$('list');const y=window.scrollY,h=L.scrollHeight;L.prepend(t.content);watch(L);if(y>50)window.scrollTo(0,y+(L.scrollHeight-h));fresh.forEach(e=>ids.add(e[0].id))}
+  if(fresh.length){const t=document.createElement('template');t.innerHTML=fresh.map(([it,k])=>card([{...it,added:it.added>seen?it.added:'9999'},k])).join('');t.content.querySelectorAll('.meta').forEach(m=>{if(!m.querySelector('.nw'))m.insertAdjacentHTML('afterbegin','<span class="nw">Nové</span>')});const L=$('list');const y=L.scrollTop,h=L.scrollHeight;L.prepend(t.content);watch(L);if(y>50)L.scrollTop=y+(L.scrollHeight-h);fresh.forEach(e=>ids.add(e[0].id))}
   data=d;ft(d);
 }
 
 /* pull to refresh */
 let y0=null,pulled=0,busy=false;const P=$('ptr'),PS=P.querySelector('span');
-addEventListener('touchstart',e=>{if(window.scrollY<=0&&!busy){y0=e.touches[0].clientY;pulled=0}},{passive:true});
-addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY-y0;if(pulled>0&&window.scrollY<=0){const t=Math.min(pulled/2,70);P.style.transition='none';P.style.transform=`translateY(${t-60}px)`;PS.textContent=pulled>110?'Pusť pro nové příspěvky':'Stáhni pro nové příspěvky'}},{passive:true});
+addEventListener('touchstart',e=>{if(LR.scrollTop<=0&&!busy){y0=e.touches[0].clientY;pulled=0}},{passive:true});
+addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY-y0;if(pulled>0&&LR.scrollTop<=0){const t=Math.min(pulled/2,70);P.style.transition='none';P.style.transform=`translateY(${t-60}px)`;PS.textContent=pulled>110?'Pusť pro nové příspěvky':'Stáhni pro nové příspěvky'}},{passive:true});
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
-  get().then(d=>{first(d);window.scrollTo(0,0)}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
+  get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
 get().then(first).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
 const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))merge(d)}).catch(()=>{});
