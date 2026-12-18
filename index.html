@@ -264,10 +264,11 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797612165';
+const VER='1797612529';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
-const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
+const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
+const get=()=>{const t=Date.now();return Promise.all(PARTS.map(p=>fetch(p+'?t='+t,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(ds=>{const m={updated:'',articles:[],jobs:[],videos:[]},seen=new Set();if(!ds[0])throw 0;ds.forEach(d=>{if(!d)return;if((d.updated||'')>m.updated)m.updated=d.updated;['articles','jobs','videos'].forEach(k=>(d[k]||[]).forEach(x=>{if(x&&x.id&&!seen.has(x.id)){seen.add(x.id);m[k].push(x)}}))});return m})};
 get().then(first).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
 const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))merge(d)}).catch(()=>{});
 setInterval(()=>{if(!document.hidden){poll();chkVer()}},120000);
