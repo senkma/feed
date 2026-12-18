@@ -1,6 +1,548 @@
 {
  "updated": "2026-12-18",
- "articles": [],
+ "articles": [
+  {
+   "id": "k-slunecni-spektrum",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Solar constant and solar spectrum",
+   "title_cs": "Solární konstanta a sluneční spektrum",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Solární konstanta je hustota toku slunečního záření na plochu kolmou k paprskům na horní hranici atmosféry při střední vzdálenosti Země–Slunce; podle družicových měření činí asi 1361 W·m⁻².",
+    "Protože Země zachytává záření průřezem πR², ale vyzařuje celým povrchem 4πR², připadá v průměru na m² horní hranice atmosféry jen čtvrtina, tedy zhruba 340 W·m⁻².",
+    "Slunce září přibližně jako černé těleso o teplotě ~5800 K: asi 8–9 % energie připadá na UV, ~40–45 % na viditelné světlo a zbytek na blízké infračervené.",
+    "Ve spektru u povrchu chybí výrazné pásy – UV pohlcuje hlavně ozon, v infračervené části absorbuje vodní pára a CO₂.",
+    "Hodnota není přísně konstantní: v jedenáctiletém slunečním cyklu kolísá jen o ~0,1 %, takže současné oteplení nevysvětluje."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_spectrum_en.svg?width=960",
+   "img_alt": "Spektrum slunečního záření nad atmosférou a u hladiny moře ve srovnání s křivkou černého tělesa",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-cerne-teleso",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Blackbody radiation laws (Stefan–Boltzmann, Wien)",
+   "title_cs": "Zákony záření černého tělesa",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Stefanův–Boltzmannův zákon: celkový vyzářený tok roste se čtvrtou mocninou teploty, E = εσT⁴, kde σ = 5,67·10⁻⁸ W·m⁻²·K⁻⁴ a ε je emisivita (sníh a voda ~0,97–0,99).",
+    "Wienův posunovací zákon: vlnová délka maxima vyzařování λmax = 2898 µm·K / T. Pro Slunce (~5800 K) vychází ~0,5 µm, pro zemský povrch (~288 K) ~10 µm.",
+    "Odtud dělení na krátkovlnné (sluneční, < 4 µm) a dlouhovlnné (zemské, > 4 µm) záření, které se v radiační bilanci téměř nepřekrývá.",
+    "Efektivní vyzařovací teplota Země z bilance 240 W·m⁻² = σT⁴ je asi 255 K (−18 °C); rozdíl oproti skutečným +15 °C způsobuje skleníkový efekt."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_body.svg?width=960",
+   "img_alt": "Křivky záření černého tělesa pro různé teploty; s rostoucí teplotou se maximum posouvá ke kratším vlnovým délkám",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-rozptyl-zareni",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Scattering of radiation (Rayleigh, Mie)",
+   "title_cs": "Rozptyl záření v atmosféře",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Rozptyl mění směr záření bez jeho pohlcení. Část se vrací do kosmu (přispívá k albedu), část dopadá na povrch jako difuzní záření.",
+    "Rayleighův rozptyl na molekulách plynů (částice ≪ vlnová délka) má intenzitu úměrnou λ⁻⁴, takže modré světlo se rozptyluje asi 5,5× víc než červené – proto je obloha modrá a Slunce u obzoru červené.",
+    "Mieův rozptyl na aerosolech a kapičkách (velikost srovnatelná s λ) téměř nezávisí na vlnové délce – proto jsou oblaka bílá a zakalená obloha bělavá.",
+    "Za jasného dne tvoří difuzní záření jen ~10–20 % globálního záření, při zatažené obloze téměř 100 %."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rayleigh_sunlight_scattering.svg?width=960",
+   "img_alt": "Schéma Rayleighova rozptylu slunečního světla v atmosféře – modrá složka se rozptyluje víc než červená",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-orograficke-srazky",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Orographic precipitation and rain shadow",
+   "title_cs": "Orografické srážky a srážkový stín",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Vzduch nucený vystoupat přes horskou překážku se adiabaticky ochlazuje, po dosažení kondenzační hladiny vznikají oblaka a srážky na návětrné straně.",
+    "Na závětří vzduch sestupuje, otepluje se suchoadiabaticky a vysychá – vzniká srážkový stín, často spojený s fénem.",
+    "Česko: Krkonoše a Jizerské hory dostávají 1200–1500 mm i více ročně, zatímco Žatecko a Lounsko ve stínu Krušných hor patří s ~450 mm k nejsušším místům státu.",
+    "Patří vedle konvekčních a frontálních srážek k základním genetickým typům; v reálu se typy kombinují (např. zesílení frontálních srážek na návětří hor)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rain_Shadow_Effect_caused_by_Orographic_Lift.png?width=960",
+   "img_alt": "Schéma orografického výstupu vzduchu: srážky na návětrné straně, suchý srážkový stín na závětří",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-srazkomer",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Rain gauge",
+   "title_cs": "Srážkoměr",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Standardní srážkoměr v síti ČHMÚ je Hellmannův typ se záchytnou plochou 200 cm² (průměr ~16 cm), ústím ve výšce 1 m nad zemí; úhrn se udává v mm (1 mm = 1 l·m⁻²).",
+    "Automatické stanice používají člunkové (překlopné) srážkoměry nebo váhové srážkoměry, které zvládají i tuhé srážky.",
+    "Systematická chyba je vždy záporná: vítr obtéká ústí a odnáší kapky i vločky (chyba u sněhu i desítky %), dále smáčení stěn a výpar.",
+    "Bodové měření je třeba převést na plošnou srážku (Thiessenovy polygony, izohyety, interpolace) a doplnit radarem."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Niederschlagsmesser_Hellmann.JPG?width=960",
+   "img_alt": "Hellmannův srážkoměr na meteorologické stanici",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-hydrologicky-cyklus",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Hydrological cycle",
+   "title_cs": "Hydrologický cyklus (koloběh vody)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Oběh vody mezi oceánem, atmosférou, pevninou a biosférou poháněný sluneční energií a gravitací: výpar → transport → kondenzace → srážky → odtok/infiltrace.",
+    "Z celkových ~1,39 mld. km³ vody tvoří oceány ~96,5 %; sladká voda ~2,5 %, z toho asi 69 % vázáno v ledovcích a sněhu a ~30 % v podzemí.",
+    "Nad oceánem se ročně vypaří asi o desetinu víc vody, než tam spadne; tento přebytek (~40 000 km³/rok) se nad pevninou vysráží a vrací se odtokem.",
+    "Doba zdržení je velmi různá: v atmosféře ~9 dní, v řekách týdny, v hlubokém oceánu ~1000 let, v Antarktickém ledovém příkrovu desítky tisíc let."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_cycle.svg?width=960",
+   "img_alt": "Schéma koloběhu vody na Zemi s hlavními zásobníky a toky",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-coriolis",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Coriolis force",
+   "title_cs": "Coriolisova síla",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Zdánlivá (setrvačná) síla v rotující soustavě Země, která uchyluje pohybující se vzduch a vodu na severní polokouli doprava a na jižní doleva.",
+    "Coriolisův parametr f = 2Ω sin φ (Ω = 7,29·10⁻⁵ rad·s⁻¹); na rovníku je nulový, na pólech maximální (~1,46·10⁻⁴ s⁻¹).",
+    "Působí kolmo na směr pohybu, takže mění jen směr, ne velikost rychlosti; v rovnováze s gradientovou silou dává geostrofický vítr proudící podél izobar.",
+    "Proto se v blízkosti rovníku (< ~5°) netvoří tropické cyklony a mořské proudy se stáčejí do velkých gyrů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Coriolis_effect10.svg?width=960",
+   "img_alt": "Schéma Coriolisova efektu na rotující Zemi",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-anticyklona",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Anticyclone",
+   "title_cs": "Anticyklona (tlaková výše)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Oblast vysokého tlaku s uzavřenými izobarami, v níž vzduch na severní polokouli proudí po směru hodinových ručiček a přízemním třením se rozbíhá ven (divergence).",
+    "Ztrátu vzduchu u země nahrazuje sestupný pohyb (subsidence), vzduch se adiabaticky otepluje a vysušuje – proto bývá jasno a srážky chybí.",
+    "V zimě nad střední Evropou ale často vzniká subsidenční nebo radiační inverze s nízkou oblačností, mlhami a smogem.",
+    "Rozlišují se dynamické (teplé, např. Azorská výše) a termické (studené, např. zimní Sibiřská výše); stacionární blokující anticyklony způsobují vlny veder i sucha."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyklona_anticyklona.png?width=960",
+   "img_alt": "Schéma proudění v cykloně a anticykloně",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-itcz",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Intertropical Convergence Zone",
+   "title_cs": "Intertropická zóna konvergence (ITCZ)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Pás sbíhání pasátů obou polokoulí u rovníku, kde vzduch stoupá ve vzestupné větvi Hadleyovy buňky a vytváří kupovitou oblačnost a vydatné konvekční srážky.",
+    "Během roku se posouvá za Sluncem s několikatýdenním zpožděním – nad pevninami výrazně (v Asii v létě až ~20–25° s. š.), nad oceány méně; v průměru leží spíš severně od rovníku.",
+    "Její sezonní migrace řídí období dešťů v tropech a je jádrem monzunových systémů.",
+    "Námořníci znali oblast slabých větrů v ITCZ jako „doldrums“ (rovníkové tišiny)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/ITCZ_january-july.png?width=960",
+   "img_alt": "Mapa polohy ITCZ v lednu a v červenci",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-monzun",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Monsoon",
+   "title_cs": "Monzun",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Sezonní obrat převládajícího proudění o 120° a více, způsobený rozdílným ohříváním pevniny a oceánu a sezonním posunem ITCZ.",
+    "Letní jihozápadní monzun v jižní Asii přináší vlhký oceánský vzduch a 70–90 % ročních srážek Indie; zimní monzun je suchý, proudí z pevniny.",
+    "Nástup nad Kéralou průměrně kolem 1. června, pak postupuje na sever; Čerápuňdží a Mawsynram patří k nejdeštivějším místům světa (> 11 000 mm/rok).",
+    "Variabilitu monzunu ovlivňují ENSO a Indický oceánský dipól; jeho selhání znamená sucho pro stovky milionů lidí."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/India_southwest_summer_monsoon_onset_map_en.svg?width=960",
+   "img_alt": "Mapa postupného nástupu letního monzunu nad Indií",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-bora",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Bora",
+   "title_cs": "Bóra",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Studený, nárazovitý padavý vítr na závětří hor, typicky na chorvatském pobřeží Jadranu (Senj, Velebit), kde studený kontinentální vzduch přetéká Dinárské hory.",
+    "Na rozdíl od fénu je vzduch i po sestupu chladnější než původní vzduch v nížině – při sestupu se sice otepluje, ale vychází z mnohem studenější vzduchové hmoty.",
+    "Nárazy mohou přesáhnout 50 m·s⁻¹ (~180 km·h⁻¹), často zastavují dopravu na mostech a trajekty.",
+    "Vyskytuje se hlavně v zimě, když nad pevninou leží anticyklona a nad Jadranem nižší tlak; podobné větry jsou novorossijská bóra či mistral."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bora_wind_creates_spectacular_patterns_on_the_Adriatic_Sea_%28Copernicus_2024-12-07%29.png?width=960",
+   "img_alt": "Družicový snímek Jadranu se stopami silné bóry na hladině moře",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-nwp",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Numerical weather prediction",
+   "title_cs": "Numerická předpověď počasí (NWP)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Předpověď řešením soustavy rovnic hydrodynamiky a termodynamiky atmosféry (pohybové rovnice, rovnice kontinuity, stavová rovnice, termodynamika) na trojrozměrné síti.",
+    "Výchozí stav vzniká asimilací dat – kombinací měření (stanice, sondáže, družice, letadla) s předchozí předpovědí modelu.",
+    "Procesy menší než krok sítě (konvekce, oblačná mikrofyzika, turbulence) se parametrizují. ECMWF IFS dnes běží s krokem ~9 km, lokální model ALADIN v ČHMÚ s krokem ~2 km.",
+    "Kvůli chaotické povaze atmosféry roste chyba s časem; užitečná deterministická předpověď sahá zhruba na 7–10 dní, dál pomáhají ansámbly."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/NAM_500_MB.PNG?width=960",
+   "img_alt": "Ukázka výstupu numerického modelu – mapa geopotenciálu hladiny 500 hPa",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-anemometr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Wind measurement (anemometer, wind vane)",
+   "title_cs": "Měření větru",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Standardně se měří ve výšce 10 m nad terénem v otevřené krajině; rychlost miskovým nebo ultrazvukovým anemometrem, směr korouhví.",
+    "Směr větru se udává, ODKUD vane (ve stupních nebo v 8–16 směrech); rychlost v m·s⁻¹, dříve i podle Beaufortovy stupnice 0–12.",
+    "Uvádí se průměrná rychlost za 10 minut a maximální náraz (typicky 3s průměr).",
+    "Výsledky se shrnují do větrné růžice; měření silně ovlivňuje okolí stanice – překážky, terén a změny v okolí způsobují nehomogenity řad."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Charterhall_Met_Office_Weather_Station_Anemometer_%5E_Wind_Vane_-_geograph.org.uk_-_2754881.jpg?width=960",
+   "img_alt": "Miskový anemometr a větrná korouhev na meteorologické stanici",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-radiosonda",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Radiosonde",
+   "title_cs": "Radiosondáž (aerologické měření)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Radiosonda vynášená balonem plněným vodíkem nebo heliem měří tlak, teplotu a vlhkost; z polohy GPS se počítá vítr. Stoupá ~5 m·s⁻¹ až do 25–35 km, kde balon praskne.",
+    "Celosvětově se vypouští standardně ve 00 a 12 UTC zhruba z 800–900 stanic; v Česku z aerologické stanice ČHMÚ v Praze-Libuši.",
+    "Výsledkem je vertikální profil zakreslovaný do termodynamických diagramů (emagram, skew-T), z něhož se určuje stabilita, inverze či výška tropopauzy.",
+    "Sondáže jsou klíčovým vstupem pro asimilaci dat v numerických modelech a pro reanalýzy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Radiosonde-wx-balloon.jpg?width=960",
+   "img_alt": "Vypouštění meteorologického balonu s radiosondou",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-bourka",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Thunderstorm life cycle",
+   "title_cs": "Bouřka a životní cyklus Cb",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Bouřka je spojena s kumulonimbem (Cb); vzniká při instabilním zvrstvení, dostatku vlhkosti a spouštěcím mechanismu (ohřev, fronta, orografie).",
+    "Jednobuňková bouře má tři stadia: kupovité (jen výstupné proudy), zralé (výstup i sestupné proudy, srážky, blesky, nárazy větru) a rozpadové (převaha sestupu); celé trvá ~30–60 min.",
+    "Při silném střihu větru se výstupný a sestupný proud oddělí a vznikají dlouhověké multicely a supercely s krupobitím i tornády.",
+    "Vertikální rozsah sahá až k tropopauze, kde se vrchol rozlévá do kovadliny; ve střední Evropě to bývá 10–13 km."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Typical_Lifecycle_of_a_Single_Cell_Thunderstorm.png?width=960",
+   "img_alt": "Schéma životního cyklu jednobuňkové bouřky",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-tepelny-ostrov",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Urban heat island",
+   "title_cs": "Městský tepelný ostrov",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Města jsou teplejší než okolní krajina: nepropustné povrchy mají vyšší tepelnou kapacitu a nízký výpar, uliční kaňony zachytávají dlouhovlnné záření, přidává se odpadní teplo.",
+    "Rozdíl je největší za jasných klidných nocí, kdy dosahuje i 5–10 °C; ve dne je menší.",
+    "V Praze či Brně přesahuje průměrný roční rozdíl centra a okolí ~1 °C; zvyšuje počet tropických nocí a zdravotní zátěž při vlnách veder.",
+    "Pro klimatologii je to zdroj nehomogenit – stanice obklopené rostoucím městem ukazují oteplení, které není jen globální."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Urban_heat_island.svg?width=960",
+   "img_alt": "Schéma teplotního profilu přes město s maximem v centru",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-mlha",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Fog",
+   "title_cs": "Mlha",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Mlha je oblak při zemi, který snižuje dohlednost pod 1 km; při dohlednosti 1–10 km jde o kouřmo.",
+    "Radiační mlha vzniká za jasných klidných nocí ochlazováním povrchu a přízemního vzduchu pod rosný bod; typicky v údolích a kotlinách a mizí dopoledne.",
+    "Advekční mlha vzniká, když teplý vlhký vzduch proudí nad studený povrch (např. nad studeným mořským proudem nebo sněhem).",
+    "Další typy: orografická (výstup po svahu), frontální a mlha z vypařování nad teplou vodou. V zimních inverzích může mlha vydržet i dny."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Radiation_fog_aubrey.JPG?width=960",
+   "img_alt": "Radiační mlha v údolí za rána",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-psychrometr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Psychrometer",
+   "title_cs": "Psychrometr",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Přístroj pro měření vlhkosti vzduchu ze dvou teploměrů: suchého a vlhkého (obaleného navlhčenou punčoškou).",
+    "Výpar z punčošky ochlazuje vlhký teploměr; čím sušší vzduch, tím větší psychrometrický rozdíl. Tlak vodní páry se pak počítá psychrometrickou rovnicí e = E(t′) − A·p·(t − t′).",
+    "Assmannův aspirační psychrometr má ventilátor zajišťující konstantní proudění (~2,5 m·s⁻¹) a stínění, což z něj dělá referenční ruční přístroj.",
+    "Na automatických stanicích jej nahradily kapacitní čidla vlhkosti, která je ale nutné pravidelně kalibrovat."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspirationspsychrometer_nach_Assmann.jpg?width=960",
+   "img_alt": "Assmannův aspirační psychrometr",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ansambl",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ensemble forecasting",
+   "title_cs": "Ansámblová předpověď",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Místo jednoho běhu modelu se počítá desítky běhů s mírně pozměněnými počátečními podmínkami (případně i fyzikou modelu); ansámbl ECMWF má 51 členů.",
+    "Rozptyl členů vyjadřuje nejistotu: když se běhy shodují, je předpověď spolehlivá, když se rozcházejí, je atmosféra méně předvídatelná.",
+    "Výstupy jsou pravděpodobnostní – např. pravděpodobnost srážek > 10 mm, meteogramy s kvantily, „špagetové“ grafy izohyps.",
+    "Stejný princip se používá v klimatických projekcích: soubor více modelů a scénářů odhaluje nejistotu modelů i vnitřní variabilitu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Contour_Boxplots_Weather_ensemble.jpg?width=960",
+   "img_alt": "Konturové boxploty ansámblové předpovědi počasí",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ssp",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Shared Socioeconomic Pathways (SSP)",
+   "title_cs": "Scénáře SSP a RCP",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "RCP (AR5) popisují trajektorie radiačního působení v roce 2100 (2,6; 4,5; 6,0; 8,5 W·m⁻²). V AR6 je nahradily kombinace SSP–RCP, např. SSP1-2.6, SSP2-4.5, SSP5-8.5.",
+    "SSP1–SSP5 jsou socioekonomické příběhy: udržitelnost, střední cesta, regionální rivalita, nerovnost, rozvoj založený na fosilních palivech.",
+    "Podle IPCC AR6 odpovídá do konce století oteplení zhruba 1,4 °C (SSP1-1.9), 2,7 °C (SSP2-4.5) a 4,4 °C (SSP5-8.5) oproti 1850–1900.",
+    "Scénáře nejsou předpovědi a nemají přiřazenou pravděpodobnost; jsou to vstupy pro klimatické modely (CMIP6)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Atmospheric_CO%E2%82%82_concentrations_by_SSP_across_the_21st_century.svg?width=960",
+   "img_alt": "Koncentrace CO₂ v atmosféře podle scénářů SSP během 21. století",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-aerosoly",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Atmospheric aerosols",
+   "title_cs": "Aerosoly v atmosféře",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Pevné a kapalné částice rozptýlené ve vzduchu (prach, mořská sůl, sírany, saze, organické částice, sopečný popel) o velikosti od nm po desítky µm.",
+    "Přímý efekt: rozptylují a pohlcují sluneční záření – sírany ochlazují, saze oteplují. Nepřímý efekt: slouží jako kondenzační jádra a mění vlastnosti oblaků.",
+    "Celkově mají antropogenní aerosoly podle IPCC AR6 ochlazující účinek ~−1,1 W·m⁻² a částečně maskují oteplení skleníkovými plyny.",
+    "Sopečné sírany ve stratosféře vydrží 1–3 roky: erupce Pinatuba 1991 ochladila globální teplotu asi o 0,5 °C."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinatubo_dust_layer.jpg?width=960",
+   "img_alt": "Vrstva sopečného aerosolu ve stratosféře po erupci Pinatuba na snímku z raketoplánu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ionosfera",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ionosphere, homosphere and heterosphere",
+   "title_cs": "Ionosféra, homosféra a heterosféra",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Homosféra (do ~80–100 km) má díky turbulentnímu promíchávání stálý poměr hlavních plynů; nad turbopauzou v heterosféře se plyny vrství podle molekulové hmotnosti.",
+    "Ionosféra (~60–1000 km) obsahuje volné elektrony a ionty vznikající ionizací UV a rentgenovým zářením Slunce.",
+    "Člení se na vrstvy D (60–90 km, ve dne pohlcuje krátké vlny), E (90–150 km) a F (nad 150 km, nejvyšší hustota elektronů). V noci vrstva D mizí a F1/F2 splývají.",
+    "Odráží krátkovlnné rádiové vlny, umožňuje dálkové spojení a ovlivňuje přesnost GNSS; probíhají v ní polární záře."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ionosphere_Layers_en.svg?width=960",
+   "img_alt": "Schéma vrstev ionosféry ve dne a v noci",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-standardni-atmosfera",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "International Standard Atmosphere",
+   "title_cs": "Standardní atmosféra (ISA)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Idealizovaný model průměrného vertikálního profilu atmosféry používaný v letectví a k cejchování výškoměrů.",
+    "U hladiny moře: tlak 1013,25 hPa, teplota 15 °C, hustota 1,225 kg·m⁻³.",
+    "V troposféře klesá teplota o 6,5 °C na km až do 11 km (−56,5 °C), pak následuje izotermická vrstva do 20 km a dále oteplení ve stratosféře.",
+    "Tlak klesá zhruba exponenciálně: v 5,5 km je asi poloviční (~500 hPa), v 11 km ~226 hPa. Skutečná atmosféra se od ISA odchyluje podle počasí a zeměpisné šířky."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/International_Standard_Atmosphere.svg?width=960",
+   "img_alt": "Graf teploty a tlaku v mezinárodní standardní atmosféře v závislosti na výšce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-alisov",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Alisov climate classification",
+   "title_cs": "Alisovova genetická klasifikace klimatu",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Genetická klasifikace (B. P. Alisov, 1936/1954) člení klima podle převládajících vzduchových hmot a poloh klimatologických front, tedy podle příčin, ne podle hodnot prvků.",
+    "Hlavní pásy: rovníkový, arktický/antarktický a mírný, kde po celý rok převládá jedna vzduchová hmota; mezi nimi přechodné subekvatoriální, subtropické a subarktické/subantarktické se sezonním střídáním hmot.",
+    "Hranice pásů odpovídají průměrné letní a zimní poloze front (arktické, polární, tropické) a ITC.",
+    "Dále se dělí na kontinentální a oceánské typy a typy západních a východních pobřeží. Na rozdíl od Köppena vysvětluje mechanismus, ale hůř se kvantifikuje."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimato_juostos_Alisovo_lt.svg?width=960",
+   "img_alt": "Mapa klimatických pásů podle Alisova",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-pyranometr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Pyranometer",
+   "title_cs": "Pyranometr a měření záření",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Pyranometr měří globální záření (přímé + difuzní) na vodorovnou plochu v rozsahu ~0,3–3 µm; čidlem je termočlánková baterie pod dvojitou skleněnou kopulí.",
+    "Se zastíněním přímého slunce měří difuzní záření; obrácený dolů měří odražené záření, takže dvojice pyranometrů dává albedo.",
+    "Dlouhovlnné záření měří pyrgeometr, přímé záření pyrheliometr sledující Slunce; čtyřsložkový radiometr dává celou radiační bilanci.",
+    "Na ledovcích jde o klíčový vstup pro energetickou bilanci a výpočet tání; čidla se musí udržovat vodorovná a čistá od námrazy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/SR20_pyranometer_1.jpg?width=960",
+   "img_alt": "Pyranometr s kopulí na měřicím stožáru",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-meteobudka",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Stevenson screen (radiation shield)",
+   "title_cs": "Meteorologická budka a radiační kryt",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Teplota a vlhkost vzduchu se měří ve 2 m nad krátce střiženým trávníkem v radiačním krytu, který stíní čidla před přímým i odraženým zářením a zároveň je provětrává.",
+    "Klasická dřevěná žaluziová budka (Stevensonova) je natřená bíle a dvířky otočená k severu, aby se při odečtu nedostalo slunce dovnitř.",
+    "Na automatických stanicích se používají menší lamelové plastové kryty, někdy s aktivní ventilací.",
+    "Typ krytu ovlivňuje měřené teploty o desetiny °C (za slunce a bezvětří i víc) – proto je výměna krytu typickou příčinou nehomogenity řad."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Stevenson_screen_exterior.JPG?width=960",
+   "img_alt": "Stevensonova meteorologická budka",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-homogenizace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Homogenization of climate series",
+   "title_cs": "Homogenizace klimatických řad",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Homogenní řada obsahuje jen variabilitu danou počasím a klimatem. Nehomogenity vnášejí přemístění stanice, výměna přístrojů či krytů, změna termínů měření nebo zástavba okolí.",
+    "Detekce porovnává testovanou řadu s referenční řadou sestavenou ze sousedních stanic (rozdíly u teploty, podíly u srážek) a hledá skoky testy jako SNHT či Bayesovskými metodami.",
+    "Vychází se i z metadat – historie stanice často vysvětlí, proč skok nastal.",
+    "Po korekci následuje doplnění chybějících hodnot. V ČR je běžný software ProClimDB/AnClim; bez homogenizace mohou vycházet chybné trendy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Centre_for_Climate_Change_%28C3%29_Terragona%2C_weather_screen_intercomparison_study.JPG?width=960",
+   "img_alt": "Srovnávací měření v různých typech radiačních krytů",
+   "img_credit": "Wikimedia Commons"
+  }
+ ],
  "jobs": [],
  "videos": []
 }
