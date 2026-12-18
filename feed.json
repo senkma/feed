@@ -51,7 +51,7 @@
    "authors": "Dow, Maycock, Ross, Williams, Bracegirdle",
    "venue": "Weather and Climate Dynamics 7, 2026",
    "url": "https://wcd.copernicus.org/articles/7/2213/2026/",
-   "note": "Pět cirkulačních typů vedoucích k letním teplotním extrémům; všechny ženou severní proudění na poloostrov. Přímo k létu, kdy budeš na Nelsonu.",
+   "note": "Pět cirkulačních typů vedoucích k letním teplotním extrémům; všechny ženou na poloostrov severní proudění. Platí pro letní sezónu na Nelsonu i na Ostrově Jamese Rosse (Mendel).",
    "img": "img/a-dow-2026-wcd.jpg",
    "img_alt": "Mapy anomálie teploty a četnosti extrémů nad Antarktickým poloostrovem",
    "img_credit": "Dow et al. 2026, Weather Clim. Dynam., obr. 1, CC BY 4.0",
@@ -80,7 +80,7 @@
    "authors": "Jamanca-Flores, Castillo-Vergara, Loarte, Medina",
    "venue": "SCAR OSC 2026, Oslo (Zenodo)",
    "url": "https://zenodo.org/records/22923127",
-   "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope – přesně metoda, kterou můžeš rozšířit o Nelsonův ostrov a ověřit terénem.",
+   "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope na Ostrově krále Jiřího – stejný postup jde použít pro sousední Nelsonův ostrov i pro ledovce na Svalbardu.",
    "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS.",
    "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023",
    "findings": "Ze 73 čel ledovců na Ostrově krále Jiřího bylo analyzováno 42 čel v kontaktu s mořem (15 končí přímo v moři, 27 smíšeně). Plocha těchto ledovců klesla z 914,25 km² (2016) na 873,73 km² (2023), tedy o 40,52 km² (4,43 %). Největší meziroční ústup byl v sezóně 2020–2021, asi 15,93 km²."
@@ -106,7 +106,7 @@
    "authors": "Meredith et al.",
    "venue": "Phil. Trans. R. Soc. A, 2018",
    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5954464/",
-   "note": "Odtok z ledovce Fourcade do Potter Cove (King George Island) silně závisí na místní teplotě vzduchu. Starší, ale přímo k tvé myšlence tok + meteostanice.",
+   "note": "Odtok z ledovce Fourcade do Potter Cove (Ostrov krále Jiřího) silně závisí na místní teplotě vzduchu. Starší práce, ale dobrý vzor pro propojení měření průtoku s meteostanicí – na Nelsonu, u Mendela i na Svalbardu.",
    "methods": "Izotopové stopovače v mořské vodě během odtokové epizody.",
    "findings": "Odtok silně závisí na místní teplotě vzduchu. Tavná voda tvoří velmi tenkou vrstvu na hladině.",
    "title_cs": "Anatomie odtokové epizody ledovcové tavné vody v antarktické zátoce"
@@ -145,7 +145,7 @@
    "authors": "Bozkurt et al.",
    "venue": "JGR: Atmospheres, 2026",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD046802",
-   "note": "Rozbor bouří, které v lednu 2025 rozbily letní terénní kampaň na poloostrově: atmosférické řeky + cyklony, zesílení větru terénem, föhn. Přímo k plánování tvé terénní sezóny.",
+   "note": "Rozbor bouří, které v lednu 2025 přerušily letní terénní kampaň na poloostrově: atmosférické řeky, cyklony, zesílení větru terénem, föhn. Užitečné pro plánování terénních sezón na Nelsonu i u Mendela.",
    "methods": "Rozbor dynamiky sledu bouří v lednu 2025 a jejich dlouhodobý kontext.",
    "findings": "Opakované atmosférické řeky a cyklony organizované tropicko-extratropickým působením. Terén zesiloval vítr a poslední bouře měla rysy föhnu.",
    "title_cs": "Atmosférické řeky a cyklony narušující terénní kampaň na Antarktickém poloostrově: dynamika, zesílení větru a dlouhodobý kontext"
@@ -158,7 +158,7 @@
    "authors": "Torres et al. (s autory z MU)",
    "venue": "Quarterly Journal of the Royal Meteorological Society, 2025",
    "url": "https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.5052",
-   "note": "Staniční data + ERA5 + model: jak mezoměřítkové cyklony ovlivňují počasí a ablaci ledovců na Jižních Shetlandách. Nejbližší studie k tvé lokalitě.",
+   "note": "Staniční data, ERA5 a model: jak mezoměřítkové cyklony ovlivňují počasí a ablaci ledovců na Jižních Shetlandách, kam patří i Nelsonův ostrov.",
    "methods": "Měření in situ, ERA5 a modelování ve vysokém rozlišení.",
    "findings": "Ochlazení přinesla advekce studeného vzduchu od Weddellova moře. Vyšší srážky a vítr způsobila interakce tlakových níží s terénem.",
    "title_cs": "Odlišné dopady dvou mezoměřítkových cyklon na ledovce Jižních Shetland"
@@ -970,7 +970,7 @@
     "Kombinace historických měření a numerického modelu → konzistentní 3D obraz atmosféry pro každou hodinu.",
     "ERA5 (ECMWF/Copernicus): od roku 1940, rozlišení ~31 km, hodinová data.",
     "Výhoda: data i tam, kde se neměří (oceány, Antarktida). Nevýhoda: v řídké síti stanic závisí hlavně na modelu.",
-    "Tvoje měření z Nelsonu můžeš porovnat s ERA5 a ukázat, jak dobře reanalýza sedí na místní poměry."
+    "Měření z Nelsonu, od Mendela nebo ze Svalbardu se dají porovnat s ERA5 a ukázat, jak dobře reanalýza sedí na místní poměry."
    ],
    "note": "",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_North_American_heat_wave_ERA5-Land_reanalysis_maximum_temperature_map.png?width=960",
@@ -1027,7 +1027,7 @@
     "Výška, kde je roční bilance přesně nulová – hranice mezi akumulační a ablační zónou.",
     "Na konci léta ji přibližně ukazuje sněžná čára (hranice sněhu a obnaženého ledu).",
     "AAR (accumulation area ratio) = podíl akumulační zóny; u ledovce v rovnováze typicky ~0,55–0,65.",
-    "Stoupající ELA = ledovec ztrácí hmotu; na družicovém snímku z konce léta ji můžeš zmapovat."
+    "Stoupající ELA = ledovec ztrácí hmotu; dá se zmapovat z družicového snímku z konce léta."
    ],
    "note": "",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MassBalanceIceSheetVsValley.png?width=960",
@@ -1160,7 +1160,7 @@
    "pts": [
     "Tání M = DDF × Σ T⁺ (součet kladných průměrných denních teplot).",
     "DDF (degree-day factor) pro sníh ~3–5 mm w.e./°C/den, pro led ~6–10 mm w.e./°C/den.",
-    "Jednoduchý, potřebuje jen teplotu – proto se hodí k propojení tvé meteostanice s táním ledovce.",
+    "Jednoduchý, potřebuje jen teplotu – proto se hodí k propojení terénní meteostanice s táním ledovce.",
     "Slabina: ignoruje radiaci a vítr; přesnější je model energetické bilance."
    ],
    "note": ""
@@ -1304,7 +1304,7 @@
    "venue": "sci.muni.cz, 2026",
    "url": "https://sci.muni.cz/en/current-news/scientists-are-heading-to-antarctica-on-masaryk-university-s-20th-expedition",
    "findings": "Hlavní skupina míří na stanici J. G. Mendela na Ostrově Jamese Rosse, menší osmičlenný tým pracuje šest týdnů na Ostrovech krále Jiřího a Nelsonově. Témata: dlouhodobý monitoring klimatu a ekosystémů, změny zamrzlé půdy, stres polárníků a testování vybavení.",
-   "note": "Sezóna 2026 – včetně týmu na CZ*ECO Nelson, kde budeš.",
+   "note": "Sezóna 2026 české expedice – tým na stanici J. G. Mendela i v táboře CZ*ECO Nelson.",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1328,7 +1328,7 @@
    "venue": "sci.muni.cz, 21. 4. 2026",
    "url": "https://www.sci.muni.cz/en/current-news/memorandum-of-understanding-opens-new-opportunities-for-cooperation",
    "findings": "Memorandum zahrnuje společný výzkum, sdílení infrastruktury a dodatek o výzkumu změn ledovců v oblasti Antarktického poloostrova.",
-   "note": "INACH zajišťuje i lodní transport na Nelsonův ostrov – klíčový partner pro tvou sezónu.",
+   "note": "INACH zajišťuje i lodní dopravu na Nelsonův ostrov – důležitý partner české logistiky na Jižních Shetlandách.",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1339,7 +1339,7 @@
    "venue": "carp.sci.muni.cz",
    "url": "https://carp.sci.muni.cz/?p=14",
    "findings": "Stanice leží v nezaledněné oáze o rozloze 4 km² na severním cípu Nelsonova ostrova; výzkum se zaměřuje na klimatologii, ornitologii a fyziologii rostlin. Původně soukromá stanice Jaroslava Pavlíčka (1988), od 2018 ji využívá MU.",
-   "note": "Základní info o místě tvého terénního výzkumu.",
+   "note": "Základní informace o české terénní stanici na Nelsonově ostrově.",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1415,7 +1415,7 @@
    "venue": "KPDC, 2026",
    "url": "https://kpdc.kopri.re.kr/search/fbb52ac7-1d0b-485d-a0de-a40725ed4455",
    "findings": "Volně dostupná data: vítr, teplota a vlhkost vzduchu, tlak a srážky ze stanice King Sejong (poloostrov Barton, Ostrov krále Jiřího).",
-   "note": "Nejbližší dlouhá meteorologická řada k Nelsonovu ostrovu – ideální pro srovnání s tvou stanicí.",
+   "note": "Nejbližší dlouhá meteorologická řada k Nelsonovu ostrovu – vhodná pro srovnání s měřením v táboře CZ*ECO Nelson.",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1438,7 +1438,7 @@
    "venue": "em.muni.cz, 24. 4. 2025",
    "url": "https://www.em.muni.cz/en/news/18048-return-of-expedition-from-antarctica-was-complicated-by-weather/amp",
    "findings": "25 lidí pěti národností pracovalo na stanici Mendel a na CZ*ECO Nelson; vzorky a data využije asi 300 vědců v Česku i v zahraničí.",
-   "note": "Logistika a počasí – praktická zkušenost pro vedoucího expedic.",
+   "note": "Jak probíhal návrat expedice – logistika a počasí v praxi.",
    "added": "2026-12-18",
    "topic": "polar"
   },
@@ -1595,7 +1595,7 @@
     "Typické hodnoty: čerstvý sníh 0,8–0,9, firn 0,5–0,6, ledovcový led 0,3–0,4, špinavý led 0,1–0,2, oceán asi 0,06, les 0,1–0,2, tráva 0,2–0,25.",
     "Zpětná vazba led–albedo: když sníh a led tají, odhalí se tmavší povrch, ten pohltí víc záření a tání se dál zrychlí. Je to hlavní příčina polárního zesílení.",
     "Na ledovci je proto hranice sněhu klíčová: pod ní tmavý led taje několikrát rychleji. Prach, saze a řasy na povrchu albedo ještě snižují.",
-    "Albedo se měří albedometrem (dva pyranometry nahoru a dolů) nebo z družic (MODIS, Sentinel-2) – dobrý doplněk tvé meteostanice na ledovci."
+    "Albedo se měří albedometrem (dva pyranometry nahoru a dolů) nebo z družic (MODIS, Sentinel-2) – dobrý doplněk meteostanice na ledovci."
    ],
    "note": "",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Albedo-e_hg.svg?width=960",
@@ -1613,7 +1613,7 @@
    "url": "https://doi.org/10.5194/tc-19-2457-2025",
    "methods": "Hydrologický model HBV (denní krok, 06/2010–05/2021) kalibrovaný na měřený průtok i hmotovou bilanci Triangular Glacier.",
    "findings": "Ledovec byl v 9 z 11 let v záporné bilanci (průměrně −49 mm w.e./rok). 92 % odtoku proběhlo mezi říjnem a květnem s vrcholem ve druhé půlce léta. Odtok tvořil ze 76 % tající sníh, ze 14 % ledovec a z 10 % déšť; teplá suchá léta zvyšují podíl ledovce.",
-   "note": "Přesně tvoje téma: rozdělení tavné vody na sníh, led a déšť – vzor pro měření toku na Nelsonu.",
+   "note": "Rozdělení odtoku na tání sněhu, ledu a déšť u Mendela – stejný přístup se hodí pro proglaciální toky na Nelsonu i na Svalbardu.",
    "img": "https://tc.copernicus.org/articles/19/2457/2025/tc-19-2457-2025-f01-web.png",
    "img_alt": "Obr. 1: povodí a měřicí body na Ostrově Jamese Rosse",
    "img_credit": "Nedělčev et al. 2025, The Cryosphere, CC BY 4.0"
@@ -1642,7 +1642,7 @@
    "url": "https://doi.org/10.1017/jog.2024.16",
    "methods": "Každoroční měření hmotové bilance (stakes) na Lookalike Glacier a Davies Dome od 2009 – třetí nejdelší řada na severu Antarktického poloostrova.",
    "findings": "Do 2014/15 byly ledovce zhruba v rovnováze, pak začaly ztrácet hmotu (−0,15 a −0,26 m w.e./rok). Čára rovnováhy vystoupala o 34–51 m. Letní teplota stoupla o 0,9 °C a teploty v sezóně tání jsou převážně nad nulou.",
-   "note": "Základní česká glaciologická řada z Antarktidy – metodika stakes, kterou můžeš použít na Nelsonu."
+   "note": "Základní česká glaciologická řada z Antarktidy (Mendel); metodiku měření tyčemi lze přenést i na ledovce Nelsonova ostrova nebo Svalbardu."
   },
   {
    "id": "p-carp-stringer-2025-jra",
@@ -1681,7 +1681,7 @@
    "url": "https://doi.org/10.1002/joc.5832",
    "methods": "Měření teploty na 9 stanicích (10–539 m n. m.) v odledněné oblasti i na ledovcích, 2013–2016.",
    "findings": "Průměrný gradient 0,40 °C/100 m na volné ploše a 0,43 °C/100 m na ledovcích, v zimě výrazně menší než v létě. Mezi 10 a 56 m n. m. je skoro celoročně inverze (až 43 % času). Gradient silně závisí na směru větru: nejnižší při západojihozápadním (−2,83 °C/100 m), nejvyšší při východoseverovýchodním.",
-   "note": "Vzor pro síť čidel ve výškovém profilu – dobré při plánování tvé meteostanice."
+   "note": "Jak rozmístit síť teplotních čidel ve výškovém profilu – vzor pro měření u Mendela, na Nelsonu i na Svalbardu."
   },
   {
    "id": "p-carp-kavan-2023-vega",
@@ -1759,7 +1759,7 @@
    "url": "https://www.comnap.aq/annual-general-meeting",
    "methods": "Výroční zasedání Rady manažerů národních antarktických programů.",
    "findings": "COMNAP sdružuje manažery národních programů (za Česko CARP) – řeší logistiku, bezpečnost, letecký a lodní provoz a stanice. Spolu s AGM38 proběhl šestý workshop o pátrání a záchraně (SAR). Hned potom byla v Oslu konference SCAR OSC 2026. AGM39 bude 6.–9. 7. 2027 v Brestu (Francie).",
-   "note": "Pro vedoucího expedic klíčová organizace – sdílí postupy bezpečnosti a logistiky."
+   "note": "COMNAP sdílí postupy bezpečnosti a logistiky národních programů – důležité pro chod Mendela i tábora na Nelsonu."
   },
   {
    "id": "n-elnino-2026-wmo",
@@ -1772,7 +1772,7 @@
    "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
    "methods": "Sezónní předpovědi globálních center WMO a ENSO diskuze NOAA.",
    "findings": "Nejsilnější El Niño od roku 1950. Teplota povrchu moře v centrálním a východním rovníkovém Pacifiku má být v prosinci–únoru v průměru o 3,6 °C nad normálem. Pravděpodobnost El Niña je téměř 100 % do března 2027, 80 % pro březen–květen. Vrchol přijde během 1–2 měsíců, pak oslabení.",
-   "note": "Vysvětluje rekordně teplý rok 2026 a ovlivní i počasí v Antarktidě během tvé sezóny."
+   "note": "Vysvětluje rekordně teplý rok 2026; El Niño ovlivní i počasí na Antarktickém poloostrově v letní sezóně 2026/27."
   }
  ],
  "jobs": [
@@ -1841,7 +1841,7 @@
    "channel": "PBS NewsHour (Miles O'Brien)",
    "date": "2026-01-19",
    "url": "https://www.pbs.org/video/journey-to-antarctica-1768860337",
-   "note": "12 min. Expedice k ledovci Thwaites – logistika, počasí a proč se tam těžko dostat. Dobré pro tvou roli vedoucího expedic."
+   "note": "12 min. Expedice k ledovci Thwaites – logistika, počasí a proč je cesta tak náročná."
   },
   {
    "id": "v-pbs-thwaites-drill",
@@ -1874,7 +1874,7 @@
    "channel": "British Antarctic Survey",
    "date": "2026-10",
    "url": "https://www.youtube.com/watch?v=PXsm_pf-f5s",
-   "note": "15 min o přeletech letadel BAS na začátku sezóny – logistika, která tě jako vedoucího expedic bude zajímat.",
+   "note": "15 min o přeletech letadel BAS na začátku sezóny – jak funguje polární logistika.",
    "img": "img/v-yt-bas-ferry.jpg",
    "img_alt": "Červené letadlo Twin Otter BAS v hangáru",
    "img_credit": "YouTube / British Antarctic Survey"
@@ -1928,7 +1928,7 @@
    "channel": "National Geographic Česko",
    "date": "2026-12",
    "url": "https://www.youtube.com/shorts/A7mJZ2PWPAY",
-   "note": "O bezpečnosti a rizicích na expedici – téma pro vedoucího expedic.",
+   "note": "Čeští polárníci o bezpečnosti a rizicích na expedici, kde je pomoc daleko.",
    "img": "img/r-yt-natgeo-uraz.jpg",
    "img_alt": "Polárník u stolu s mapami a glóbem",
    "img_credit": "YouTube / National Geographic Česko"
