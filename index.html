@@ -210,23 +210,26 @@ const card=([it,kind])=>{
 let seenIds=new Set();try{seenIds=new Set(JSON.parse(localStorage.getItem('pf-seenids')||'[]'))}catch(e){}
 const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...seenIds].slice(-3000)))}catch(e){}};
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const typ=e=>{const[x,k]=e;if(k==='j')return'job';if(k==='v')return'video';if(x.topic==='studium')return'karta';if(x.topic==='fakt'||x.topic==='vtip')return'fun';return'clanek'};
-/* míchání: stejný typ nikdy dvakrát za sebou, typy se střídají náhodně (váženě podle počtu), stejný autor nejdřív po ~14 příspěvcích */
-const weave=(list,fresh)=>{const g={};list.forEach(e=>(g[typ(e)]=g[typ(e)]||[]).push(e));
-  for(const k in g){if(fresh){g[k].sort((x,y)=>y[0].added.localeCompare(x[0].added));for(let i=0;i<g[k].length-1;i++)if(Math.random()<.35)[g[k][i],g[k][i+1]]=[g[k][i+1],g[k][i]]}else shuffle(g[k])}
-  const out=[],last=new Map();let prev='',prev2='';
-  while(true){const ks=Object.keys(g).filter(k=>g[k].length);if(!ks.length)break;
+const typ=e=>{const[x,k]=e;if(k==='j')return'job';if(k==='v')return'video';if(x.topic==='studium')return'karta';if(x.topic==='fakt'||x.topic==='vtip')return'fun';if(/-fb-/.test(x.id))return'fb';return'clanek'};
+/* pevný poměr typů nezávisle na jejich počtu; stejný typ nikdy dvakrát za sebou; stejný autor nejdřív po ~14 příspěvcích */
+const MIX={video:.34,clanek:.34,karta:.24,fun:.05,fb:.03};
+const weave=(unseen,seen)=>{const g={};
+  const add=(list,fresh)=>{const t={};list.forEach(e=>(t[typ(e)]=t[typ(e)]||[]).push(e));
+    for(const k in t){if(fresh){t[k].sort((x,y)=>(y[0].added||'').localeCompare(x[0].added||''));for(let i=0;i<t[k].length-1;i++)if(Math.random()<.35)[t[k][i],t[k][i+1]]=[t[k][i+1],t[k][i]]}else shuffle(t[k]);(g[k]=g[k]||[]).push(...t[k])}};
+  add(unseen,true);add(seen,false);
+  const out=[],last=new Map(),cnt={};let prev='',prev2='';
+  while(true){const ks=Object.keys(g).filter(k=>g[k].length&&MIX[k]);if(!ks.length)break;
     let cand=ks.filter(k=>k!==prev);if(!cand.length)cand=ks;
-    const c2=cand.filter(k=>k!==prev2);if(c2.length&&Math.random()<.6)cand=c2;
-    const w=cand.map(k=>Math.pow(g[k].length,.75)*(0.6+Math.random()*0.8));let r=Math.random()*w.reduce((p,q)=>p+q,0),k=cand[0];for(let i=0;i<cand.length;i++){r-=w[i];if(r<=0){k=cand[i];break}}
+    const n=out.length+1;let k=cand[0],best=-1e9;
+    for(const c of cand){const sc=MIX[c]*n-(cnt[c]||0)+(Math.random()-.5)*1.2-(c===prev2?.35:0);if(sc>best){best=sc;k=c}}
     const arr=g[k];let bi=0,bg=-1;for(let i=0;i<Math.min(arr.length,40);i++){const s=srcKey(arr[i]);const gp=last.has(s)?out.length-last.get(s):1e9;if(gp>=14){bi=i;break}if(gp>bg){bg=gp;bi=i}}
-    const e=arr.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e);prev2=prev;prev=k}
+    const e=arr.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e);cnt[k]=(cnt[k]||0)+1;prev2=prev;prev=k}
   return out};
 const srcKey=e=>{const x=e[0];return String(x.channel||x.org||(x.authors&&x.authors!=='Studijní karta'?x.authors:'')||x.venue||x.authors||'').split(/[(·,@]/)[0].trim().toLowerCase()||x.id};
 const order=d=>{
   const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.videos||[]).filter(x=>x.platform!=='fbpage'&&x.platform!=='igprofile').map(x=>[x,'v'])];
   const unseen=all.filter(e=>!seenIds.has(e[0].id)),seen=all.filter(e=>seenIds.has(e[0].id));
-  return [...weave(unseen,true),...weave(seen,false)];
+  return weave(unseen,seen);
 };
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
@@ -302,7 +305,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797615059';
+const VER='1797616039';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json','data/zabava.json'];
