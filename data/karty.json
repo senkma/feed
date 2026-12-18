@@ -1221,6 +1221,926 @@
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Seracs_Glacier_Bossons_P1090051.JPG?width=960",
    "img_alt": "Seraky na ledovci Bossons v masivu Mont Blancu",
    "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-vodni-stav",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Water stage (gauge height)",
+   "title_cs": "Vodní stav a vodočet",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Vodní stav H je výška hladiny nad nulou vodočtu v daném profilu, udává se v cm; nula se volí pod nejnižší očekávanou hladinou, aby stav nebyl záporný.",
+    "Měří se latí (vodočetnou latí), plovákovými a tlakovými limnigrafy nebo radarovými a ultrazvukovými hladinoměry; v síti ČHMÚ s automatickým přenosem dat.",
+    "Vodní stav sám o sobě není průtok – na průtok se převádí přes měrnou křivku Q = f(H), která se musí průběžně ověřovat hydrometrováním.",
+    "Pro varování se používají stupně povodňové aktivity (SPA I bdělost, II pohotovost, III ohrožení) vázané na vodní stav nebo průtok v hlásných profilech."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pegel_EMMERICH_%28River_Water_level_Gauge%29_-_geo.hlipp.de_-_16249.jpg?width=960",
+   "img_alt": "Vodočetná lať na říčním profilu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-hydrogram",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Hydrograph",
+   "title_cs": "Hydrogram (povodňová vlna)",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Graf průtoku v čase v daném profilu; povodňový hydrogram má vzestupnou větev, kulminaci a poklesovou větev.",
+    "Doba mezi těžištěm příčinné srážky a kulminací (doba zpoždění) roste s velikostí povodí a klesá se sklonem a hustotou říční sítě.",
+    "Separací se odtok dělí na přímý (povrchový a hypodermický) a základní odtok z podzemních vod.",
+    "Teorie jednotkového hydrogramu předpokládá, že povodí reaguje lineárně: 1 mm efektivní srážky za danou dobu vyvolá vždy stejný tvar odezvy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Unit_hydrograph.svg?width=960",
+   "img_alt": "Schéma jednotkového hydrogramu se srážkou a odezvou průtoku",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-rozvodnice",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Drainage divide",
+   "title_cs": "Rozvodnice a povodí",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Povodí je území, z něhož voda odtéká do daného závěrového profilu; ohraničuje ho rozvodnice vedoucí po hřbetech a sedlech.",
+    "Orografická (povrchová) rozvodnice se nemusí shodovat s podzemní (hydrogeologickou) – zvlášť v krasu nebo u propustných pískovců.",
+    "Hlavní evropské rozvodnice oddělují úmoří Severního, Baltského a Černého moře; v Česku se setkávají na Králickém Sněžníku (vrchol Klepý/Trójmorski Wierch).",
+    "Plocha a tvar povodí (koeficient protáhlosti, kompaktnosti) ovlivňují tvar povodňové vlny – vějířovitá povodí mají ostřejší kulminace."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Europ%C3%A4ische_Wasserscheiden.png?width=960",
+   "img_alt": "Mapa hlavních evropských rozvodnic",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-radovost-toku",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Stream order (Strahler)",
+   "title_cs": "Řádovost toků",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Strahlerova metoda: pramenné toky bez přítoků mají řád 1; soutokem dvou toků stejného řádu vzniká tok o řád vyšší, soutok různých řádů řád nemění.",
+    "Gravelius číslování naopak začíná od hlavního toku (řád 1) a přítoky dostávají vyšší čísla.",
+    "Hortonovy zákony: počet toků s rostoucím řádem geometricky klesá (bifurkační poměr ~3–5) a jejich délka i plocha povodí rostou.",
+    "Řádovost slouží k porovnávání povodí a v ekologii toků (koncepce říčního kontinua)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flussordnung_%28Strahler%29.svg?width=960",
+   "img_alt": "Schéma řádovosti toků podle Strahlera",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-typy-ricni-site",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Drainage patterns",
+   "title_cs": "Typy říční sítě",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Půdorys říční sítě prozrazuje geologickou stavbu: stromovitá (dendritická) vzniká na homogenních horninách bez výrazné struktury.",
+    "Pérovitá (mřížovitá) síť s pravoúhlými soutoky sleduje paralelní hřbety a zlomy, např. ve vrásových pohořích.",
+    "Radiální (paprsčitá) síť se rozbíhá z vrcholu sopky nebo kupy, dostředivá se sbíhá do pánve (např. řeky Českého masivu do České tabule).",
+    "Dále se rozlišuje pravoúhlá (podle puklin), prstencová (na dómech) a nepravidelná na mladých glaciálních površích."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Typs_of_river_network-sr.svg?width=960",
+   "img_alt": "Schéma základních typů říční sítě",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-podelny-profil",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Longitudinal river profile",
+   "title_cs": "Podélný profil toku",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Graf nadmořské výšky dna nebo hladiny toku v závislosti na vzdálenosti od pramene; ideálně je konkávní – strmý v horní a plochý v dolní části.",
+    "Konkávnost odráží růst průtoku po toku a zjemňování sedimentů; tok se blíží rovnovážnému (vyrovnanému) profilu.",
+    "Odchylky (knickpointy, peřeje, vodopády) značí odolné horniny, tektonický výzdvih, změnu erozní báze nebo antropogenní zásahy (jezy, přehrady).",
+    "Spolu s příčným profilem patří k morfometrickým charakteristikám koryta (sklon, šířka, hloubka, drsnost)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfil_longitudinal_del_r%C3%ADo_Duero_%28espagnol%29.svg?width=960",
+   "img_alt": "Podélný profil řeky Duero",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-meandry",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Meanders",
+   "title_cs": "Meandry a mrtvá ramena",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Zákruty toku vznikají ve sníženém sklonu na jemných sedimentech; v ohybu proudí nejrychlejší voda k vnějšímu břehu.",
+    "Na vnějším (nárazovém) břehu převažuje boční eroze, na vnitřním (jesepovém) akumulace – meandry tak migrují do stran i po proudu.",
+    "Šíje meandru se může protrhnout, tok si zkrátí cestu a odškrcený oblouk se stane mrtvým ramenem (slepým ramenem).",
+    "Zahloubené meandry v pevných horninách (např. Vltava u Zvíkova, Dyje v Podyjí) prozrazují výzdvih území a oživení eroze."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Meander_Oxbow_development.svg?width=960",
+   "img_alt": "Schéma vývoje meandru a vzniku mrtvého ramene",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-niva",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Floodplain",
+   "title_cs": "Údolní niva",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Plochá část údolního dna podél toku, kterou řeka při povodních pravidelně zaplavuje a ukládá na ni povodňové hlíny.",
+    "Je tvořena korytovými (štěrky, písky) i povodňovými sedimenty; přirozené valy podél koryta jsou vyšší než okolní niva.",
+    "V nivě se při povodni tlumí kulminace – voda se rozlévá a zpomaluje (přirozená retence); zástavba a hráze tuto funkci omezují.",
+    "Pro územní plánování se vymezuje aktivní zóna záplavového území a záplavové území Q₁₀₀."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sketch_of_floodplain_floodway_and_flood_fringe.svg?width=960",
+   "img_alt": "Schéma nivy s průtočnou zónou a okrajem záplavového území",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-zona-aerace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Unsaturated and saturated zone",
+   "title_cs": "Zóna aerace a zóna saturace",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "V zóně aerace (vadózní) jsou póry vyplněny vodou i vzduchem; voda je vázána kapilárně a adsorpčně a pohybuje se převážně dolů.",
+    "Hladina podzemní vody je rozhraní, kde tlak vody odpovídá atmosférickému; pod ní je zóna saturace s póry zcela vyplněnými vodou.",
+    "Těsně nad hladinou je kapilární třáseň, jejíž výška roste s jemností zrna (písek cm, jíl až metry).",
+    "Do zóny aerace patří půdní voda, která je pro rostliny přístupná mezi bodem vadnutí a polní vodní kapacitou."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_table.svg?width=960",
+   "img_alt": "Schéma zóny aerace, hladiny podzemní vody a zóny saturace",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-kolektor",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Aquifer and aquitard",
+   "title_cs": "Kolektor a izolátor",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Kolektor (zvodeň) je horninové prostředí schopné vodu uchovávat i propouštět – písky, štěrky, rozpukané pískovce, krasové vápence.",
+    "Izolátor (jíly, slíny) vodu prakticky nepropouští a odděluje zvodně; poloizolátor ji propouští velmi omezeně.",
+    "Propustnost se vyjadřuje koeficientem hydraulické vodivosti K (m·s⁻¹): štěrk ~10⁻²–10⁻³, písek ~10⁻⁴, jíl < 10⁻⁹.",
+    "Podle typu pórů se rozlišuje průlinová, puklinová a krasová propustnost. Nejvydatnější kolektory v ČR jsou křídové pískovce České tabule."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Groundwater_%28aquifer%2C_aquitard%2C_3_type_wells%29.PNG?width=960",
+   "img_alt": "Schéma kolektorů, izolátoru a studní s volnou a napjatou hladinou",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-artesky",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Artesian aquifer",
+   "title_cs": "Napjatá hladina a artéská voda",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Podzemní voda pod nepropustným stropem je pod tlakem – hladina je napjatá a po navrtání vystoupí nad strop kolektoru.",
+    "Pokud piezometrická úroveň leží nad terénem, voda z vrtu sama vytéká (pozitivní artéský vrt); když pod terénem, jde o subartéskou vodu.",
+    "Podmínkou je infiltrační oblast výše položená než oblast odběru, např. výchozy kolektoru na okrajích pánve.",
+    "Velké artéské pánve: Great Artesian Basin v Austrálii; v ČR artéské vody v křídových pánvích (např. Třeboňská pánev, severní Čechy)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Artesian_aquifer_scheme.svg?width=960",
+   "img_alt": "Schéma artéské zvodně s piezometrickou hladinou",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ricni-terasy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "River terraces",
+   "title_cs": "Říční terasy",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Stupně na svazích údolí, které jsou zbytky dřívějšího údolního dna; tvoří je skalní podklad a štěrkový pokryv.",
+    "Vznikají střídáním akumulace a zahlubování toku – ve střední Evropě v rytmu glaciálů (akumulace) a interglaciálů (eroze) a v důsledku výzdvihu.",
+    "Čím výše terasa leží, tím je obvykle starší; Vltava a Labe mají soustavy desítek teras od pliocénu po holocén.",
+    "Terasové štěrky jsou významné kolektory podzemní vody a zdroje štěrkopísku."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/A_series_of_paired_river_terraces.jpg?width=960",
+   "img_alt": "Schéma párových říčních teras",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-prameny",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Springs",
+   "title_cs": "Prameny",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Pramen je přirozený soustředěný vývěr podzemní vody na povrch, kde hladina podzemní vody protíná terén.",
+    "Podle mechanismu: sestupné (voda vytéká po spádu nad izolátorem – vrstevní, suťové) a vzestupné (voda stoupá pod tlakem podél zlomů nebo z napjaté zvodně).",
+    "Vydatnost se měří v l·s⁻¹ a její rozkolísanost (poměr Qmax/Qmin) vypovídá o typu oběhu – krasové prameny reagují rychle, hluboké oběhy stabilně.",
+    "Dále se hodnotí teplota (studené, termální nad 20 °C v ČR) a mineralizace; k nejvydatnějším krasovým vývěrům ČR patří vývěr Punkvy v Moravském krasu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Erscheinungsformen_des_unterirdischen_Wassers.svg?width=960",
+   "img_alt": "Schéma forem výskytu podzemní vody a typů pramenů",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-darcy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Darcy's law",
+   "title_cs": "Darcyho zákon",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Základní zákon proudění podzemní vody: Q = K · A · i, kde K je hydraulická vodivost, A průtočná plocha a i = Δh/L hydraulický gradient.",
+    "Filtrační rychlost v = K·i je fiktivní rychlost přes celý průřez; skutečná rychlost v pórech je vyšší: v / n_ef (efektivní pórovitost).",
+    "Henry Darcy jej odvodil v roce 1856 z pokusů s filtrací vody pískem pro dijonské fontány.",
+    "Platí pro laminární proudění – v hrubém štěrku nebo krasových kanálech při velkých rychlostech přestává platit."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Darcy%27s_Law.svg?width=960",
+   "img_alt": "Schéma Darcyho pokusu s průtokem vody pískovým filtrem",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-infiltrace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Infiltration",
+   "title_cs": "Infiltrace a vsak",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Vsak srážkové vody povrchem do půdy; pokračování pohybu k hladině podzemní vody se nazývá perkolace a doplňování zásob dotace.",
+    "Infiltrační kapacita je na začátku deště vysoká a s nasycováním půdy klesá k ustálené hodnotě (Hortonova křivka).",
+    "Když intenzita deště převýší infiltrační kapacitu, vzniká hortonovský povrchový odtok; když je půda nasycena, odtok z nasycení (Dunne).",
+    "Ovlivňují ji textura a struktura půdy, vlhkost, vegetace, zhutnění a zmrzlá půda; v zemědělské krajině ČR je zhutnění podorničí častou příčinou rychlého odtoku."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Groundwater_flow_and_infiltration_diagram.svg?width=960",
+   "img_alt": "Schéma infiltrace a proudění podzemní vody",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-batygrafie",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Bathymetric map",
+   "title_cs": "Batygrafická mapa jezera",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Mapa hloubek vodní nádrže nebo jezera vyjádřená izobatami (čarami stejné hloubky), dnes nejčastěji z echolotového měření s GNSS.",
+    "Z ní se odvozují morfometrické charakteristiky: plocha, objem, maximální a průměrná hloubka (V/A), délka břehové čáry a rozvinutí břehu.",
+    "Hypsografická (batygrafická) křivka udává plochu, resp. objem pod danou hloubkou – podstatné pro manipulace s nádrží a pro tepelnou stratifikaci.",
+    "Opakované zaměření nádrží ukazuje ztrátu objemu zanášením sedimenty."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Michigan_bathymetry_map.png?width=960",
+   "img_alt": "Batymetrická mapa Michiganského jezera",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-eutrofizace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Eutrophication",
+   "title_cs": "Eutrofizace",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Obohacování vod živinami (hlavně fosforem a dusíkem), které vede k nadměrnému růstu řas a sinic.",
+    "Ve sladkých vodách je limitujícím prvkem většinou fosfor; zdroje jsou bodové (komunální odpadní vody) a plošné (eroze a hnojení zemědělské půdy).",
+    "Rozklad biomasy spotřebovává kyslík, v hypolimniu vzniká anoxie, z dna se uvolňuje další fosfor – vnitřní zátěž.",
+    "Trofii se hodnotí podle celkového fosforu, chlorofylu-a a průhlednosti (Secchiho deska). Opatření: odstraňování fosforu na ČOV, protierozní ochrana, srážení fosforu v nádrži."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Eutrophicationmodel.svg?width=960",
+   "img_alt": "Schéma procesů eutrofizace ve vodním ekosystému",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-sinice",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Cyanobacterial bloom",
+   "title_cs": "Vodní květ sinic",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Masový rozvoj sinic (Microcystis, Dolichospermum aj.) v eutrofních vodách, které vytvářejí zelený povlak u hladiny.",
+    "Sinice mají plynové měchýřky a vyplouvají k hladině; daří se jim při teplé, stratifikované a málo proudící vodě s dostatkem fosforu.",
+    "Produkují toxiny (mikrocystiny) nebezpečné pro koupání i úpravu pitné vody; hygienici hodnotí výskyt podle počtu buněk a chlorofylu.",
+    "V ČR se problémy opakují na řadě nádrží (Orlík, Brno, Nové Mlýny); s oteplováním se sezona prodlužuje."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Algal_Bloom_in_Lake_Erie_%28MODIS_2019-08-19%29.jpg?width=960",
+   "img_alt": "Družicový snímek vodního květu na jezeře Erie",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-salinita",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Salinity of seawater",
+   "title_cs": "Salinita mořské vody",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Obsah rozpuštěných solí; průměr světového oceánu je ~35 (g·kg⁻¹, dnes bezrozměrná praktická salinita PSU). Hlavní ionty jsou Cl⁻ a Na⁺.",
+    "Poměry hlavních iontů jsou všude téměř stejné (Marcetův/Dittmarův princip), mění se jen celková koncentrace.",
+    "Na povrchu je salinita nejvyšší v subtropech, kde výpar převládá nad srážkami (Rudé moře ~40), nízká u rovníku, ve vysokých šířkách a u ústí řek (Baltské moře < 10).",
+    "Spolu s teplotou určuje hustotu vody a tedy termohalinní cirkulaci; měří se nepřímo z elektrické vodivosti (CTD sondy)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/WOA09_sea-surf_SAL_AYool.png?width=960",
+   "img_alt": "Mapa průměrné salinity povrchu oceánu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-termoklina",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Thermocline, halocline and pycnocline",
+   "title_cs": "Termoklina, haloklina a pyknoklina",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Termoklina je vrstva prudkého poklesu teploty s hloubkou; odděluje promíchanou povrchovou vrstvu od studené hluboké vody.",
+    "V tropech je stálá (zhruba 100–1000 m), v mírných šířkách sezonní – v létě se tvoří mělká, v zimě se promíchá; v polárních oblastech chybí.",
+    "Haloklina je vrstva rychlé změny salinity; v Arktidě drží studenou sladší povrchovou vodu nad teplejší atlantskou vodou a chrání tak mořský led.",
+    "Pyknoklina je vrstva prudkého růstu hustoty, ať je způsoben teplotou, nebo salinitou; brání vertikálnímu míšení živin a plynů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Climate-science-ocean-depth-profiles-thermocline-pycnocline-halocline.png?width=960",
+   "img_alt": "Vertikální profily teploty, salinity a hustoty v oceánu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-slapy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Tides",
+   "title_cs": "Slapy (dmutí)",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Periodické kolísání hladiny moře způsobené slapovými silami Měsíce a Slunce a rotací Země; Měsíc má zhruba 2,2× větší vliv než Slunce.",
+    "Na Zemi vznikají dvě vzdutí (k Měsíci a od něj), proto většina pobřeží má dvě přílivy a dva odlivy za ~24 h 50 min (půldenní slapy).",
+    "Při novu a úplňku se účinky sčítají – skočný příliv; v první a poslední čtvrti se částečně ruší – hluchý příliv.",
+    "Skutečná výška závisí na tvaru pobřeží a rezonanci pánví: zátoka Fundy přes 15 m, Středozemní moře jen desítky cm. Slapy ovlivňují i šelfové ledovce a vývoj jejich trhlin."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tide_schematic.svg?width=960",
+   "img_alt": "Schéma vzniku slapů působením Měsíce a Slunce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-morske-proudy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Surface ocean currents",
+   "title_cs": "Povrchové mořské proudy",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Povrchovou cirkulaci pohání hlavně vítr; Coriolisova síla ji v každém oceánu organizuje do velkých subtropických gyrů (na sev. polokouli ve směru hodinových ručiček).",
+    "Západní hraniční proudy (Golfský proud, Kurošio) jsou úzké, rychlé (> 1–2 m·s⁻¹) a teplé; východní (Kanárský, Humboldtův, Benguelský) jsou široké, pomalé a studené, spojené s upwellingem.",
+    "Golfský proud a Severoatlantský proud přenášejí teplo k Evropě a zmírňují její zimy.",
+    "Proudy ovlivňují klima pobřeží (pouště Atacama a Namib u studených proudů), rozšíření mořského ledu i šíření plastů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrientes-oceanicas-en.svg?width=960",
+   "img_alt": "Mapa hlavních povrchových mořských proudů",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-termohalinni-cirkulace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Thermohaline circulation",
+   "title_cs": "Termohalinní cirkulace",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Globální oběh oceánské vody poháněný rozdíly hustoty, které určují teplota a salinita – „globální výměník“.",
+    "Hluboká voda vzniká jen na několika místech: v severním Atlantiku (Grónské, Labradorské moře) a u Antarktidy (Weddellovo a Rossovo moře – přídonní voda).",
+    "Celý oběh trvá řádově 1000 let; atlantská část (AMOC) přenáší na sever ~1 PW tepla.",
+    "Přísun sladké vody z tajícího Grónska může AMOC oslabit; IPCC AR6 považuje oslabení během 21. století za velmi pravděpodobné, kolaps zatím za málo pravděpodobný."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thermohaline_circulation.svg?width=960",
+   "img_alt": "Schéma globální termohalinní cirkulace",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ekmanuv-transport",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ekman transport and upwelling",
+   "title_cs": "Ekmanův transport a upwelling",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Vítr unáší povrchovou vodu, Coriolisova síla ji stáčí a s hloubkou se směr i rychlost mění – Ekmanova spirála.",
+    "Čistý transport celé vrstvy (~10–100 m) směřuje 90° doprava od větru na severní polokouli (doleva na jižní).",
+    "Vítr podél pobřeží může odvádět povrchovou vodu od břehu; nahrazuje ji studená, na živiny bohatá voda z hloubky – pobřežní upwelling (Peru, Kalifornie, Benguela).",
+    "Upwellingové oblasti zabírají ~1 % oceánu, ale poskytují velkou část světového rybolovu; jejich oslabení souvisí s El Niño."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sketch_ocean_zonal_wind_stress_ekman_spiral_transport.jpg?width=960",
+   "img_alt": "Schéma Ekmanovy spirály a transportu pod vlivem větru",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-morske-vlny",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ocean waves",
+   "title_cs": "Mořské vlny",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Větrové vlny vznikají přenosem energie z větru; jejich výška závisí na rychlosti větru, délce jeho působení a délce rozběhu (fetch).",
+    "Ve vlně se nepohybuje voda dopředu, ale částice opisují kruhové orbity, které se s hloubkou zmenšují; v hloubce ~L/2 pohyb téměř mizí.",
+    "V mělké vodě se orbity zplošťují, vlna zpomaluje, zvyšuje se a láme v příboji; vlnobití utváří pobřeží.",
+    "Vlnobití (swell) jsou vlny, které opustily oblast vzniku; tsunami jsou dlouhé vlny ze seismických otřesů a chovají se jako vlny v mělké vodě i v oceánu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Wave_motion-i18n.svg?width=960",
+   "img_alt": "Schéma orbitálního pohybu vodních částic ve vlně",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-kontinentalni-self",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Continental shelf and abyssal plain",
+   "title_cs": "Šelf, kontinentální svah a hlubokomořská pánev",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Šelf je mírně skloněné ponořené pokračování pevniny do hloubky obvykle ~130–200 m; zabírá ~7–8 % plochy oceánu, ale je biologicky nejproduktivnější.",
+    "Na okraji šelfu začíná strmější kontinentální svah (3–6°), na jeho úpatí je kontinentální úpatí se sedimentovými kužely.",
+    "Hlubokomořské pánve (abysální roviny) leží ve 3–6 km a jsou nejplošší části zemského povrchu; přerušují je středooceánské hřbety a hlubokomořské příkopy.",
+    "Antarktický šelf je nezvykle hluboký (~500 m) a přehloubený k pevnině vlivem eroze a tíhy ledu – po něm se k šelfovým ledovcům dostává teplá hlubinná voda."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Continental_shelf.svg?width=960",
+   "img_alt": "Profil kontinentálního okraje: šelf, svah, úpatí a hlubokomořská pánev",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-acc",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Antarctic Circumpolar Current",
+   "title_cs": "Antarktický cirkumpolární proud",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Jediný proud obtékající celou Zemi, poháněný silnými západními větry Jižního oceánu; teče na východ kolem Antarktidy.",
+    "Je největším oceánským proudem: přenáší ~130–170 Sv (1 Sv = 10⁶ m³·s⁻¹), víc než stonásobek průtoku všech řek světa.",
+    "Vznikl po otevření Drakeova průlivu a Tasmánské brány (~34–30 mil. let), čímž tepelně izoloval Antarktidu a přispěl k jejímu zalednění.",
+    "Na jeho jižním okraji vystupuje teplá Cirkumpolární hlubinná voda, která proniká na šelf a taje šelfové ledovce zespodu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctic_Circumpolar_Current.png?width=960",
+   "img_alt": "Mapa Antarktického cirkumpolárního proudu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-povodi-cr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "River basins of Czechia",
+   "title_cs": "Hlavní povodí a úmoří Česka",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Česko leží na rozvodnici tří moří: Labe s Vltavou odvádí vodu do Severního moře (~64 % území), Odra do Baltu (~10 %) a Morava s Dyjí přes Dunaj do Černého moře (~27 %).",
+    "Prakticky všechny řeky z Česka odtékají – je to „střecha Evropy“ a vodní zdroje závisí téměř jen na srážkách.",
+    "Nejdelší řekou na území je Vltava (~430 km), největší průtok má Labe v Hřensku (průměr ~300 m³·s⁻¹), nejnižším bodem je Hřensko (115 m n. m.).",
+    "Správu povodí vykonává pět státních podniků (Labe, Vltavy, Ohře, Odry, Moravy) a plánuje se po dílčích povodích."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Povod%C3%AD_Labe_Vltavy_Moravy.PNG?width=960",
+   "img_alt": "Mapa povodí Labe, Vltavy a Moravy v Česku",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-teplota-cesko",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Air temperature in Czechia",
+   "title_cs": "Teplotní poměry Česka",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Průměrná roční teplota Česka v normálu 1991–2020 činí zhruba 8–8,5 °C, téměř o 1 °C víc než v normálu 1961–1990; od nížin jižní Moravy a Polabí (~10 °C) klesá k ~0–1 °C na Sněžce.",
+    "Hlavním faktorem je nadmořská výška (vertikální gradient ~0,6 °C na 100 m), dále přechod od oceánského ke kontinentálnímu vlivu od západu k východu.",
+    "Absolutní maximum 40,4 °C bylo naměřeno v Dobřichovicích (2012), minimum −42,2 °C v Litvínovicích u Českých Budějovic (1929).",
+    "V kotlinách a mrazových kotlinách (Šumava – Jezerní slať) se v zimě tvoří silné inverze a extrémní mrazy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pr%C5%AFm%C4%9Brn%C3%A1_ro%C4%8Dn%C3%AD_teplota_v_%C4%8CR.svg?width=960",
+   "img_alt": "Mapa průměrné roční teploty v Česku",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-klimadiagram",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Climate diagram (Walter–Lieth)",
+   "title_cs": "Klimadiagram (Walter–Lieth)",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Graf průměrných měsíčních teplot a srážek jedné stanice; osy jsou v poměru 10 °C : 20 mm, takže tam, kde křivka srážek klesne pod teplotní křivku, je aridní období.",
+    "Nad 100 mm se srážky vynášejí ve zmenšeném měřítku a tmavě vybarvují jako perhumidní období.",
+    "V záhlaví bývá nadmořská výška, průměrná roční teplota a úhrn srážek; pod osou se vyznačují měsíce s mrazy.",
+    "Umožňuje rychlé srovnání klimatu stanic a vazbu na biomy; Praha-Karlov má ~9–10 °C a ~500 mm s letním maximem srážek."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimadiagramm-metrisch-deutsch-PrahaKarlov-Tschechien-1961-1990.png?width=960",
+   "img_alt": "Klimadiagram stanice Praha-Karlov",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-anemo-orograficke-systemy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Anemo-orographic systems",
+   "title_cs": "Anemo-orografické systémy",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Koncept J. Jeníka (1961): proudění vzduchu nad reliéfem vytváří funkční jednotku – návětrné hřbety, vrcholové plošiny a závětrné kary a údolí.",
+    "Na návětří a vrcholech převládá vyfoukávání sněhu a extrémní podmínky, v závětří karů se sníh hromadí v mocných návějích s lavinami a pozdním táním.",
+    "To vytváří mozaiku stanovišť a vysokou biodiverzitu – v karech Krkonoš rostou glaciální relikty a endemity (např. lomikámen sněžný, zvonek český).",
+    "Klasické české příklady jsou v Krkonoších (Labský důl, Úpská jáma s Obřím dolem, Kotelní jámy) a v Hrubém Jeseníku (Velká kotlina)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Koteln%C3%AD_j%C3%A1my%2C_od_Zlat%C3%A9ho_n%C3%A1vr%C5%A1%C3%AD_%2803%29.jpg?width=960",
+   "img_alt": "Kotelní jámy v Krkonoších – závětrný kar anemo-orografického systému",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-klecovy-stupen",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Krummholz zone (Pinus mugo)",
+   "title_cs": "Klečový stupeň",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Osmý (subalpínský) vegetační stupeň nad horní hranicí lesa, s porosty borovice kleče (Pinus mugo) a subalpínskými loukami.",
+    "V Krkonoších zhruba nad 1250–1350 m n. m., v Jeseníkách nad ~1350 m; hranice lesa je u nás ovlivněna i větrem a historickou pastvou.",
+    "Kleč snáší silný vítr a dlouhou sněhovou pokrývku díky poléhavému růstu – sníh ji v zimě chrání před mrazem a abrazí.",
+    "Část krkonošské kleče byla vysazena v 19. a 20. století a ohrožuje nelesní alpínská společenstva; dnes se místy odstraňuje."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Koz%C3%AD_h%C5%99bety%2C_Krkono%C5%A1e%2C_pano_%2801%29.jpg?width=960",
+   "img_alt": "Klečí porostlé hřbety Kozích hřbetů v Krkonoších",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-povoden-2002",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "2002 Vltava flood",
+   "title_cs": "Povodeň 2002",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Způsobily ji dvě vlny extrémních srážek (6.–7. a 11.–13. srpna 2002) z tlakové níže postupující přes střední Evropu po Vb dráze; nejvíce spadlo na Novohradské hory a Šumavu.",
+    "Druhá vlna padala na již nasycená povodí; Vltava v Praze kulminovala 14. srpna průtokem ~5160 m³·s⁻¹, což je odhadem více než 500letá povodeň.",
+    "Zemřelo 17 lidí v ČR, škody dosáhly ~73 mld. Kč; zaplaveno bylo pražské metro.",
+    "Vltavská kaskáda kulminaci zmírnila jen omezeně – Orlík byl naplněn; povodeň vedla k budování mobilních hrází a úpravě manipulačních řádů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Povode%C5%88_2002_Praha_-_panoramio.jpg?width=960",
+   "img_alt": "Zaplavená Praha při povodni v srpnu 2002",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-vltavska-kaskada",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Vltava cascade",
+   "title_cs": "Vltavská kaskáda",
+   "authors": "Studijní karta",
+   "venue": "Regionální geografie ČR (Z2012)",
+   "url": "",
+   "pts": [
+    "Soustava devíti vodních děl na Vltavě: Lipno I a II, Hněvkovice, Kořensko, Orlík, Kamýk, Slapy, Štěchovice a Vrané.",
+    "Orlík má největší objem v ČR (~720 mil. m³), Lipno největší plochu (~49 km²).",
+    "Účely: výroba elektřiny, nadlepšování průtoků v suchu, protipovodňová ochrana (retenční prostor), rekreace a zásobování vodou.",
+    "Prostor nádrže se dělí na stálý, zásobní a retenční; jejich velikost určuje manipulační řád a mezi ochranou před povodní a zásobou vody na sucho je vždy kompromis."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Orl%C3%ADk_Reservoir_in_winter_2010-2011_%282%29.JPG?width=960",
+   "img_alt": "Nádrž Orlík v zimě",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-poldr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Dry flood retention basin (polder)",
+   "title_cs": "Suchá nádrž (poldr)",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Nádrž, která je za normálních průtoků prázdná a zadržuje vodu jen během povodně; voda odtéká neregulovanou spodní výpustí a nádrž se pak sama vyprázdní.",
+    "Snižuje kulminaci povodňové vlny transformací – část objemu se dočasně uloží a vypouští později.",
+    "Plocha nádrže zůstává využitelná (louky, pole); příkladem je pražská suchá nádrž Čihadla, na horní Odře velký polský poldr Racibórz Dolny.",
+    "Patří k technickým opatřením na tocích; spolu s přírodě blízkými opatřeními v povodí (meze, mokřady, revitalizace) tvoří ochranu před povodní."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Such%C3%BD_polder.jpg?width=960",
+   "img_alt": "Suchá nádrž (poldr) v krajině",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-zrnitost",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Grain size (soil texture)",
+   "title_cs": "Zrnitostní analýza",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Rozdělení zrn sedimentu nebo půdy podle velikosti: jíl < 0,002 mm, prach 0,002–0,05 (resp. 0,063) mm, písek do 2 mm, štěrk nad 2 mm.",
+    "Jemná frakce se stanovuje sedimentační (pipetovou, hustoměrnou) nebo laserovou metodou, hrubá prosevem.",
+    "Výsledek se vynáší do kumulativní zrnitostní křivky nebo trojúhelníkového diagramu půdních druhů (písčitá, hlinitá, jílovitá…).",
+    "Zrnitost určuje propustnost, retenční kapacitu, náchylnost k erozi i původ sedimentu (dobré vytřídění = vítr, voda; nevytříděné = ledovec, svah)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/SoilTexture_USDA.svg?width=960",
+   "img_alt": "Trojúhelníkový diagram zrnitosti půd (USDA)",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-sfm",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Structure from Motion photogrammetry",
+   "title_cs": "Fotogrammetrie SfM a UAV",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Structure from Motion rekonstruuje 3D model z mnoha překrývajících se snímků z různých pozic – typicky z dronu (UAV).",
+    "Software najde shodné body na snímcích, dopočte polohy kamery a vytvoří husté mračno bodů, digitální model povrchu a ortofoto.",
+    "S vlícovacími body zaměřenými GNSS dosahuje přesnost jednotek cm; opakováním lze měřit změny (DoD – rozdílové modely) např. eroze, posun ledovců, sesuvy.",
+    "Je levnou alternativou laserového skenování, ale špatně funguje na homogenních površích (čerstvý sníh, voda) a pod vegetací."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sfm.jpg?width=960",
+   "img_alt": "Princip fotogrammetrie Structure from Motion",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-z-skore",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Normal distribution and z-score",
+   "title_cs": "Normální rozdělení a z-skóre",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Normální (Gaussovo) rozdělení je symetrické kolem průměru μ; v intervalu μ ± 1σ leží ~68 % hodnot, ± 2σ ~95 %, ± 3σ ~99,7 %.",
+    "Z-skóre z = (x − μ)/σ vyjadřuje, o kolik směrodatných odchylek se hodnota liší od průměru; umožňuje srovnat veličiny s různými jednotkami.",
+    "Normalitu lze testovat Shapirovým–Wilkovým testem nebo vizuálně Q-Q grafem; srážky, průtoky a rychlosti větru bývají sešikmené a normální nejsou.",
+    "Standardizované indexy (SPI, SPEI) proto data nejprve transformují na normální rozdělení a výsledek je de facto z-skóre."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Standard_deviation_diagram.svg?width=960",
+   "img_alt": "Normální rozdělení s vyznačenými směrodatnými odchylkami",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-thiessen",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Thiessen polygons (areal precipitation)",
+   "title_cs": "Thiessenovy polygony",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Metoda výpočtu průměrné srážky na povodí: každé stanici se přiřadí plocha bližší k ní než k ostatním stanicím (Voroného diagram).",
+    "Plošná srážka je vážený průměr: P = Σ(Pᵢ · Aᵢ) / A, kde Aᵢ jsou plochy polygonů uvnitř povodí.",
+    "Nezohledňuje vliv nadmořské výšky; v horách proto lépe fungují izohyety, regresní interpolace s výškou nebo kriging.",
+    "Další možností je kombinace stanic s radarovými odhady (např. produkt Merge v ČHMÚ)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thiessen-Polygon.svg?width=960",
+   "img_alt": "Konstrukce Thiessenových polygonů kolem srážkoměrných stanic",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-dendrochronologie",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Dendrochronology",
+   "title_cs": "Dendrochronologie",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Datování a rekonstrukce klimatu podle letokruhů; v mírném pásmu každý rok přibude jeden letokruh (světlé jarní a tmavé letní dřevo).",
+    "Šířka letokruhu, hustota dřeva a izotopy reagují na podmínky – na horní hranici lesa hlavně na letní teplotu, v suchých oblastech na srážky.",
+    "Křížovým datováním se překrývající řady spojují do chronologií dlouhých tisíce let; evropské dubové chronologie sahají přes 10 tisíc let.",
+    "Slouží jako kalibrace radiokarbonového datování a jako proxy pro rekonstrukci sucha a teploty (např. extrémní sucha v Česku za posledních 2000 let)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Crosscut_of_Pinus_sylvestris_old_tar-stump.jpg?width=960",
+   "img_alt": "Příčný řez kmenem borovice s letokruhy",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-mladsi-dryas",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Younger Dryas",
+   "title_cs": "Mladší dryas",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Náhlý návrat chladu na konci posledního glaciálu, zhruba 12 900–11 700 let před současností, po teplém období bölling-alleröd.",
+    "V Grónsku se ochladilo o ~10 °C během desetiletí; v Evropě se vrátila tundra a postupovaly horské ledovce.",
+    "Nejčastější vysvětlení: přítok sladké vody z tajícího Laurentidského příkrovu oslabil atlantskou termohalinní cirkulaci (AMOC).",
+    "Konec mladšího dryasu (~11 700 let) je zároveň začátkem holocénu, který byl definován v ledovém vrtu NGRIP."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Evolution_of_temperature_in_the_Post-Glacial_period_according_to_Greenland_ice_cores.jpg?width=960",
+   "img_alt": "Vývoj teploty v pozdním glaciálu a holocénu podle grónských ledových vrtů",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-vzestup-hladiny-more",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sea level rise",
+   "title_cs": "Vzestup hladiny světového oceánu",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Globální průměrná hladina stoupla od roku 1901 do 2018 asi o 20 cm; rychlost se zvýšila z ~1,3 mm/rok (1901–1971) na ~3,7 mm/rok (2006–2018) a dál zrychluje.",
+    "Příčiny: tepelná roztažnost oceánu a tání ledovců a ledovcových příkrovů; v posledních desetiletích převažuje tání ledu.",
+    "Měří se mareografy a od roku 1993 družicovou altimetrií (TOPEX/Poseidon, Jason, Sentinel-6).",
+    "Podle IPCC AR6 do 2100 vzroste o ~0,3–0,6 m (SSP1-2.6) až ~0,6–1,0 m (SSP5-8.5); nejistotu zvyšuje možná nestabilita Antarktidy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1880-_Global_average_sea_level_rise_%28SLR%29_-_annually.svg?width=960",
+   "img_alt": "Graf vzestupu globální hladiny moře od roku 1880",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-n-lety-prutok",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "N-year flood",
+   "title_cs": "N-letý průtok",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Průtok, který je v dlouhodobém průměru dosažen nebo překročen jednou za N let; pravděpodobnost překročení v kterémkoli roce je p = 1/N.",
+    "Stoletá povodeň (Q₁₀₀) může nastat i dva roky po sobě; pravděpodobnost, že za 100 let nastane alespoň jednou, je ~63 %.",
+    "Určuje se z řad ročních maxim proložením teoretického rozdělení (Gumbel, log-Pearson III, GEV); v ČR je stanovuje ČHMÚ.",
+    "Q₁₀₀ slouží k vymezení záplavových území a návrhu hrází; změna klimatu a krátké řady vnášejí do odhadů velkou nejistotu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Gumbel_probability_paper.svg?width=960",
+   "img_alt": "Gumbelův pravděpodobnostní papír pro odhad návrhových průtoků",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-hypsograficka-krivka",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Hypsometric curve",
+   "title_cs": "Hypsografická křivka",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Křivka udávající, jaký podíl plochy území leží nad danou nadmořskou výškou (kumulativní rozdělení výšek).",
+    "Pro celou Zemi je dvojvrcholová: jeden vrchol na pevninách kolem 0–1 km, druhý v oceánských pánvích kolem −4 až −5 km – doklad dvou typů kůry.",
+    "Pro povodí vyjadřuje hypsometrický integrál stadium vývoje reliéfu: vysoké hodnoty mladé, málo erodované území, nízké zralé.",
+    "U ledovců se z hypsografie a profilu bilance s výškou počítá celková hmotová bilance a citlivost na posun ELA."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth_hypsometric_histogram_and_cumulative_hypsometric_curve_1.png?width=960",
+   "img_alt": "Histogram a kumulativní hypsografická křivka zemského povrchu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-evapotranspirace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Evapotranspiration",
+   "title_cs": "Výpar a evapotranspirace",
+   "authors": "Studijní karta",
+   "venue": "Hydrologie (Z0059)",
+   "url": "",
+   "pts": [
+    "Evapotranspirace je souhrn výparu z povrchu půdy a vody (evaporace) a výdeje vody rostlinami průduchy (transpirace); v ČR odchází výparem ~2/3 srážek.",
+    "Potenciální evapotranspirace je výpar při neomezeném přísunu vody a závisí na energii, sytostním doplňku a větru; skutečná je omezená vláhou.",
+    "Počítá se např. Penmanovou–Monteithovou rovnicí (FAO-56), jednodušeji Thornthwaitovou či Hargreavesovou metodou.",
+    "Měří se lyzimetry (vážením bloku půdy), výparoměry nebo metodou turbulentní kovariance; rostoucí výpar je hlavní příčinou prohlubujících se such v Česku."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lysimeter_g1.svg?width=960",
+   "img_alt": "Schéma lyzimetru pro měření evapotranspirace",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-dmr",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Digital elevation model",
+   "title_cs": "Digitální model reliéfu (DMR)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Rastrová nebo TIN reprezentace výšek terénu; DMR popisuje holý terén, digitální model povrchu (DMP) zahrnuje vegetaci a stavby.",
+    "Vzniká z leteckého laserového skenování (LiDAR), fotogrammetrie nebo radarové interferometrie (SRTM, TanDEM-X); ČÚZK poskytuje DMR 5G s přesností ~0,2 m.",
+    "Odvozuje se z něj sklon, orientace, stínovaný reliéf, akumulace odtoku a automatické vymezení povodí a říční sítě.",
+    "Multisměrné stínování a lokální modely reliéfu odhalí i drobné tvary – sesuvy, kary, terasy či zaniklé cesty pod lesem."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Etna_multidirectional_Hillshade.png?width=960",
+   "img_alt": "Stínovaný digitální model reliéfu sopky Etna",
+   "img_credit": "Wikimedia Commons"
   }
  ],
  "jobs": [],
