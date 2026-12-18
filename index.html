@@ -68,7 +68,7 @@ const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth
 const fmt=s=>{if(!s)return'';const[y,m,d]=s.split('-');return d?+d+'. '+ +m+'. '+y:MES[+m-1]+' '+y};
 const days=s=>Math.round((new Date(s+'T00:00')-new Date(today()+'T00:00'))/864e5);
 const ytId=u=>{const m=String(u).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
-const embedUrl=it=>{const u=it.url||'';const y=ytId(u);if(y)return`https://www.youtube.com/embed/${y}?enablejsapi=1&playsinline=1&rel=0&mute=1&loop=1&playlist=${y}&origin=${encodeURIComponent(location.origin)}`;
+const embedUrl=it=>{const u=it.url||'';const y=ytId(u);if(y)return`https://www.youtube-nocookie.com/embed/${y}?enablejsapi=1&playsinline=1&rel=0&mute=1&origin=${encodeURIComponent(location.origin)}`;
   const ig=u.match(/instagram\.com\/(reel|p|tv)\/([\w-]+)/);if(ig)return`https://www.instagram.com/${ig[1]}/${ig[2]}/embed`;
   if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&mute=1`;return null};
 let seen='';try{seen=localStorage.getItem('pf-seen')||''}catch(e){}
