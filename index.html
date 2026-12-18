@@ -142,13 +142,16 @@ let y0=null,pulled=0,busy=false;const P=$('ptr'),PS=P.querySelector('span');
 addEventListener('touchstart',e=>{if(LR.scrollTop<=0&&!busy){y0=e.touches[0].clientY;pulled=0}},{passive:true});
 addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY-y0;if(pulled>0&&LR.scrollTop<=0){const t=Math.min(pulled/2,70);P.style.transition='none';P.style.transform=`translateY(${t-60}px)`;PS.textContent=pulled>110?'Pusť pro nové příspěvky':'Stáhni pro nové příspěvky'}},{passive:true});
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
-function refresh(){busy=true;PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
+function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
+const VER='1797600149';
+const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
+chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
 get().then(first).catch(()=>{$('list').innerHTML='<p class="empty">Feed se nepodařilo načíst.</p>'});
 const poll=()=>get().then(d=>{if(data&&JSON.stringify(d)!==JSON.stringify(data))merge(d)}).catch(()=>{});
-setInterval(()=>{if(!document.hidden)poll()},120000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
+setInterval(()=>{if(!document.hidden){poll();chkVer()}},120000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){poll();chkVer()}});
 }
 </script>
 </body>
