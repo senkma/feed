@@ -82,7 +82,8 @@
    "url": "https://zenodo.org/records/22923127",
    "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope – přesně metoda, kterou můžeš rozšířit o Nelsonův ostrov a ověřit terénem.",
    "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS.",
-   "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023"
+   "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023",
+   "findings": "Ze 73 čel ledovců na Ostrově krále Jiřího bylo analyzováno 42 čel v kontaktu s mořem (15 končí přímo v moři, 27 smíšeně). Plocha těchto ledovců klesla z 914,25 km² (2016) na 873,73 km² (2023), tedy o 40,52 km² (4,43 %). Největší meziroční ústup byl v sezóně 2020–2021, asi 15,93 km²."
   },
   {
    "id": "a-mariancove-ijaeog",
@@ -130,10 +131,11 @@
    "title": "Patterns of hydrologic connectivity in the McMurdo Dry Valleys: a synthesis of 20 years of hydrologic data",
    "authors": "Wlostowski et al.",
    "venue": "Hydrological Processes, 2016",
-   "url": "https://www.researchgate.net/publication/294278354",
+   "url": "https://doi.org/10.1002/hyp.10818",
    "note": "Průtok (Q), vodivost (EC) a teplota (T) z 18 toků – referenční práce pro vztah vodivost–průtok.",
    "methods": "Dlouhé řady průtoku, vodivosti a teploty z 18 toků.",
-   "title_cs": "Hydrologická propojenost v McMurdových suchých údolích: syntéza 20 let hydrologických dat"
+   "title_cs": "Hydrologická propojenost v McMurdových suchých údolích: syntéza 20 let hydrologických dat",
+   "findings": "Během dne se průtok, vodivost i teplota vody pravidelně mění v denním cyklu. Delší toky tečou přerušovaněji, jsou teplejší a mají vyšší vodivost, ta se s průtokem skoro nemění (chemostatické chování). U kratších toků vodivost s rostoucím průtokem klesá ředěním. Objem odtoku se mezi roky výrazně liší podle klimatu."
   },
   {
    "id": "a-bozkurt-2026-jgr",
@@ -186,7 +188,8 @@
    "venue": "The Cryosphere 20, 3025–3049 (2026)",
    "url": "https://tc.copernicus.org/articles/20/3025/2026/",
    "note": "Hmotová bilance poloostrova i okrajových ledovců z DEM. Užitečný rámec pro srovnání ledovců na Nelsonově ostrově.",
-   "title_cs": "Změny hmoty ledového štítu Antarktického poloostrova a okrajových ledovců, 2007–2021"
+   "title_cs": "Změny hmoty ledového štítu Antarktického poloostrova a okrajových ledovců, 2007–2021",
+   "findings": "Mezi lety 2007 a 2021 ztrácel ledový štít Antarktického poloostrova 28 ± 6 Gt ročně a okrajové ledovce dalších 14 ± 3 Gt ročně. Pro ledový štít je to 4–5× víc, než udával odhad IMBIE z družicové altimetrie (−5,2 ± 1,8 Gt/rok), a lépe to sedí s gravimetrií. Jemné rozlišení 30 m odhalí změny, které hrubší altimetrie (≥ 1 km) v hornatém terénu nevidí."
   },
   {
    "id": "a-jri-surges-2026-tc",
@@ -365,7 +368,7 @@
    "venue": "Geoscience Data Journal, 15. 10. 2026",
    "url": "https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.70108",
    "methods": "Datový článek: katalog událostí půdního sucha na pevninách celého světa (ČZU, CzechGlobe, UFZ).",
-   "findings": "",
+   "findings": "Katalog obsahuje 755 globálních událostí půdního sucha (1980–2024), odvozených z modelů mHM a SoilClim po desetidenních krocích. Každá událost má 7 stupňů závažnosti a 7 stupňů dynamiky. Extrémně silná a rychle se šířící sucha jsou nejčastější v Jižní Americe, pak v Severní Americe; nejdelší a nejrozsáhlejší sucha má Eurasie. Data jsou volně dostupná.",
    "note": "Česká data o suchu v globálním měřítku – použitelné jako kontext i ke srovnání.",
    "title_cs": "Katalog událostí půdního sucha na pevninách světa"
   },
@@ -378,7 +381,7 @@
    "venue": "EGUsphere preprint 2026-3041",
    "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3041/egusphere-2026-3041.pdf",
    "methods": "Doplňování evropských databází dopadů sucha z vícejazyčných online zdrojů.",
-   "findings": "",
+   "findings": "Evropská databáze dopadů sucha (EDID) měla velké mezery hlavně u nedávných sucha a v některých zemích. Poloautomatické vyhledávání v online textech ve všech jazycích EU (strojový překlad, klasifikace a kontrola experty) přineslo několik set nových záznamů v 9 sektorech. Úspěšnost hledání byla ale nízká a hodně se lišila podle jazyka – automatické vyhledávání tak místní monitoring dopadů jen doplní, nenahradí.",
    "note": "CzechGlobe a slovenští kolegové: jak lépe mapovat skutečné dopady sucha.",
    "title_cs": "Doplnění databází dopadů sucha z vícejazyčných online zdrojů: evropský experiment"
   },
@@ -482,7 +485,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-76310-z/MediaObjects/41467_2026_76310_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Zhang et al., Nature Communications, obr. 1",
-   "title_cs": "Nedávné zesílení povrchového tání na Antarktickém poloostrově řídí termodynamika"
+   "title_cs": "Nedávné zesílení povrchového tání na Antarktickém poloostrově řídí termodynamika",
+   "findings": "Podle regionálních klimatických modelů (denní data 1979–2023) se dlouhodobý pokles povrchového tání obrátil: letní tání (listopad–únor) rostlo v letech 2009–2022 o 3 % ročně. Změny v četnosti cirkulačních typů to nevysvětlí – asi 80 % nárůstu jde na vrub termodynamice, tedy energetické bilanci povrchu nezávislé na cirkulaci. Stejně tak je to u extrémních událostí tání. Intenzivní tání a jezírka tavné vody spouštějí rozpad šelfových ledovců."
   },
   {
    "id": "a-naughten-2026-ncc",
