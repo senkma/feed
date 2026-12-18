@@ -148,8 +148,8 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .who{color:rgba(255,255,255,.85);font-weight:600}
 .nw{background:#fff;color:#000!important}
 .mf b{color:rgba(255,255,255,.5);letter-spacing:.08em}
-.pts li{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.06)}
-.pts li::before{background:rgba(255,255,255,.9);color:#0b0d10}
+.pts{margin:18px 0 0}.pts li{background:none;border:0;border-radius:0;padding:13px 0 13px 34px;margin:0;border-top:1px solid rgba(255,255,255,.08);font-size:16px;line-height:1.55;color:rgba(255,255,255,.9)}.pts li:first-child{border-top:0;padding-top:4px}.pts li::before{content:counter(p,decimal-leading-zero);background:none;width:auto;height:auto;left:0;top:15px;display:block;border-radius:0;font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;color:var(--a);opacity:.85}.pts li:first-child::before{top:6px}
+
 .it .med img{border-radius:12px;box-shadow:0 10px 30px -12px rgba(0,0,0,.8)}
 .it .med{flex:0 0 auto;width:100%}.it .med img{max-height:36vh;width:auto;height:auto;max-width:100%;object-fit:contain}.it .bd{flex:0 1 auto;min-height:0;overflow-y:auto}
 #snd{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:20;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:18px;line-height:40px;padding:0;color:#fff}
@@ -206,15 +206,23 @@ const card=([it,kind])=>{
 let seenIds=new Set();try{seenIds=new Set(JSON.parse(localStorage.getItem('pf-seenids')||'[]'))}catch(e){}
 const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...seenIds].slice(-3000)))}catch(e){}};
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const mix=(list,rand)=>{const g={a:[],j:[],v:[]};list.forEach(e=>g[e[1]].push(e));for(const k in g){if(rand)shuffle(g[k]);else g[k].sort((x,y)=>y[0].added.localeCompare(x[0].added)||(y[0].img?1:0)-(x[0].img?1:0))}
-  const PAT=['v','a','v','a','j','v','a','v','a'],out=[];let i=0;while(g.a.length+g.j.length+g.v.length){const k=PAT[i++%PAT.length];if(g[k].length)out.push(g[k].shift())}return out};
+const typ=e=>{const[x,k]=e;if(k==='j')return'job';if(k==='v')return'video';if(x.topic==='studium')return'karta';return'clanek'};
+/* míchání: stejný typ nikdy dvakrát za sebou, typy se střídají náhodně (váženě podle počtu), stejný autor nejdřív po ~14 příspěvcích */
+const weave=(list,fresh)=>{const g={};list.forEach(e=>(g[typ(e)]=g[typ(e)]||[]).push(e));
+  for(const k in g){if(fresh){g[k].sort((x,y)=>y[0].added.localeCompare(x[0].added));for(let i=0;i<g[k].length-1;i++)if(Math.random()<.35)[g[k][i],g[k][i+1]]=[g[k][i+1],g[k][i]]}else shuffle(g[k])}
+  const out=[],last=new Map();let prev='',prev2='';
+  while(true){const ks=Object.keys(g).filter(k=>g[k].length);if(!ks.length)break;
+    let cand=ks.filter(k=>k!==prev);if(!cand.length)cand=ks;
+    const c2=cand.filter(k=>k!==prev2);if(c2.length&&Math.random()<.6)cand=c2;
+    const w=cand.map(k=>Math.pow(g[k].length,.75)*(0.6+Math.random()*0.8));let r=Math.random()*w.reduce((p,q)=>p+q,0),k=cand[0];for(let i=0;i<cand.length;i++){r-=w[i];if(r<=0){k=cand[i];break}}
+    const arr=g[k];let bi=0,bg=-1;for(let i=0;i<Math.min(arr.length,40);i++){const s=srcKey(arr[i]);const gp=last.has(s)?out.length-last.get(s):1e9;if(gp>=14){bi=i;break}if(gp>bg){bg=gp;bi=i}}
+    const e=arr.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e);prev2=prev;prev=k}
+  return out};
 const srcKey=e=>{const x=e[0];return String(x.channel||x.org||(x.authors&&x.authors!=='Studijní karta'?x.authors:'')||x.venue||x.authors||'').split(/[(·,@]/)[0].trim().toLowerCase()||x.id};
-/* rozprostření: stejný autor/kanál nejdřív po ~14 příspěvcích, jinak ten nejdéle neviděný */
-const spread=list=>{const rest=[...list],out=[],last=new Map();while(rest.length){let bi=0,bg=-1;for(let i=0;i<Math.min(rest.length,80);i++){const k=srcKey(rest[i]);const g=last.has(k)?out.length-last.get(k):1e9;if(g>=14){bi=i;break}if(g>bg){bg=g;bi=i}}const e=rest.splice(bi,1)[0];last.set(srcKey(e),out.length);out.push(e)}return out};
 const order=d=>{
-  const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).map(x=>[x,'v'])];
+  const all=[...(d.articles||[]).map(x=>[x,'a']),...(d.jobs||[]).filter(j=>!j.deadline||days(j.deadline)>=0).map(x=>[x,'j']),...(d.videos||[]).filter(x=>x.platform!=='fbpage'&&x.platform!=='igprofile').map(x=>[x,'v'])];
   const unseen=all.filter(e=>!seenIds.has(e[0].id)),seen=all.filter(e=>seenIds.has(e[0].id));
-  return [...spread(mix(unseen,false)),...spread(mix(seen,true))];
+  return [...weave(unseen,true),...weave(seen,false)];
 };
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
@@ -255,7 +263,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797611722';
+const VER='1797611889';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
