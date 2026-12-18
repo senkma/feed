@@ -2,5 +2,28 @@
  "updated": "2026-12-18",
  "articles": [],
  "jobs": [],
- "videos": []
+ "videos": [
+  {
+   "id": "v-yt-oL6EzCT3MEQ",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": false,
+   "title": "TORNADOES OF 2019 - The Endless Storm Season",
+   "channel": "Pecos Hank",
+   "date": "2020-02-02",
+   "url": "https://www.youtube.com/watch?v=oL6EzCT3MEQ",
+   "note": "Dokument o mimořádně aktivní tornádové sezóně 2019 v USA i bouřích jinde ve světě, natočený stormchaserem Pecos Hankem. Ukazuje terénní měření u Tiptonu v Kansasu a nově pojmenovaný bleskový jev GHOST."
+  },
+  {
+   "id": "v-yt-xCC9e_jNKww",
+   "added": "2026-12-18",
+   "platform": "youtube",
+   "reel": false,
+   "title": "ECMWF - Continuous Data Assimilation",
+   "channel": "ECMWF (animace Design & Data GmbH)",
+   "date": "2019-11-18",
+   "url": "https://www.youtube.com/watch?v=xCC9e_jNKww",
+   "note": "Animované vysvětlení kontinuální asimilace dat, kterou ECMWF zavedlo s verzí předpovědního systému 46r1. Ukazuje, jak se pozorování průběžně zapracovávají do výchozího stavu numerického modelu."
+  }
+ ]
 }
