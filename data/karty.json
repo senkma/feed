@@ -541,6 +541,686 @@
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Centre_for_Climate_Change_%28C3%29_Terragona%2C_weather_screen_intercomparison_study.JPG?width=960",
    "img_alt": "Srovnávací měření v různých typech radiačních krytů",
    "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-nunatak",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Nunatak",
+   "title_cs": "Nunatak",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Skalní vrchol nebo hřbet vyčnívající nad povrch ledovcového příkrovu či ledovcového pole; slovo pochází z grónské inuitštiny.",
+    "Okolní led je obtéká, takže za nimi vznikají větrné prohlubně (wind scoops) a modré ledové plochy, kde katabatický vítr sublimací odnáší sníh.",
+    "Během glaciálů mohly sloužit jako refugia pro rostliny a bezobratlé; dnes jsou v Antarktidě ostrůvky lišejníků, mechů a roztočů.",
+    "Kosmogenní datování povrchu nunataků (¹⁰Be, ²⁶Al) ukazuje, jak vysoko sahal led v minulosti, a pomáhá rekonstruovat ztenčování příkrovů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Nunataks_Foca%2C_Mar_de_Weddell%2C_Antartica.jpg?width=960",
+   "img_alt": "Nunataky vystupující z ledu v oblasti Weddellova moře v Antarktidě",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-polynya",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Polynya",
+   "title_cs": "Polynya",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Oblast otevřené vody nebo velmi tenkého ledu uvnitř zámrzu mořského ledu, která se udržuje i v zimě.",
+    "Latentní (pobřežní) polynyi otevírá vítr – katabatické větry z Antarktidy odtlačují led od pobřeží a stále v nich vzniká nový led; jsou to „továrny na led“.",
+    "Senzibilní polynyi udržuje teplo z vystupující teplejší oceánské vody (např. polynya nad Maudovým prahem ve Weddellově moři v letech 1974–76 a 2016–17).",
+    "Při mrznutí se uvolňuje sůl, studená slaná voda klesá a pobřežní polynyi jsou hlavním zdrojem antarktické přídonní vody. Jsou i oázami života (tučňáci, tuleni)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Polynya_off_the_Antarctic_Coast_-_NASA_Earth_Observatory.jpg?width=960",
+   "img_alt": "Družicový snímek polynyi u pobřeží Antarktidy",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ablace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ablation",
+   "title_cs": "Ablace",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Souhrn všech procesů, kterými ledovec ztrácí hmotu: povrchové tání a odtok, sublimace, odvátí sněhu větrem, telení ledovců a bazální tání.",
+    "Na horských ledovcích dominuje povrchové tání, řízené energetickou bilancí – v létě hlavně čistým krátkovlnným zářením a turbulentním tokem citelného tepla.",
+    "Ablační oblast leží pod čarou rovnováhy (ELA): roční bilance je tu záporná a na konci léta vystupuje holý led.",
+    "U Antarktidy převažuje ztráta telením a táním šelfových ledovců zespodu, povrchové tání je zatím malé (kromě Antarktického poloostrova)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier_diagram.svg?width=960",
+   "img_alt": "Schéma ledovce s akumulační a ablační oblastí",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-akumulace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Accumulation",
+   "title_cs": "Akumulace",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Procesy, kterými ledovec získává hmotu: sněžení, navátí sněhu, laviny, depozice jinovatky a znovu zmrzlá voda (superimposed ice).",
+    "V akumulační oblasti nad ELA převažuje roční zisk; sníh se postupně mění ve firn a led a ledovec ho transportuje dolů do ablační oblasti.",
+    "Měří se sněžnými sondami a jámami (výška × hustota sněhu = vodní ekvivalent), radarem nebo z ledovcových vrtů podle ročních vrstev.",
+    "Střední Antarktida je polární poušť s akumulací pod 50 mm v. e. ročně, zatímco přímořské ledovce Norska nebo Patagonie mají i několik metrů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier_accumulation_ablation_and_net_mass_flux_graph.png?width=960",
+   "img_alt": "Graf akumulace, ablace a čisté hmotové bilance v závislosti na nadmořské výšce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ledovcovy-prikrov",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ice sheet",
+   "title_cs": "Ledovcový příkrov",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Pevninský ledovec o rozloze nad 50 000 km², který zakrývá reliéf a teče od středu k okrajům bez ohledu na podložní topografii; dnes existují jen antarktický a grónský.",
+    "Antarktický příkrov má ~14 mil. km², průměrnou mocnost ~2 km (max. ~4,8 km) a ekvivalent ~58 m globální hladiny moře; grónský ~1,7 mil. km² a ~7,4 m.",
+    "Západoantarktický příkrov leží z velké části na podloží pod hladinou moře, a je proto náchylný k nestabilitě mořských ledovcových příkrovů (MISI).",
+    "Mapy podloží a mocnosti ledu (Bedmap, BedMachine) vznikají z radarového sondování z letadel a ze země."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedmap3-2025.png?width=960",
+   "img_alt": "Mapa podloží Antarktidy pod ledovým příkrovem (Bedmap3)",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-palacinkovy-led",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Pancake ice",
+   "title_cs": "Palačinkový led",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Kruhové desky mladého mořského ledu o průměru ~0,3–3 m se zvednutými okraji, které vznikají při mrznutí na neklidné hladině.",
+    "Vývoj: ledové jehličky (frazil) → tukový led → kaše; vlnění je stmeluje do kotoučů, které o sebe narážejí a obrušují si okraje.",
+    "Typické pro Jižní oceán a okraje zámrzu, kde vlny pronikají daleko do ledu.",
+    "Postupně se kotouče spojí ve souvislý led; na klidné hladině místo toho vzniká nilas."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pancake_Ice.JPG?width=960",
+   "img_alt": "Palačinkový led na hladině moře",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-sastrugi",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sastrugi",
+   "title_cs": "Sastrugi",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Ostré hřebeny a žlábky ve sněhu vytvořené větrnou erozí a depozicí; běžně 10–50 cm, v Antarktidě i přes 1 m vysoké.",
+    "Orientace je rovnoběžná s převládajícím větrem, takže na ledovém příkrovu slouží jako indikátor směru katabatického proudění.",
+    "Zvyšují drsnost povrchu, a tím ovlivňují turbulentní toky tepla a interpretaci družicové altimetrie a albeda.",
+    "Pro terénní výzkum a dopravu (sněžné skútry, saně) představují vážnou překážku."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sastrugi.jpg?width=960",
+   "img_alt": "Sastrugi na povrchu sněhu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-kar",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Cirque",
+   "title_cs": "Kar (ledovcový kotel)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Amfiteátrová sníženina na svahu hory se strmými stěnami a plochým, často přehloubeným dnem, vymodelovaná karovým ledovcem.",
+    "Vzniká kombinací mrazového zvětrávání stěn (u okrajové trhliny), abraze a vytrhávání horniny na dně při rotačním pohybu ledu.",
+    "Po odlednění v dně často zůstane karové jezero (pleso) a hrázka z morény nebo skalní práh.",
+    "V Česku jsou typickými kary Velká a Malá Studniční jáma, Úpská jáma a Kotelní jámy v Krkonoších či kary s jezery na Šumavě (Černé, Čertovo, Plešné jezero)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacial_Cirque_Formation_EN.svg?width=960",
+   "img_alt": "Schéma vzniku karu působením karového ledovce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-trog",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacial trough (U-shaped valley)",
+   "title_cs": "Trog (údolí tvaru U)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Ledovcem přemodelované údolí s parabolickým příčným profilem, strmými svahy a širokým dnem; původně říční údolí tvaru V.",
+    "Ledovec vyplňuje celý průřez a eroduje dno i boky abrazí a detrakcí, navíc ořezává ostruhy (truncated spurs).",
+    "Postranní údolí s menšími ledovci byla erodována méně a zůstávají jako visutá údolí s vodopády.",
+    "Podélný profil bývá stupňovitý s přehloubenými pánvemi; zaplavený trog na pobřeží je fjord. V Krkonoších je trogem např. Obří důl."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Classic_u_shaped_valley_carved_by_retreating_mountain_glaciers.jpg?width=960",
+   "img_alt": "Údolí tvaru U vymodelované horským ledovcem",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-moreny",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Moraine",
+   "title_cs": "Morény",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Akumulace nevytříděného ledovcového materiálu (till) – od jílu po balvany – ukládaného ledovcem.",
+    "Podle polohy: čelní (koncová) na konci ledovce, boční podél okrajů, střední vzniká spojením bočních morén dvou ledovců, spodní (bazální) tvoří plošný pokryv pod ledem.",
+    "Čelní morény se používají k rekonstrukci dřívějšího rozsahu ledovců a výšky ELA (např. z období malé doby ledové kolem 1850).",
+    "Ledovcová jezera hrazená morénami mohou být nestabilní a hrozí jejich protržením (GLOF)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier.zermatt.arp.750pix.jpg?width=960",
+   "img_alt": "Gornerský ledovec se středními morénami",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-drumlin",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Drumlin",
+   "title_cs": "Drumlin",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Protáhlý pahorek ve tvaru obrácené lžíce z ledovcového sedimentu, dlouhý stovky metrů až km, vysoký do ~50 m.",
+    "Vzniká pod pohybujícím se ledem; delší osa je rovnoběžná se směrem pohybu, strmější konec směřuje proti proudu ledu.",
+    "Vyskytují se v rojích (drumlinová pole), typicky v oblastech bývalých pevninských ledovců – Irsko, Skotsko, Švédsko, okolí Velkých jezer.",
+    "Slouží k rekonstrukci směru proudění bývalých ledovcových příkrovů; protáhlejší tvary indikují rychlejší tok (ledové proudy)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Drumlins_LMB.svg?width=960",
+   "img_alt": "Schéma drumlinů a směru pohybu ledovce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-oz",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Esker",
+   "title_cs": "Oz (esker)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Úzký vinoucí se val z vytříděných štěrků a písků, dlouhý až stovky kilometrů, vysoký jednotky až desítky metrů.",
+    "Vzniká uložením sedimentů z tavné vody proudící v tunelech uvnitř nebo pod ledovcem; po roztátí ledu zůstane výplň tunelu jako hřbet.",
+    "Je tedy fluvioglaciální, ne ledovcový tvar – na rozdíl od morén je materiál vytříděný a zvrstvený.",
+    "Hojné ve Finsku, Švédsku a Kanadě; jsou zdrojem štěrku a kvalitní podzemní vody."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Esker_Formation.png?width=960",
+   "img_alt": "Schéma vzniku ozu v subglaciálním tunelu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-bludny-balvan",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacial erratic",
+   "title_cs": "Bludný balvan (eratický blok)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Balvan přenesený ledovcem daleko od výchozu mateřské horniny a uložený na odlišném podloží.",
+    "Podle typu horniny lze určit zdrojovou oblast a směr pohybu ledu; v Česku se ve Slezsku a na Frýdlantsku nacházejí skandinávské žuly a ruly.",
+    "Linie nejjižnějších nálezů severských souvků vymezuje maximální dosah pevninského ledovce, který se do ČR dostal v sálském a elsterském glaciálu.",
+    "Datování expozice povrchu balvanů kosmogenními nuklidy udává, kdy ledovec ustoupil."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier_Landforms_Glacial_Erratic%2C_Yellowstone_National_Park_%2832465053702%29.jpg?width=960",
+   "img_alt": "Bludný balvan ponechaný ledovcem",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-mrazove-kliny",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ice wedges and polygonal ground",
+   "title_cs": "Mrazové klíny a polygonální půdy",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "V permafrostu při silném zimním ochlazení puká zemina mrazovými trhlinami; na jaře do nich zatéká voda a zamrzá. Opakováním vzniká klín ledu.",
+    "Trhliny vytvářejí na povrchu síť polygonů o průměru ~10–30 m, které jsou nápadné na leteckých snímcích tundry.",
+    "Vznik vyžaduje mrazové pukání při teplotách povrchu zhruba pod −15 až −20 °C, proto jde o indikátor kontinuálního permafrostu.",
+    "Fosilní mrazové klíny vyplněné sedimentem (pseudomorfózy) v Česku dokládají permafrost během posledního glaciálu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Polygon_patterns_on_the_tundra_develop_from_yearly_freeze-thaw_cycles._Wedges_of_ice_that_extend_vertically_into_the_ground_%28c4f83de0-1dd8-b71c-07b5-b2f3b36bcc0e%29.jpg?width=960",
+   "img_alt": "Polygonální síť mrazových klínů na tundře",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-pingo",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Pingo",
+   "title_cs": "Pingo",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Kuželovitý pahorek s jádrem ledu v oblastech permafrostu, vysoký až ~70 m a v průměru až stovky metrů.",
+    "Hydrostatický (uzavřený) typ vzniká po vyschnutí jezera: talik zamrzá, tlak vytlačuje vodu nahoru a ta zamrzá jako ledová čočka. Hydraulický (otevřený) typ napájí podzemní voda pod tlakem ze svahu.",
+    "Nejznámější oblastí je delta Mackenzie u Tuktoyaktuku v Kanadě (~1350 pingů); Ibyuk je vysoký ~49 m a dosud roste.",
+    "Rozpadlá pinga zanechávají prstencové valy s jezírkem – fosilní pinga jsou doklady pleistocenního permafrostu i v Evropě."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibyuk_-_Canada%27s_Tallest_Pingo.jpg?width=960",
+   "img_alt": "Pingo Ibyuk v deltě Mackenzie, Kanada",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-soliflukce",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Solifluction",
+   "title_cs": "Soliflukce",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Pomalé svahové stékání rozbředlé zvětraliny nasycené vodou; v periglaciálu nad zmrzlým podložím se označuje i jako gelifluxe.",
+    "Na jaře roztává aktivní vrstva shora, ale voda nemůže prosáknout do zmrzlého podloží; jemnozemě se nasytí a i na mírných svazích (2–3°) se pohybuje rychlostí cm až dm za rok.",
+    "Vytváří soliflukční laloky, terasy a pokryvy – typické tvary arktických a vysokohorských svahů.",
+    "Ve střední Evropě pokrývají svahy pleistocenní soliflukční sedimenty; v Krkonoších nad hranicí lesa probíhá dodnes v omezené míře."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Solifluktionsloben_in_den_Stubaier_Alpen.jpg?width=960",
+   "img_alt": "Soliflukční laloky na svahu ve Stubaiských Alpách",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ledovy-proud",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ice stream",
+   "title_cs": "Ledový proud",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Pás rychle tekoucího ledu uvnitř ledovcového příkrovu, který se pohybuje stovky m až km za rok, zatímco okolní led jen metry za rok.",
+    "Rychlost umožňuje hlavně skluz po bázi a deformace podložních nasycených sedimentů; po stranách jsou střihové zóny s trhlinami.",
+    "Ledové proudy odvádějí většinu ledu z Antarktidy (~90 % odtoku); ze Západní Antarktidy patří k nejrychlejším ledovce Pine Island a Thwaites.",
+    "Rychlosti se mapují z družicové radarové interferometrie a sledování posunu prvků mezi snímky."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_glacier_flow_rate.jpg?width=960",
+   "img_alt": "Mapa rychlostí toku antarktického ledu s ledovými proudy",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ledovcove-jadro",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ice core",
+   "title_cs": "Ledovcový vrt (ledové jádro)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Válec ledu vyvrtaný z ledovce; ve vrstvách se uchovávají srážky, prach, aerosoly i bublinky původního vzduchu.",
+    "Teplota se rekonstruuje z izotopů δ¹⁸O a δD (těžší izotopy se v chladnu srážejí dřív), skleníkové plyny se měří přímo ze vzduchových bublin.",
+    "Vrt EPICA Dome C sahá do ~800 tisíc let, Vostok ~420 tisíc let; ukazují těsný vztah teploty a CO₂ (180 ppm v glaciálech, 280 ppm v interglaciálech).",
+    "Grónské vrty (GRIP, GISP2, NGRIP) mají vyšší rozlišení a odhalují rychlé změny, například Dansgaardovy–Oeschgerovy události."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vostok_Petit_data.svg?width=960",
+   "img_alt": "Graf teploty, CO₂ a prachu z vrtu Vostok za posledních 420 tisíc let",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-kamenny-ledovec",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Rock glacier",
+   "title_cs": "Kamenný ledovec",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Jazykovitá nebo lalokovitá akumulace balvanů a sutí s ledovým jádrem nebo intersticiálním ledem, která se pomalu plazí po svahu (cm až m ročně).",
+    "Je to periglaciální tvar a indikátor horského permafrostu; povrch má valy a brázdy podobné tekoucí láve a strmé čelo.",
+    "Ledový obsah izoluje sutě, takže taje pomaleji než holé ledovce – v suchých horách jsou významnou zásobou vody.",
+    "Neaktivní a fosilní kamenné ledovce (bez ledu) dokládají dřívější rozsah permafrostu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Glacier_surface.PNG?width=960",
+   "img_alt": "Povrch kamenného ledovce s valy a brázdami",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-okrajova-trhlina",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Bergschrund",
+   "title_cs": "Okrajová trhlina (bergschrund)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Trhlina v horní části ledovce, kde se pohybující led odtrhává od nehybného ledu a sněhu přimrzlého ke skalní stěně.",
+    "Bývá hluboká desítky metrů a sahá často až ke skalnímu podloží; v létě se otevírá, v zimě ji zasype sníh.",
+    "Na jejím dně působí mrazové zvětrávání a ledovec odnáší uvolněnou horninu, čímž ustupují stěny karů.",
+    "Pro horolezce je to jedna z hlavních překážek při nástupu na stěnu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bergschrunds_am_Mont_Dolent.JPG?width=960",
+   "img_alt": "Okrajové trhliny pod stěnou Mont Dolent",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-rozsah-morskeho-ledu",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sea ice extent trends",
+   "title_cs": "Rozsah mořského ledu a jeho trend",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Rozsah (extent) je plocha buněk s koncentrací ledu ≥ 15 %; měří se z pasivních mikrovlnných radiometrů od roku 1979.",
+    "Arktida: maximum v březnu (~14–15 mil. km²), minimum v září; zářijové minimum klesá asi o 12–13 % za dekádu a rekordní minimum je z roku 2012 (~3,4 mil. km²).",
+    "Ubývá i víceletý led a průměrná mocnost; odhaluje se tmavý oceán a zesiluje polární oteplení.",
+    "Antarktida dlouho mírně přibývala, od roku 2016 však následovala řada rekordně nízkých hodnot (zimní maximum 2023 bylo nejnižší v záznamu)."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/NSIDC_arctic_sea_ice_extent_since_1979.svg?width=960",
+   "img_alt": "Graf rozsahu arktického mořského ledu od roku 1979",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-polarni-noc",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Polar night and polar day",
+   "title_cs": "Polární noc, polární den a radiace",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Za polárními kruhy (66,6°) Slunce v části roku nevychází (polární noc) nebo nezapadá (polární den); na pólech trvá každé zhruba půl roku.",
+    "V polární noci je čistá radiační bilance záporná, povrch se ochlazuje vyzařováním a vznikají silné přízemní inverze – nad Antarktidou i 20–30 °C v nejnižších stovkách metrů.",
+    "V létě dostává pól za den víc slunečního záření na horní hranici atmosféry než rovník; vysoké albedo sněhu ale většinu odrazí.",
+    "Svalbard (78° s. š.) má polární noc zhruba od konce října do poloviny února a polární den od dubna do srpna."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hours_of_daylight_vs_latitude_vs_day_of_year_with_tropical_and_polar_circles.svg?width=960",
+   "img_alt": "Graf délky dne v závislosti na zeměpisné šířce a dni v roce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-glacioizostaze",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Glacial isostatic adjustment",
+   "title_cs": "Glacioizostáze",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Váha ledovcového příkrovu prohne litosféru (led o mocnosti 3 km ji zatlačí asi o 1 km) a pod ním se viskózně odsune plášť.",
+    "Po roztátí se kůra pomalu zvedá – izostatický výzdvih (postglacial rebound) pokračuje tisíce let po odlednění.",
+    "Severní Skandinávie a Hudsonův záliv se dodnes zvedají o ~1 cm/rok; vznikají vyzdvižené pláže a staré přístavy daleko od moře.",
+    "Ve výpočtech změn hmoty ledovců z gravimetrie (GRACE) i u měření hladiny moře se musí izostáze opravovat."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/PGR_Paulson2007_Rate_of_Lithospheric_Uplift_due_to_PGR.png?width=960",
+   "img_alt": "Mapa rychlosti postglaciálního výzdvihu litosféry",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-fjord",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Fjord",
+   "title_cs": "Fjord",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Hluboký, úzký mořský záliv se strmými svahy, vzniklý zaplavením ledovcového trogu po odlednění a vzestupu hladiny moře.",
+    "Dno bývá přehloubené pod úroveň okolního šelfu (Sognefjord ~1300 m), u ústí je naopak mělčí práh (skalní nebo morénový).",
+    "Práh omezuje výměnu vody, takže v hlubších částech může vznikat stagnující bezkyslíkatá voda.",
+    "Typické pro Norsko, Grónsko, Svalbard, Chile, Nový Zéland a Aljašku; Geirangerfjord je na seznamu UNESCO."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord_from_%C3%98rnesvingen%2C_2013_June.jpg?width=960",
+   "img_alt": "Geirangerfjord v Norsku",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-oblik",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Roche moutonnée",
+   "title_cs": "Oblík (roche moutonnée)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Asymetrický skalní hrbol obroušený ledovcem: návětrná (proti proudu ledu) strana je mírná a ohlazená, závětrná strmá a rozeklaná.",
+    "Proti proudu převažuje abraze úlomky v bázi ledu (rýhy, ohlazy), na závětří vytrhávání bloků podél puklin, kde se led odlepuje a tlak klesá.",
+    "Tvar tak ukazuje směr pohybu ledovce; větší tvary s obdobnou asymetrií se nazývají skalní bašty (crag and tail je opačná situace s akumulací za překážkou).",
+    "Vyžaduje temperovanou bázi ledovce s tavnou vodou – je tak i nepřímým dokladem teplotního režimu."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Roche_Moutonn%C3%A9e_Cadair_Idris.jpg?width=960",
+   "img_alt": "Oblík obroušený ledovcem ve Walesu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ogivy",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ogives",
+   "title_cs": "Ogivy",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Pravidelné obloukovité pásy tmavšího a světlejšího ledu prohnuté po proudu, které se tvoří pod ledopády.",
+    "Každá dvojice pásů odpovídá jednomu roku: led procházející ledopádem v létě zachytí víc prachu a tají (tmavý pás), v zimě je zasypán sněhem (světlý pás).",
+    "Vlnové ogivy mají podobu povrchových vln s roční periodou.",
+    "Ze vzdálenosti mezi pásy lze odhadnout roční rychlost toku ledovce; prohnutí ukazuje rychlejší tok uprostřed."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilkey_Glacier%2C_icefall_turning_into_banded_ogives%2C_1955_%28GLACIERS_6169%29.jpg?width=960",
+   "img_alt": "Ogivy pod ledopádem na Gilkeyho ledovci na Aljašce",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-sublimace",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sublimation of snow and ice",
+   "title_cs": "Sublimace sněhu a ledu",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Přímý přechod ledu do vodní páry bez tání; spotřebuje latentní teplo ~2,83 MJ·kg⁻¹, tedy asi 8,5× víc než tání (0,334 MJ·kg⁻¹).",
+    "Převažuje v suchém, větrném a studeném prostředí s nízkým tlakem páry – na vysokých horách v tropech a subtropech nebo na modrých ledových plochách Antarktidy.",
+    "Protože spotřebuje tolik energie, ablace sublimací ubírá výrazně méně hmoty na jednotku energie než tání.",
+    "Diferenční sublimace na suchých andských ledovcích vytváří kajícníky (penitentes) – štíhlé ledové jehlany vysoké až několik metrů."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Penitentes_Agua_Negra.JPG?width=960",
+   "img_alt": "Kajícníky (penitentes) v Andách vzniklé sublimací",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-tlakovy-hreben",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Sea ice pressure ridge",
+   "title_cs": "Tlakové hřebeny mořského ledu",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Valy rozlámaného ledu vzniklé, když se ledové kry pod vlivem větru a proudů tlačí proti sobě.",
+    "Nadhladinová část (plachta) bývá vysoká několik metrů, ponořená část (kýl) je asi 3–5× hlubší, v Arktidě až 20–30 m.",
+    "Deformovaný led tvoří podstatnou část objemu víceletého ledu a ztěžuje plavbu i pozemní přesuny.",
+    "Opak – rozestupování ker – vytváří trhliny (leads), kde je otevřená voda a intenzivní tok tepla z oceánu do atmosféry."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pressure_ridge_%28ice%29_Formation_Drawing.svg?width=960",
+   "img_alt": "Schéma vzniku tlakového hřebene mořského ledu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-lgm",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Last Glacial Maximum",
+   "title_cs": "Poslední glaciální maximum (LGM)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Období maximálního rozsahu ledovců v posledním glaciálu, zhruba před 26–19 tisíci lety.",
+    "Hladina moře byla asi o 120–130 m níže, globální teplota o ~5–7 °C nižší a CO₂ ~180–190 ppm.",
+    "Fenoskandinávský příkrov sahal na sever Německa a Polska; v Česku nebyl pevninský led, krajina měla charakter periglaciální tundry a stepi se spraší a permafrostem.",
+    "V Krkonoších a na Šumavě byly jen malé horské ledovce v karech a údolích."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Age_Europe_map.png?width=960",
+   "img_alt": "Mapa Evropy v době poslední doby ledové s rozsahem ledovců",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-polarni-stratosfericka-oblaka",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Polar stratospheric clouds",
+   "title_cs": "Polární stratosférická oblaka",
+   "authors": "Studijní karta",
+   "venue": "Meteorologie a klimatologie (Z0076)",
+   "url": "",
+   "pts": [
+    "Oblaka ve výšce ~15–25 km, která vznikají v polární zimě při teplotách pod ~−78 °C uvnitř polárního víru.",
+    "Typ I tvoří kyselina dusičná a voda, typ II (perleťová oblaka) ledové krystaly; perleťová jsou vidět za soumraku jako duhově zbarvená.",
+    "Na jejich površích se chlor z rezervoárů (HCl, ClONO₂) mění na aktivní formy, které po návratu slunce na jaře rozkládají ozon – vzniká ozonová díra.",
+    "Nad Antarktidou jsou mnohem častější než nad Arktidou, protože jižní polární vír je stabilnější a chladnější."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Polar_stratospheric_cloud_type_2.jpg?width=960",
+   "img_alt": "Polární stratosférická oblaka typu II (perleťová)",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-ledovcova-cepice",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Ice cap",
+   "title_cs": "Ledovcová čepice (ice cap)",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Kopulovitý ledovec o rozloze pod 50 000 km², který zakrývá horský reliéf a radiálně z něj vybíhají výtokové ledovce.",
+    "Největší v Evropě je Vatnajökull na Islandu (~7700 km², mocnost až ~1 km); pod ním leží aktivní sopky, jejichž erupce vyvolávají povodně jökulhlaup.",
+    "Další příklady: Austfonna na Svalbardu, čepice v Kanadské Arktidě a Patagonská ledovcová pole.",
+    "Od ledovcového příkrovu se liší jen velikostí; menší a ploché čepice reagují na klimatické změny rychle."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatnaj%C3%B6kull.jpeg?width=960",
+   "img_alt": "Ledovcová čepice Vatnajökull na Islandu",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-tabulovy-ledovec",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Tabular iceberg",
+   "title_cs": "Tabulová ledová hora",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Plochá ledová hora se strmými stěnami, která se odlamuje od šelfových ledovců; typická pro Antarktidu.",
+    "Nad hladinou vyčnívá jen ~10–15 % objemu, protože hustota ledu (~900 kg·m⁻³) je jen o málo nižší než hustota mořské vody (~1025 kg·m⁻³).",
+    "Největší mají tisíce km² (B-15 z Rossova šelfového ledovce měla v roce 2000 ~11 000 km²; A23a patřila k největším v letech 2023–2025).",
+    "Odtelení ledové hory z šelfu nezvyšuje hladinu moře, protože šelf už plave; může ale urychlit tok ledu z pevniny."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/00_4461_Tabular_iceberg_in_Antarctica.jpg?width=960",
+   "img_alt": "Tabulová ledová hora v Antarktidě",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-nilas",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Nilas and frazil ice",
+   "title_cs": "Ledová tříšť, tukový led a nilas",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Mrznutí moře začíná tvorbou jehliček a destiček ledu (frazil) v podchlazené povrchové vodě; mořská voda se salinitou 35 ‰ mrzne při ~−1,9 °C.",
+    "Nahromaděný frazil tvoří matný tukový led (grease ice), který tlumí drobné vlnění.",
+    "Na klidné hladině se pak vytvoří nilas – tenká pružná kůra do 10 cm, nejprve tmavá, s rostoucí tloušťkou světlejší; při stlačení se kry překrývají jako prsty.",
+    "Při mrznutí se vylučuje sůl v solance; ta odtéká a zvyšuje hustotu podpovrchové vody."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Nilas_Sea_Ice1.jpg?width=960",
+   "img_alt": "Nilas – tenký mladý mořský led",
+   "img_credit": "Wikimedia Commons"
+  },
+  {
+   "id": "k-seraky",
+   "added": "2026-12-18",
+   "topic": "studium",
+   "title": "Seracs and icefalls",
+   "title_cs": "Seraky a ledopády",
+   "authors": "Studijní karta",
+   "venue": "Fyzická geografie (Z0026)",
+   "url": "",
+   "pts": [
+    "Ledopád je úsek ledovce na strmém stupni podloží, kde se led rychle zrychluje a láme na hustou síť trhlin.",
+    "Seraky jsou ledové věže a bloky mezi křížícími se trhlinami; jsou nestabilní a padají bez varování.",
+    "Trhliny vznikají, když tahové napětí překročí pevnost ledu – příčné při zrychlení, podélné při rozšiřování, okrajové u bočních stěn.",
+    "Pod ledopádem se led znovu stlačí a trhliny se uzavírají; často se tam tvoří ogivy."
+   ],
+   "note": "",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Seracs_Glacier_Bossons_P1090051.JPG?width=960",
+   "img_alt": "Seraky na ledovci Bossons v masivu Mont Blancu",
+   "img_credit": "Wikimedia Commons"
   }
  ],
  "jobs": [],
