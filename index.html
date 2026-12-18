@@ -160,6 +160,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 #ios h4{margin:0 0 10px;font-size:19px}#ios ol{margin:0 0 16px;padding-left:22px}#ios li{margin-bottom:8px}#ios button{width:100%;height:46px;border:0;border-radius:12px;background:#fff;color:#000;font:600 16px Inter,sans-serif}
 .meta .dt{font-size:12.5px;color:rgba(255,255,255,.62);font-weight:500}.meta .dt.fresh{color:#5be3a0}.meta .dt.old{color:rgba(255,255,255,.42)}
 #tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,10px);background:rgba(20,20,22,.88);color:#fff;font:500 14px/1.2 system-ui,sans-serif;padding:9px 14px;border-radius:20px;opacity:0;transition:.25s;pointer-events:none;z-index:60}#tip.on{opacity:1;transform:translate(-50%,0)}
+#yp{position:absolute;z-index:4;visibility:hidden;background:#000;overflow:hidden}#yp iframe{width:100%;height:100%;border:0;display:block}
 </style>
 </head>
 <body>
@@ -197,7 +198,7 @@ const card=([it,kind])=>{
   const emb=kind==='v'?embedUrl(it):null;
   const yid=emb?ytId(it.url):null;
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
-  const media=emb?`<div class="frame${it.reel?' reel':''}${/fbpage|igprofile/.test(it.platform||'')?' pg':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
+  const media=emb?`<div class="frame${it.reel?' reel':''}${/fbpage|igprofile/.test(it.platform||'')?' pg':''}" data-emb="${esc(emb)}" data-yt="${yid||''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
     :it.img?`${it.url?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener">`:'<div class="med">'}<img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()">${it.url?'</a>':'</div>'}${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
   const whoName=kind==='v'?it.channel:kind==='j'?it.org:(it.authors&&it.authors!=='Studijní karta'?it.authors:it.venue);const who=`<div class="who"><span class="av" style="--h:${hue(whoName)}">${esc(ini(whoName))}</span><span>${esc(src)}</span></div>`;const bg=!emb&&it.img?` hasimg" style="--img:url(&quot;${esc(it.img)}&quot;)`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'')+(it.text?`<p class="mf">${esc(it.text)}</p>`:'');
@@ -227,21 +228,37 @@ const order=d=>{
 /* video players: load when near, play muted when visible, pause when away */
 const send=(f,cmd)=>{const w=f.querySelector('iframe')?.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func:cmd,args:[]}),'*')};
 let snd=true;try{snd=localStorage.getItem('pf-snd')!=='0'}catch(e){}
-let act=false;const activate=()=>{if(act)return;act=true;document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};
+let act=false;const activate=()=>{if(act)return;act=true;if(YP.cur)ypEnsure();document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};
 ['touchend','click','keydown'].forEach(ev=>addEventListener(ev,activate,{passive:true}));
 const sb=document.createElement('button');sb.id='snd';sb.setAttribute('aria-label','Zvuk');const sbu=()=>{sb.textContent=snd&&!(typeof noSnd!='undefined'&&noSnd)?'🔊':'🔇'};sbu();
-sb.onclick=e=>{e.stopPropagation();if(noSnd){tip('Zvuk zapneš klepnutím na video');return}snd=!snd;sbu();try{localStorage.setItem('pf-snd',snd?'1':'0')}catch(_){};document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};document.body.append(sb);
+sb.onclick=e=>{e.stopPropagation();if(noSnd){tip('Zvuk zapneš klepnutím na video');return}snd=!snd;sbu();try{localStorage.setItem('pf-snd',snd?'1':'0')}catch(_){};document.querySelectorAll('.frame[data-yt][data-vis]').forEach(f=>kick(f))};document.body.append(sb);sb.addEventListener('click',()=>{if(YP.cur){if(snd&&!noSnd){ypSend('unMute');ypSend('setVolume',[100])}else ypSend('mute')}});
 var noSnd=false;const tip=t=>{let d=document.getElementById('tip');if(!d){d=document.createElement('div');d.id='tip';document.body.append(d)}d.textContent=t;d.classList.add('on');clearTimeout(d._t);d._t=setTimeout(()=>d.classList.remove('on'),3500)};
-addEventListener('message',e=>{if(!/youtube/.test(e.origin))return;let d;try{d=typeof e.data=='string'?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.info)return;const f=[...document.querySelectorAll('.frame[data-yt]')].find(x=>x.querySelector('iframe')?.contentWindow===e.source);if(!f)return;if(d.info.playerState!==undefined)f._st=d.info.playerState;if(d.info.muted!==undefined)f._m=d.info.muted});
+addEventListener('message',e=>{if(/youtube/.test(e.origin)&&YP.ifr&&e.source===YP.ifr.contentWindow){let d;try{d=typeof e.data=='string'?JSON.parse(e.data):e.data}catch(_){return}if(d&&d.info){if(d.info.playerState!==undefined)YP.st=d.info.playerState;if(d.info.muted!==undefined)YP.m=d.info.muted}return}if(!/youtube/.test(e.origin))return;let d;try{d=typeof e.data=='string'?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.info)return;const f=[...document.querySelectorAll('.frame[data-yt]')].find(x=>x.querySelector('iframe')?.contentWindow===e.source);if(!f)return;if(d.info.playerState!==undefined)f._st=d.info.playerState;if(d.info.muted!==undefined)f._m=d.info.muted});
 const kick=f=>{let n=0,um=0;clearInterval(f._k);f._k=setInterval(()=>{const w=f.querySelector('iframe')?.contentWindow;if(!f.dataset.vis||++n>25){clearInterval(f._k);return}if(!w)return;w.postMessage(JSON.stringify({event:'listening',id:1}),'*');const want=snd&&act&&!noSnd;
 if(f._st===1&&(!want||f._m===false)){clearInterval(f._k);return}
 if(want){if(!um){send(f,'unMute');w.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[100]}),'*');um=n}else if(n-um>=4&&f._st!==1){noSnd=true;sbu();send(f,'mute');tip('Zvuk zapneš klepnutím na video')}}else send(f,'mute');
 send(f,'playVideo')},400)};
 const autoSrc=f=>f.dataset.emb+(f.dataset.yt?'&autoplay=1&playsinline=1':'');
-const load=(f,auto)=>{if(f.querySelector('iframe'))return;const i=document.createElement('iframe');if(auto&&f.dataset.yt){f._auto=1;i.src=autoSrc(f)}else i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
+const load=(f,auto)=>{if(f.dataset.yt||f.querySelector('iframe'))return;const i=document.createElement('iframe');if(auto&&f.dataset.yt){f._auto=1;i.src=autoSrc(f)}else i.src=f.dataset.emb;i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=f.dataset.title;i.addEventListener('load',()=>{f.dataset.ready=1;if(f.dataset.vis&&f.dataset.yt)kick(f)});f.append(i)};
 const LR=document.getElementById('list');
+/* jeden sdílený YouTube přehrávač pro všechna videa: na iPhonu stačí jednou klepnout na zvuk ve videu a zůstane zapnutý i u dalších */
+const YP={el:null,ifr:null,cur:null,id:'',st:-1,m:true,t:0,tipped:false};
+const ypSend=(func,args=[])=>{const w=YP.ifr&&YP.ifr.contentWindow;if(w)w.postMessage(JSON.stringify({event:'command',func,args}),'*')};
+const ypPlace=()=>{const f=YP.cur;if(!f||!YP.el)return;const r=f.getBoundingClientRect(),l=LR.getBoundingClientRect();Object.assign(YP.el.style,{top:(r.top-l.top+LR.scrollTop)+'px',left:(r.left-l.left)+'px',width:r.width+'px',height:r.height+'px',visibility:'visible'})};
+const ypEnsure=()=>{let n=0;clearInterval(YP.t);YP.t=setInterval(()=>{if(!YP.cur||++n>30){clearInterval(YP.t);return}ypPlace();const w=YP.ifr.contentWindow;if(!w)return;w.postMessage(JSON.stringify({event:'listening',id:2}),'*');
+  if(!snd){ypSend('mute')}else if(act&&!noSnd&&YP.m!==false&&n===2){ypSend('unMute');ypSend('setVolume',[100])}
+  if(YP.st===1){if(YP.m!==false&&!YP.tipped&&snd){YP.tipped=true;tip('Klepni ve videu na ikonu zvuku – pak zůstane zapnutý i u dalších videí')}if(n>8)clearInterval(YP.t);return}
+  if(n>7&&YP.m===false&&snd&&!noSnd){noSnd=true;sbu();ypSend('mute')}
+  ypSend('playVideo')},400)};
+const ypShow=f=>{const id=f.dataset.yt;YP.cur=f;f.dataset.ready=1;
+  if(!YP.el){const d=document.createElement('div');d.id='yp';const i=document.createElement('iframe');i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title='Video';
+    i.src=`https://www.youtube-nocookie.com/embed/${id}?enablejsapi=1&playsinline=1&rel=0&autoplay=1&mute=1&origin=${encodeURIComponent(location.origin)}`;i.addEventListener('load',()=>{if(YP.cur)ypEnsure()});d.append(i);LR.append(d);YP.el=d;YP.ifr=i;YP.id=id}
+  else if(YP.id!==id){YP.id=id;YP.st=-1;ypSend('loadVideoById',[{videoId:id}])}
+  ypPlace();ypEnsure()};
+const ypHide=f=>{if(YP.cur!==f)return;YP.cur=null;clearInterval(YP.t);ypSend('pauseVideo');if(YP.el)YP.el.style.visibility='hidden'};
+addEventListener('resize',()=>ypPlace());
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
-const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;const ex=f.querySelector('iframe');if(ex&&f.dataset.yt&&!f._auto){f._auto=1;delete f.dataset.ready;f._st=undefined;ex.src=autoSrc(f)}else load(f,true);if(f.dataset.ready&&f.dataset.yt)kick(f)}else{delete f.dataset.vis;clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.yt){ypShow(f);return}load(f,true)}else{delete f.dataset.vis;if(f.dataset.yt){ypHide(f);return}clearInterval(f._k);if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
 document.documentElement.classList.add('anim');
 const onObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{root:LR,threshold:.35});
@@ -249,7 +266,7 @@ const watch=root=>{root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.ob
 let data=null,ids=new Set(),all=[];
 const ft=d=>{$('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Feed se obnovuje sám, nové příspěvky se objeví nahoře.'};
 function first(d){data=d;all=order(d);ids=new Set(all.map(e=>e[0].id));$('list').innerHTML=all.length?all.map(card).join(''):'<p class="empty">Zatím nic.</p>';watch($('list'));ft(d);try{localStorage.setItem('pf-seen',today())}catch(e){}}
-function merge(d){
+function merge(d){setTimeout(ypPlace,50);
   const fresh=order(d).filter(e=>!ids.has(e[0].id));
   const keep=new Set([...(d.articles||[]),...(d.jobs||[]),...(d.videos||[])].map(x=>x.id));
   document.querySelectorAll('#list .it').forEach(n=>{if(!keep.has(n.dataset.id))n.remove()});
@@ -264,7 +281,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797612529';
+const VER='1797613168';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json'];
