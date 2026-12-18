@@ -2,16 +2,20 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-512.png">
+<link rel="manifest" href="manifest.json">
 <title>Feed</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Feed">
-<meta name="theme-color" content="#0d4f6e">
+<meta name="theme-color" content="#05080c">
 <meta name="robots" content="noindex,nofollow">
 <meta name="claude:search" content="Osobní feed vědeckých článků, pracovních nabídek a videí z meteorologie, klimatologie, glaciologie a hydrologie Antarktidy. Jeden chronologický proud karet, některé s fotkou ze zdroje, nové položky zvýrazněné. Podobá se čtečce RSS nebo sociální zeď.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#071a24);--card:light-dark(#fff,#0d2734);--ink:light-dark(#0b2230,#e6f1f6);--mut:light-dark(#4c6573,#94b2c1);--ice:light-dark(#d9ecf5,#123545);--acc:#ff5a1f;--line:light-dark(#9fb4c2,#3b6375)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -77,6 +81,54 @@ footer{display:none}
 .orig{font-size:13px;line-height:1.35;color:var(--mut);margin-top:4px;font-style:italic}
 .pts{margin:8px 0 0;padding-left:20px}.pts li{margin:0 0 8px;font-size:16px;line-height:1.45}.k-studium h3{font-size:24px}
 .it.rl .frame.pg{max-width:500px;margin:0 auto;background:#fff}
+
+/* ===== vzhled v2 ===== */
+:root{color-scheme:dark;--bg:#05080c;--ink:#f2f5f7;--mut:#9aa8b2}
+html,body{background:#05080c;color:var(--ink)}
+body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.it{position:relative;isolation:isolate;--a:#5aa9ff;background:radial-gradient(130% 75% at 90% -5%,color-mix(in srgb,var(--a) 46%,transparent),transparent 62%),radial-gradient(100% 60% at -10% 105%,color-mix(in srgb,var(--a) 26%,transparent),transparent 66%),#070b11;color:var(--ink);gap:14px}
+.k-meteo{--a:#5aa9ff}.k-glacio{--a:#5fd9ea}.k-hydro{--a:#3fd3a2}.k-sucho{--a:#f2a54a}.k-polar{--a:#8fb8ff}.k-studium{--a:#b18cff}.k-job{--a:#ffb36b}.k-video{--a:#ff6f91}
+.it::before{content:'';position:absolute;inset:-80px;z-index:-1;background:var(--img,none) center/cover;filter:blur(46px) saturate(1.5) brightness(.42);opacity:.95;pointer-events:none}
+.it.hasimg{background:#070b11}
+.it .med{margin:0 auto;max-width:100%;flex:0 1 auto;display:flex;justify-content:center}
+.it .med img{width:auto;max-width:100%;max-height:44vh;object-fit:contain;border-radius:18px;background:transparent;box-shadow:0 24px 60px -18px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.06);margin:0}
+.cap{color:rgba(255,255,255,.45);font-size:11px;text-align:center;margin-top:-6px}
+.it .bd{padding:4px 4px 0}
+.who{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:13.5px;color:rgba(255,255,255,.78);font-weight:500;line-height:1.3}
+.av{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 13px Inter,sans-serif;color:#fff;background:linear-gradient(140deg,hsl(var(--h) 75% 58%),hsl(calc(var(--h) + 50) 70% 42%));box-shadow:0 0 0 2px #070b11,0 0 0 3.5px color-mix(in srgb,var(--a) 70%,transparent)}
+.who span:last-child{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.meta{gap:6px;margin-bottom:10px}
+.meta span{font-size:12px;color:rgba(255,255,255,.6)}
+.nw{background:linear-gradient(90deg,var(--a),color-mix(in srgb,var(--a) 50%,#fff));color:#05080c!important;border-radius:999px;padding:2px 10px;font-weight:700;letter-spacing:.02em}
+.soon{color:#ffb36b!important;font-weight:700}
+.it h3{font:600 27px/1.16 Fraunces,Georgia,serif;letter-spacing:-.012em;text-wrap:balance;margin:0}
+.k-studium h3{font-size:31px}
+.it h3 a{text-decoration:none}
+.orig{color:rgba(255,255,255,.5);font-size:13px;margin-top:6px}
+.src{display:none}
+.it p{color:rgba(255,255,255,.84);font-size:16.5px;line-height:1.6;margin-top:12px}
+.it p.mf{font-size:15.5px;margin:12px 0 0;color:rgba(255,255,255,.82)}
+.mf b{display:block;font:700 11px/1.4 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--a);margin-bottom:2px}
+.pts{list-style:none;padding:0;margin:16px 0 0;counter-reset:p}
+.pts li{counter-increment:p;position:relative;padding:12px 14px 12px 50px;margin:0 0 10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:16px;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.88)}
+.pts li::before{content:counter(p);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 13px Inter,sans-serif;color:#05080c;background:var(--a)}
+.it .bd{scrollbar-width:none}.it .bd::-webkit-scrollbar{display:none}
+.it .frame{border-radius:18px;box-shadow:0 24px 60px -18px rgba(0,0,0,.75)}
+.it.rl{background:#000;gap:0}
+.it.rl::before{display:none}
+.it.rl .frame{border-radius:0;box-shadow:none}
+.it.rl .bd{background:linear-gradient(180deg,#000,#05080c);padding-top:14px}
+.it.rl h3{font:600 18px/1.25 Inter,sans-serif;letter-spacing:0}
+.it.rl .who{margin-bottom:8px}
+.it.rl p{font-size:14.5px;margin-top:6px;color:rgba(255,255,255,.75)}
+#ptr span{background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.18);box-shadow:0 8px 30px rgba(0,0,0,.4);margin-top:max(10px,env(safe-area-inset-top))}
+.empty{color:var(--mut)}
+/* animace při příchodu příspěvku */
+.anim .it .bd>*,.anim .it .med,.anim .it .cap{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .7s cubic-bezier(.2,.75,.2,1)}
+.anim .it .med{transform:scale(.96)}
+.anim .it.on .bd>*,.anim .it.on .med,.anim .it.on .cap{opacity:1;transform:none}
+.anim .it.on .bd>*:nth-child(2){transition-delay:.05s}.anim .it.on .bd>*:nth-child(3){transition-delay:.1s}.anim .it.on .bd>*:nth-child(4){transition-delay:.15s}.anim .it.on .bd>*:nth-child(5){transition-delay:.2s}.anim .it.on .bd>*:nth-child(n+6){transition-delay:.25s}
+@media (prefers-reduced-motion:reduce){.anim .it .bd>*,.anim .it .med,.anim .it .cap{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -98,6 +150,8 @@ const embedUrl=it=>{const u=it.url||'';if(it.platform==='fbpage')return`https://
   if(/facebook\.com|fb\.watch/.test(u))return`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false&mute=1`;return null};
 let seen='';try{seen=localStorage.getItem('pf-seen')||''}catch(e){}
 const isNew=it=>seen&&it.added>seen;
+const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
+const ini=s=>{const w=String(s).replace(/[@(),·.]/g,' ').split(/\s+/).filter(x=>/^\p{L}/u.test(x));return((w[0]||'?')[0]+((w[1]||'')[0]||'')).toUpperCase()};
 const card=([it,kind])=>{
   let src,extra='',k;
   if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue}
@@ -108,8 +162,9 @@ const card=([it,kind])=>{
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
   const media=emb?`<div class="frame${it.reel?' reel':''}${/fbpage|igprofile/.test(it.platform||'')?' pg':''}" data-emb="${esc(emb)}" data-yt="${yid?1:''}" data-title="${esc(it.title)}">${thumb?`<img class="ph" src="${esc(thumb)}" alt="" loading="lazy">`:''}</div>`
     :it.img?`<a class="med" href="${esc(it.url)}" target="_blank" rel="noopener"><img src="${esc(it.img)}" alt="${esc(it.img_alt||it.title)}" loading="lazy" onerror="this.closest('.med').nextElementSibling?.classList.contains('cap')&&this.closest('.med').nextElementSibling.remove();this.closest('.med').remove()"></a>${it.img_credit?`<div class="cap">Foto: ${esc(it.img_credit)}</div>`:''}`:'';
+  const whoName=kind==='v'?it.channel:kind==='j'?it.org:(it.authors&&it.authors!=='Studijní karta'?it.authors:it.venue);const who=`<div class="who"><span class="av" style="--h:${hue(whoName)}">${esc(ini(whoName))}</span><span>${esc(src)}</span></div>`;const bg=!emb&&it.img?` hasimg" style="--img:url(&quot;${esc(it.img)}&quot;)`:'';
   const mf=(it.methods?`<p class="mf"><b>Metoda:</b> ${esc(it.methods)}</p>`:'')+(it.findings?`<p class="mf"><b>Závěr:</b> ${esc(it.findings)}</p>`:'');
-  return `<article class="it ${k}${it.reel&&emb?' rl':''}" data-id="${esc(it.id)}">${media}<div class="bd"><div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3>${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a>`:esc(it.title_cs||it.title)}</h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}${it.pts?`<ul class="pts">${it.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${it.note?`<p>${esc(it.note)}</p>`:''}</div></article>`;
+  return `<article class="it ${k}${it.reel&&emb?' rl':''}${bg}" data-id="${esc(it.id)}">${media}<div class="bd">${who}<div class="meta">${isNew(it)?'<span class="nw">Nové</span>':''}${extra}</div><h3>${it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title_cs||it.title)}</a>`:esc(it.title_cs||it.title)}</h3>${it.title_cs?`<div class="orig">${esc(it.title)}</div>`:''}<div class="src">${esc(src)}</div>${mf}${it.pts?`<ul class="pts">${it.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${it.note?`<p>${esc(it.note)}</p>`:''}</div></article>`;
 };
 let seenIds=new Set();try{seenIds=new Set(JSON.parse(localStorage.getItem('pf-seenids')||'[]'))}catch(e){}
 const saveSeen=()=>{try{localStorage.setItem('pf-seenids',JSON.stringify([...seenIds].slice(-3000)))}catch(e){}};
@@ -128,7 +183,9 @@ const LR=document.getElementById('list');
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)load(e.target)}),{root:LR,rootMargin:'300% 0px'});
 const vis=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target;if(!f.dataset.yt)return;if(e.intersectionRatio>=.6){f.dataset.vis=1;if(f.dataset.ready)send(f,'playVideo')}else{delete f.dataset.vis;if(f.dataset.ready)send(f,'pauseVideo')}}),{root:LR,threshold:[0,.6]});
 const seenObs=new IntersectionObserver(es=>{let ch=0;es.forEach(e=>{if(e.isIntersecting){const id=e.target.dataset.id;if(id&&!seenIds.has(id)){seenIds.add(id);ch=1}seenObs.unobserve(e.target)}});if(ch)saveSeen()},{root:LR,threshold:.5});
-const watch=root=>{root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.observe(f);vis.observe(f)});root.querySelectorAll('.it').forEach(a=>seenObs.observe(a))};
+document.documentElement.classList.add('anim');
+const onObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{root:LR,threshold:.35});
+const watch=root=>{root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.observe(f);vis.observe(f)});root.querySelectorAll('.it').forEach(a=>{seenObs.observe(a);onObs.observe(a)})};
 let data=null,ids=new Set(),all=[];
 const ft=d=>{$('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Feed se obnovuje sám, nové příspěvky se objeví nahoře.'};
 function first(d){data=d;all=order(d);ids=new Set(all.map(e=>e[0].id));$('list').innerHTML=all.length?all.map(card).join(''):'<p class="empty">Zatím nic.</p>';watch($('list'));ft(d);try{localStorage.setItem('pf-seen',today())}catch(e){}}
@@ -147,7 +204,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797603620';
+const VER='1797603983';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
