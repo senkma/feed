@@ -12,7 +12,8 @@
    "note": "Zimní oteplení květen–červen 2026: teploty nad nulou na více stanicích, lokální anomálie až +22 °C. Hnací mechanismus: zesílená Amundsen Sea Low napojená na Indický oceán.",
    "methods": "Staniční pozorování a rozbor atmosférické cirkulace a teplot povrchu moře.",
    "findings": "Zimní oteplení 2026 bylo rekordní (anomálie až +22 °C). Hnala ho zesílená Amundsen Sea Low, kterou vyvolaly anomálie teploty moře ve východním tropickém Indickém oceánu.",
-   "title_cs": "Rekordní zimní „vlna veder“ na Antarktickém poloostrově v roce 2026 spojená hlavně s anomáliemi teploty moře ve východním tropickém Indickém oceánu"
+   "title_cs": "Rekordní zimní „vlna veder“ na Antarktickém poloostrově v roce 2026 spojená hlavně s anomáliemi teploty moře ve východním tropickém Indickém oceánu",
+   "date": "2026"
   },
   {
    "id": "a-zhang-2026-aas",
@@ -28,7 +29,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00376-026-6545-z/MediaObjects/376_2026_6545_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Zhang et al., Adv. Atmos. Sci., obr. 1",
-   "title_cs": "Rekordně vysoké zimní teploty na Antarktickém poloostrově v červnu 2026"
+   "title_cs": "Rekordně vysoké zimní teploty na Antarktickém poloostrově v červnu 2026",
+   "date": "2026"
   },
   {
    "id": "a-hofsteenge-2026-preprint",
@@ -41,7 +43,8 @@
    "note": "Regionální klimatický model: rekordní zimní déšť a tání na šelfových ledovcích, změny sněhového profilu přetrvaly. Propojuje meteorologii s glaciologií.",
    "methods": "Simulace regionálním klimatickým modelem a projekce pro scénář SSP3-7.0.",
    "findings": "Rekordní zimní déšť a tání na šelfových ledovcích Wilkins, Bach a George VI. Sněhový profil se oteplil a zhutnil. Podobné události budou v tomto století častější.",
-   "title_cs": "Zimní déšť a povrchové tání na Antarktickém poloostrově během vlny veder v červnu 2026"
+   "title_cs": "Zimní déšť a povrchové tání na Antarktickém poloostrově během vlny veder v červnu 2026",
+   "date": "2026"
   },
   {
    "id": "a-dow-2026-wcd",
@@ -57,7 +60,8 @@
    "img_credit": "Dow et al. 2026, Weather Clim. Dynam., obr. 1, CC BY 4.0",
    "methods": "Shlukování (k-means) anomálií tlaku při teplotních extrémech.",
    "findings": "Pět cirkulačních typů. Čtyři souvisejí s rychle sílícími planetárními vlnami, pátý připomíná negativní SAM. Všechny ženou severní proudění na poloostrov.",
-   "title_cs": "Dynamické předchůdce letních teplotních extrémů na Antarktickém poloostrově"
+   "title_cs": "Dynamické předchůdce letních teplotních extrémů na Antarktickém poloostrově",
+   "date": "2026"
   },
   {
    "id": "a-hughes-2026-frontiers",
@@ -70,7 +74,8 @@
    "note": "Přehledový článek – ideální úvod do kapitoly o klimatu regionu. Mimo jiné nárůst srážek o ~29 % do konce století.",
    "methods": "Přehled literatury a projekcí pro nízké, středně vysoké a velmi vysoké emisní scénáře.",
    "findings": "Do konce století roční srážky vzrostou zhruba o 29 %.",
-   "title_cs": "Antarktický poloostrov v dnešním klimatu a při nízkých, středně vysokých a velmi vysokých emisních scénářích"
+   "title_cs": "Antarktický poloostrov v dnešním klimatu a při nízkých, středně vysokých a velmi vysokých emisních scénářích",
+   "date": "2026"
   },
   {
    "id": "a-jamanca-2026-kgi",
@@ -83,7 +88,8 @@
    "note": "Mapování čel ledovců z Landsat-8, Sentinel-2 a PlanetScope na Ostrově krále Jiřího – stejný postup jde použít pro sousední Nelsonův ostrov i pro ledovce na Svalbardu.",
    "methods": "Vymezení čel ledovců ze snímků Landsat-8, Sentinel-2 a PlanetScope, korekce podle inventáře GLIMS.",
    "title_cs": "Dynamika ústupu čel ledovců končících v moři na Ostrově krále Jiřího, 2016–2023",
-   "findings": "Ze 73 čel ledovců na Ostrově krále Jiřího bylo analyzováno 42 čel v kontaktu s mořem (15 končí přímo v moři, 27 smíšeně). Plocha těchto ledovců klesla z 914,25 km² (2016) na 873,73 km² (2023), tedy o 40,52 km² (4,43 %). Největší meziroční ústup byl v sezóně 2020–2021, asi 15,93 km²."
+   "findings": "Ze 73 čel ledovců na Ostrově krále Jiřího bylo analyzováno 42 čel v kontaktu s mořem (15 končí přímo v moři, 27 smíšeně). Plocha těchto ledovců klesla z 914,25 km² (2016) na 873,73 km² (2023), tedy o 40,52 km² (4,43 %). Největší meziroční ústup byl v sezóně 2020–2021, asi 15,93 km².",
+   "date": "2026"
   },
   {
    "id": "a-mariancove-ijaeog",
@@ -96,7 +102,8 @@
    "note": "19 snímků za 66 let, 17 transektů podél čela. Ústup nelineární, kombinace atmosféry, oceánu a tvaru fjordu. Soused Nelsonu.",
    "methods": "19 družicových a leteckých snímků z let 1956–2022, 17 transektů podél čela, terénní data a reanalýzy.",
    "findings": "Ústup je nelineární. Společně ho řídí oteplování atmosféry, teplo oceánu a tvar fjordu.",
-   "title_cs": "Klimatické a geologické příčiny ústupu ledovců v zátoce Marian Cove (Ostrov krále Jiřího), 1956–2022"
+   "title_cs": "Klimatické a geologické příčiny ústupu ledovců v zátoce Marian Cove (Ostrov krále Jiřího), 1956–2022",
+   "date": "2026"
   },
   {
    "id": "a-fourcade-potter",
@@ -109,7 +116,8 @@
    "note": "Odtok z ledovce Fourcade do Potter Cove (Ostrov krále Jiřího) silně závisí na místní teplotě vzduchu. Starší práce, ale dobrý vzor pro propojení měření průtoku s meteostanicí – na Nelsonu, u Mendela i na Svalbardu.",
    "methods": "Izotopové stopovače v mořské vodě během odtokové epizody.",
    "findings": "Odtok silně závisí na místní teplotě vzduchu. Tavná voda tvoří velmi tenkou vrstvu na hladině.",
-   "title_cs": "Anatomie odtokové epizody ledovcové tavné vody v antarktické zátoce"
+   "title_cs": "Anatomie odtokové epizody ledovcové tavné vody v antarktické zátoce",
+   "date": "2018"
   },
   {
    "id": "a-kavan-2017-jri",
@@ -122,7 +130,8 @@
    "note": "Česká metodická klasika (MU): průtok, teplota, sediment u Bohemian a Algal Stream, korelace s teplotou vzduchu a půdy. Vzor pro tvůj terénní design.",
    "methods": "Kontinuální měření průtoku, ruční měření ADV Flowtracker a odběry plavenin, leden–únor 2015.",
    "findings": "Průměrný průtok 0,19 a 0,06 m³/s. Denní režim silně koreloval s teplotou vzduchu i půdy.",
-   "title_cs": "Sezónní dynamika odtoku a transportu plavenin v proglaciálních tocích na Ostrově Jamese Rosse"
+   "title_cs": "Sezónní dynamika odtoku a transportu plavenin v proglaciálních tocích na Ostrově Jamese Rosse",
+   "date": "2017"
   },
   {
    "id": "a-mcmurdo-q-ec-t",
@@ -135,7 +144,8 @@
    "note": "Průtok (Q), vodivost (EC) a teplota (T) z 18 toků – referenční práce pro vztah vodivost–průtok.",
    "methods": "Dlouhé řady průtoku, vodivosti a teploty z 18 toků.",
    "title_cs": "Hydrologická propojenost v McMurdových suchých údolích: syntéza 20 let hydrologických dat",
-   "findings": "Během dne se průtok, vodivost i teplota vody pravidelně mění v denním cyklu. Delší toky tečou přerušovaněji, jsou teplejší a mají vyšší vodivost, ta se s průtokem skoro nemění (chemostatické chování). U kratších toků vodivost s rostoucím průtokem klesá ředěním. Objem odtoku se mezi roky výrazně liší podle klimatu."
+   "findings": "Během dne se průtok, vodivost i teplota vody pravidelně mění v denním cyklu. Delší toky tečou přerušovaněji, jsou teplejší a mají vyšší vodivost, ta se s průtokem skoro nemění (chemostatické chování). U kratších toků vodivost s rostoucím průtokem klesá ředěním. Objem odtoku se mezi roky výrazně liší podle klimatu.",
+   "date": "2016"
   },
   {
    "id": "a-bozkurt-2026-jgr",
@@ -148,7 +158,8 @@
    "note": "Rozbor bouří, které v lednu 2025 přerušily letní terénní kampaň na poloostrově: atmosférické řeky, cyklony, zesílení větru terénem, föhn. Užitečné pro plánování terénních sezón na Nelsonu i u Mendela.",
    "methods": "Rozbor dynamiky sledu bouří v lednu 2025 a jejich dlouhodobý kontext.",
    "findings": "Opakované atmosférické řeky a cyklony organizované tropicko-extratropickým působením. Terén zesiloval vítr a poslední bouře měla rysy föhnu.",
-   "title_cs": "Atmosférické řeky a cyklony narušující terénní kampaň na Antarktickém poloostrově: dynamika, zesílení větru a dlouhodobý kontext"
+   "title_cs": "Atmosférické řeky a cyklony narušující terénní kampaň na Antarktickém poloostrově: dynamika, zesílení větru a dlouhodobý kontext",
+   "date": "2026"
   },
   {
    "id": "a-torres-2025-qjrms",
@@ -161,7 +172,8 @@
    "note": "Staniční data, ERA5 a model: jak mezoměřítkové cyklony ovlivňují počasí a ablaci ledovců na Jižních Shetlandách, kam patří i Nelsonův ostrov.",
    "methods": "Měření in situ, ERA5 a modelování ve vysokém rozlišení.",
    "findings": "Ochlazení přinesla advekce studeného vzduchu od Weddellova moře. Vyšší srážky a vítr způsobila interakce tlakových níží s terénem.",
-   "title_cs": "Odlišné dopady dvou mezoměřítkových cyklon na ledovce Jižních Shetland"
+   "title_cs": "Odlišné dopady dvou mezoměřítkových cyklon na ledovce Jižních Shetland",
+   "date": "2025"
   },
   {
    "id": "a-zou-2026-natcomm",
@@ -177,7 +189,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-71359-2/MediaObjects/41467_2026_71359_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Zou et al., Nature Communications, obr. 1",
-   "title_cs": "Föhnové tání šelfu Larsen C řízené tvarem, směrem a místem dopadu atmosférické řeky"
+   "title_cs": "Föhnové tání šelfu Larsen C řízené tvarem, směrem a místem dopadu atmosférické řeky",
+   "date": "2026"
   },
   {
    "id": "a-bernat-2026-tc",
@@ -189,7 +202,8 @@
    "url": "https://tc.copernicus.org/articles/20/3025/2026/",
    "note": "Hmotová bilance poloostrova i okrajových ledovců z DEM. Užitečný rámec pro srovnání ledovců na Nelsonově ostrově.",
    "title_cs": "Změny hmoty ledového štítu Antarktického poloostrova a okrajových ledovců, 2007–2021",
-   "findings": "Mezi lety 2007 a 2021 ztrácel ledový štít Antarktického poloostrova 28 ± 6 Gt ročně a okrajové ledovce dalších 14 ± 3 Gt ročně. Pro ledový štít je to 4–5× víc, než udával odhad IMBIE z družicové altimetrie (−5,2 ± 1,8 Gt/rok), a lépe to sedí s gravimetrií. Jemné rozlišení 30 m odhalí změny, které hrubší altimetrie (≥ 1 km) v hornatém terénu nevidí."
+   "findings": "Mezi lety 2007 a 2021 ztrácel ledový štít Antarktického poloostrova 28 ± 6 Gt ročně a okrajové ledovce dalších 14 ± 3 Gt ročně. Pro ledový štít je to 4–5× víc, než udával odhad IMBIE z družicové altimetrie (−5,2 ± 1,8 Gt/rok), a lépe to sedí s gravimetrií. Jemné rozlišení 30 m odhalí změny, které hrubší altimetrie (≥ 1 km) v hornatém terénu nevidí.",
+   "date": "2026"
   },
   {
    "id": "a-jri-surges-2026-tc",
@@ -202,7 +216,8 @@
    "note": "Rychlost, změny výšky a polohy čel ledovců – identifikace surge na ostrově Jamese Rosse, kde má stanici MU.",
    "methods": "Rychlost povrchu ledovců, změny výšky a polohy čel.",
    "findings": "Na poloostrově byl dříve pozorován jen jeden surge. Studie hledá další a jejich vazbu na klima.",
-   "title_cs": "Surge ledovců na Ostrově Jamese Rosse a jejich vztah ke klimatu"
+   "title_cs": "Surge ledovců na Ostrově Jamese Rosse a jejich vztah ke klimatu",
+   "date": "2026"
   },
   {
    "id": "a-sugiyama-2026-natcomm",
@@ -218,7 +233,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-72724-x/MediaObjects/41467_2026_72724_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Sugiyama et al., Nature Communications, obr. 1",
-   "title_cs": "Zrychlení antarktického výstupního ledovce po přítoku povrchové tavné vody k bázi"
+   "title_cs": "Zrychlení antarktického výstupního ledovce po přítoku povrchové tavné vody k bázi",
+   "date": "2026"
   },
   {
    "id": "a-hurd-2026-ppp",
@@ -231,7 +247,8 @@
    "note": "Datování kamenného ledovce na sousedním ostrově Livingston (36Cl, lichenometrie, Schmidtovo kladívko) – metody použitelné i na Nelsonu.",
    "methods": "Datování 36Cl u šesti balvanů, lichenometrie a Schmidtovo kladívko.",
    "findings": "Čelo se stabilizovalo nebo zpomalilo asi před 3–4 tisíci lety a pohyb se dál postupně zpomaluje.",
-   "title_cs": "Multiproxy chronologie kamenného ledovce Hurd (Livingstonův ostrov, Jižní Shetlandy)"
+   "title_cs": "Multiproxy chronologie kamenného ledovce Hurd (Livingstonův ostrov, Jižní Shetlandy)",
+   "date": "2026"
   },
   {
    "id": "a-pig-attribution-2026",
@@ -244,7 +261,8 @@
    "note": "První přímá atribuce ústupu velkého antarktického ledovce lidské činnosti: emise zvětšily ústup Pine Island zhruba o 18–20 % od 40. let.",
    "methods": "Atribuce změn velkého výstupního ledovce lidskému vlivu.",
    "findings": "Emise skleníkových plynů zvětšily ústup ledovce Pine Island od 40. let asi o 18–20 %.",
-   "title_cs": "Lidská činnost stojí za ústupem nejrychleji tajícího antarktického ledovce (Pine Island)"
+   "title_cs": "Lidská činnost stojí za ústupem nejrychleji tajícího antarktického ledovce (Pine Island)",
+   "date": "2026"
   },
   {
    "id": "a-zahradnicek-2026-cz-drought-heat",
@@ -257,7 +275,8 @@
    "methods": "Vymezení vln veder na 185 stanicích ČHMÚ v letech 1961–2024 a jejich souběh se suchem v půdě.",
    "findings": "Souběžné vlny veder a půdní sucho se v Česku během nedávného oteplování zesilují.",
    "note": "Česká klimatologie z Brna (CzechGlobe, MU) s otevřenými daty – vzor práce se staniční sítí ČHMÚ.",
-   "title_cs": "Zesilování souběžného půdního sucha a vln veder v Česku během nedávného oteplování"
+   "title_cs": "Zesilování souběžného půdního sucha a vln veder v Česku během nedávného oteplování",
+   "date": "2026-12"
   },
   {
    "id": "a-c3s-2026-11",
@@ -273,7 +292,8 @@
    "img": "https://climate.copernicus.eu/sites/default/files/styles/og_image/public/2026-12/Thumb_NOVEMBER_26.jpg?itok=0gSZ2AVB",
    "img_alt": "Copernicus: teplotní anomálie listopad 2026",
    "img_credit": "Copernicus Climate Change Service / ECMWF",
-   "title_cs": "Listopad 2026: první měsíc o více než 2 °C teplejší než předindustriální období"
+   "title_cs": "Listopad 2026: první měsíc o více než 2 °C teplejší než předindustriální období",
+   "date": "2026-12-10"
   },
   {
    "id": "a-trok-2026-grl",
@@ -286,7 +306,8 @@
    "methods": "Atribuce konkrétních událostí pomocí generativního difúzního modelu.",
    "findings": "S pravděpodobností přes 95 % emise od Pařížské dohody zesílily evropské letní teplotní extrémy od roku 2021.",
    "note": "Evropa: nový přístup k atribuci s využitím AI.",
-   "title_cs": "Globální emise od Pařížské dohody zesílily nedávné evropské vlny veder"
+   "title_cs": "Globální emise od Pařížské dohody zesílily nedávné evropské vlny veder",
+   "date": "2026"
   },
   {
    "id": "a-chen-2026-heat-mortality",
@@ -302,7 +323,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44360-026-00220-z/MediaObjects/44360_2026_220_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Chen et al. et al., Nature Health, obr. 1",
-   "title_cs": "Úmrtnost ve městech způsobená horkem, kterou lze v létě 2026 v Evropě přičíst změně klimatu"
+   "title_cs": "Úmrtnost ve městech způsobená horkem, kterou lze v létě 2026 v Evropě přičíst změně klimatu",
+   "date": "2026"
   },
   {
    "id": "a-huntingford-2026-erl",
@@ -315,7 +337,8 @@
    "methods": "Velké ansámbly sedmi modelů (LESFMIP), reanalýza a samoorganizující se mapy pro cirkulační typy.",
    "findings": "Nárůst četnosti evropských vln veder táhnou hlavně skleníkové plyny, úbytek aerosolů ho zesiluje.",
    "note": "Evropa: proč se vlny veder zrychlují víc, než by odpovídalo samotnému oteplení.",
-   "title_cs": "Nárůst letních vln veder v Evropě způsobený skleníkovými plyny a zesílený poklesem emisí aerosolů"
+   "title_cs": "Nárůst letních vln veder v Evropě způsobený skleníkovými plyny a zesílený poklesem emisí aerosolů",
+   "date": "2026"
   },
   {
    "id": "a-wwa-2026-drought",
@@ -328,7 +351,8 @@
    "methods": "Atribuční analýza srážek, teplot a výparu.",
    "findings": "Sucho 2026 vzniklo kombinací podprůměrných srážek a rekordních teplot, které zvýšily výpar. Půdní sucha ve východní Evropě jsou díky oteplení asi 11× pravděpodobnější.",
    "note": "Česko a střední Evropa: Labe jako příklad dopadu na řeky.",
-   "title_cs": "Změna klimatu zesiluje sucho v Evropě (World Weather Attribution, 2026)"
+   "title_cs": "Změna klimatu zesiluje sucho v Evropě (World Weather Attribution, 2026)",
+   "date": "2026-07"
   },
   {
    "id": "a-huang-2026-npj-centroid",
@@ -344,7 +368,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41612-026-01602-6/MediaObjects/41612_2026_1602_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Huang et al., npj Clim. Atmos. Sci., obr. 1",
-   "title_cs": "Zužující se sezónní dráha těžiště globální povrchové teploty při antropogenním oteplování"
+   "title_cs": "Zužující se sezónní dráha těžiště globální povrchové teploty při antropogenním oteplování",
+   "date": "2026-12-01"
   },
   {
    "id": "a-trnka-2026-ef-wheat",
@@ -357,7 +382,8 @@
    "methods": "Nový ukazatel silného nedostatku vody (SWS): plocha orné půdy zasažená suchem v citlivých fázích růstu, na základě indexu SPEI.",
    "findings": "Rozsah silného nedostatku vody v pšeničných oblastech úzce souvisí se světovou cenou pšenice. S oteplováním mohou být takové cenové šoky častější a silnější.",
    "note": "Prof. Miroslav Trnka z CzechGlobe: sucho od půdní vlhkosti až po globální ekonomiku.",
-   "title_cs": "Silný nedostatek vody vyvolaný klimatem jako předzvěst světové ceny pšenice"
+   "title_cs": "Silný nedostatek vody vyvolaný klimatem jako předzvěst světové ceny pšenice",
+   "date": "2026"
   },
   {
    "id": "a-moravec-2026-gdj-catalogue",
@@ -370,7 +396,8 @@
    "methods": "Datový článek: katalog událostí půdního sucha na pevninách celého světa (ČZU, CzechGlobe, UFZ).",
    "findings": "Katalog obsahuje 755 globálních událostí půdního sucha (1980–2024), odvozených z modelů mHM a SoilClim po desetidenních krocích. Každá událost má 7 stupňů závažnosti a 7 stupňů dynamiky. Extrémně silná a rychle se šířící sucha jsou nejčastější v Jižní Americe, pak v Severní Americe; nejdelší a nejrozsáhlejší sucha má Eurasie. Data jsou volně dostupná.",
    "note": "Česká data o suchu v globálním měřítku – použitelné jako kontext i ke srovnání.",
-   "title_cs": "Katalog událostí půdního sucha na pevninách světa"
+   "title_cs": "Katalog událostí půdního sucha na pevninách světa",
+   "date": "2026-10-15"
   },
   {
    "id": "a-hlavsova-2026-egusphere",
@@ -383,7 +410,8 @@
    "methods": "Doplňování evropských databází dopadů sucha z vícejazyčných online zdrojů.",
    "findings": "Evropská databáze dopadů sucha (EDID) měla velké mezery hlavně u nedávných sucha a v některých zemích. Poloautomatické vyhledávání v online textech ve všech jazycích EU (strojový překlad, klasifikace a kontrola experty) přineslo několik set nových záznamů v 9 sektorech. Úspěšnost hledání byla ale nízká a hodně se lišila podle jazyka – automatické vyhledávání tak místní monitoring dopadů jen doplní, nenahradí.",
    "note": "CzechGlobe a slovenští kolegové: jak lépe mapovat skutečné dopady sucha.",
-   "title_cs": "Doplnění databází dopadů sucha z vícejazyčných online zdrojů: evropský experiment"
+   "title_cs": "Doplnění databází dopadů sucha z vícejazyčných online zdrojů: evropský experiment",
+   "date": "2026"
   },
   {
    "id": "a-intersucho-2026-08",
@@ -398,7 +426,8 @@
    "note": "Kontext k sezóně 2026. Týdenní aktuality vycházejí na intersucho.cz.",
    "img": "https://english.radio.cz/sites/default/files/images/4f5197446b1f6808606b2a0aab5e5a67.png",
    "img_alt": "Ilustrační obrázek ke zprávě o suchu",
-   "img_credit": "Radio Prague International"
+   "img_credit": "Radio Prague International",
+   "date": "2026-08-14"
   },
   {
    "id": "a-zahradnicek-2026-horke-dny",
@@ -410,7 +439,8 @@
    "url": "https://www.czechglobe.cz/cs/pavel-zahradnicek-do-roku-2050-bude-horkych-dnu-trojnasobek-nejde-o-nahodu-ale-trend/",
    "methods": "",
    "findings": "Česko čelí stále častějším vlnám veder a sucha. Extrémní teploty jsou trend, který ohrožuje zdraví i krajinu.",
-   "note": "Klimatolog Zahradníček o výhledu horkých dnů v Česku."
+   "note": "Klimatolog Zahradníček o výhledu horkých dnů v Česku.",
+   "date": "2026-08-14"
   },
   {
    "id": "a-chmi-zima-2025-26",
@@ -422,7 +452,8 @@
    "url": "https://www.chmi.cz/o-chmu/aktuality/zima-2025-2026-na-uzemi-cr-nadprumerne-tepla-a-srazkove-chuda",
    "methods": "Územní průměry teplot a srážek ze staniční sítě ČHMÚ, srovnání s normálem 1991–2020.",
    "findings": "Devátá zima v řadě teplejší než normál (−0,2 °C, +0,5 °C). Spadlo jen 86 mm (68 % normálu), 9. nejsušší zima od 1961. Minimum −30,6 °C na Kvildě-Perle.",
-   "note": "Česká klimatologie: jak suchou zimou začal rok 2026."
+   "note": "Česká klimatologie: jak suchou zimou začal rok 2026.",
+   "date": "2026-03"
   },
   {
    "id": "a-chmi-jaro-2026",
@@ -434,7 +465,8 @@
    "url": "https://x.com/CHMUCHMI/status/2061784272109813799",
    "methods": "Územní úhrny srážek ČR za březen–květen, srovnání s normálem 1991–2020.",
    "findings": "Na jaře spadlo jen 89 mm (57 % normálu), nejméně od roku 1961. Dosavadní minimum 100 mm bylo z roku 1993.",
-   "note": "Základ sucha 2026 v Česku."
+   "note": "Základ sucha 2026 v Česku.",
+   "date": "2026-06"
   },
   {
    "id": "a-chmi-cerven-2026",
@@ -446,7 +478,8 @@
    "url": "https://www.chmi.cz/-/o-chmu/aktuality/pocasi-voda-a-ovzdusi-v-cr-cerven-2026",
    "methods": "Měsíční hodnocení ze staniční sítě ČHMÚ.",
    "findings": "Průměr 19,1 °C, o 2,6 °C nad normálem. Ve druhé polovině měsíce extrémní vlna veder, maximum 41,9 °C v Doksanech.",
-   "note": "Česká meteorologie: extrémní léto 2026."
+   "note": "Česká meteorologie: extrémní léto 2026.",
+   "date": "2026-07"
   },
   {
    "id": "a-chmi-listopad-2026",
@@ -458,7 +491,8 @@
    "url": "https://x.com/CHMUCHMI/status/2127742011348291780",
    "methods": "Územní průměr teploty a srážek ČR, srovnání s normálem 1991–2020.",
    "findings": "Průměr 2,0 °C, o 1,5 °C pod normálem. Srážky 47 mm (104 % normálu). Nejchladnější listopad za posledních 10 let.",
-   "note": "Ukázka, že i v oteplujícím se klimatu přicházejí chladné měsíce."
+   "note": "Ukázka, že i v oteplujícím se klimatu přicházejí chladné měsíce.",
+   "date": "2026-12"
   },
   {
    "id": "a-thota-2026-grl",
@@ -471,7 +505,8 @@
    "methods": "Historické letecké snímky z roku 1989 a družicová data s vysokým rozlišením pro 203 ledovců (66–68° j. š.).",
    "findings": "V letech 1989–2020 dominovala ztráta hmoty na čelech ledovců.",
    "note": "Metodika historických leteckých snímků – inspirace pro mapování čel na Nelsonu.",
-   "title_cs": "Tři desetiletí změn ledovců na západě Antarktického poloostrova z historických leteckých a družicových snímků"
+   "title_cs": "Tři desetiletí změn ledovců na západě Antarktického poloostrova z historických leteckých a družicových snímků",
+   "date": "2026"
   },
   {
    "id": "a-zhang-2026-natcomm-melt",
@@ -486,7 +521,8 @@
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Zhang et al., Nature Communications, obr. 1",
    "title_cs": "Nedávné zesílení povrchového tání na Antarktickém poloostrově řídí termodynamika",
-   "findings": "Podle regionálních klimatických modelů (denní data 1979–2023) se dlouhodobý pokles povrchového tání obrátil: letní tání (listopad–únor) rostlo v letech 2009–2022 o 3 % ročně. Změny v četnosti cirkulačních typů to nevysvětlí – asi 80 % nárůstu jde na vrub termodynamice, tedy energetické bilanci povrchu nezávislé na cirkulaci. Stejně tak je to u extrémních událostí tání. Intenzivní tání a jezírka tavné vody spouštějí rozpad šelfových ledovců."
+   "findings": "Podle regionálních klimatických modelů (denní data 1979–2023) se dlouhodobý pokles povrchového tání obrátil: letní tání (listopad–únor) rostlo v letech 2009–2022 o 3 % ročně. Změny v četnosti cirkulačních typů to nevysvětlí – asi 80 % nárůstu jde na vrub termodynamice, tedy energetické bilanci povrchu nezávislé na cirkulaci. Stejně tak je to u extrémních událostí tání. Intenzivní tání a jezírka tavné vody spouštějí rozpad šelfových ledovců.",
+   "date": "2026"
   },
   {
    "id": "a-naughten-2026-ncc",
@@ -502,7 +538,8 @@
    "img": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41558-026-02809-4/MediaObjects/41558_2026_2809_Fig1_HTML.png",
    "img_alt": "Obrázek 1 z článku",
    "img_credit": "Naughten et al., Nature Climate Change, obr. 1",
-   "title_cs": "Omezení oteplení může odvrátit body zvratu pro dva největší antarktické šelfové ledovce"
+   "title_cs": "Omezení oteplení může odvrátit body zvratu pro dva největší antarktické šelfové ledovce",
+   "date": "2026-12-11"
   },
   {
    "id": "a-davies-2026-ap-future",
@@ -518,7 +555,8 @@
    "img": "https://www.antarcticglaciers.org/wp-content/uploads/2026/02/Chinstrap-and-chick-Elephant-Island-by-Bethan-Davies-scaled.jpg",
    "img_alt": "Tučňák uzdičkový s mládětem, Elephant Island",
    "img_credit": "Bethan Davies / AntarcticGlaciers.org",
-   "title_cs": "Budoucnost Antarktického poloostrova (Davies et al., 2026) – přehled"
+   "title_cs": "Budoucnost Antarktického poloostrova (Davies et al., 2026) – přehled",
+   "date": "2026"
   },
   {
    "id": "k-atmosfera-vrstvy",
@@ -1306,7 +1344,8 @@
    "findings": "Hlavní skupina míří na stanici J. G. Mendela na Ostrově Jamese Rosse, menší osmičlenný tým pracuje šest týdnů na Ostrovech krále Jiřího a Nelsonově. Témata: dlouhodobý monitoring klimatu a ekosystémů, změny zamrzlé půdy, stres polárníků a testování vybavení.",
    "note": "Sezóna 2026 české expedice – tým na stanici J. G. Mendela i v táboře CZ*ECO Nelson.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2026"
   },
   {
    "id": "p-muni-mendel-2025",
@@ -1318,7 +1357,8 @@
    "findings": "Tým Mendel studoval na Ostrově Jamese Rosse ledovce, permafrost a sladkovodní systémy; nové projekty se týkaly ptačí chřipky, řas pro biotechnologie a vlivu izolace na zdraví. Další Češi pracovali na stanicích Esperanza, Vernadsky, Union Glacier a CZ*ECO Nelson.",
    "note": "Srovnání: Mendel v závětří poloostrova vs. Nelson na návětrné straně.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2025-04-07"
   },
   {
    "id": "p-carp-inach-mou",
@@ -1330,7 +1370,8 @@
    "findings": "Memorandum zahrnuje společný výzkum, sdílení infrastruktury a dodatek o výzkumu změn ledovců v oblasti Antarktického poloostrova.",
    "note": "INACH zajišťuje i lodní dopravu na Nelsonův ostrov – důležitý partner české logistiky na Jižních Shetlandách.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2026-04-21"
   },
   {
    "id": "p-cz-eco-nelson",
@@ -1356,7 +1397,8 @@
    "findings": "Nový národně financovaný program dlouhodobého ekologického monitoringu v rámci CARP koordinuje Tyler J. Kohler z Univerzity Karlovy.",
    "note": "Další česká skupina v CARP – sladkovodní ekosystémy a monitoring.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2025-12"
   },
   {
    "id": "p-jcu-svalbard-kurz-2026",
@@ -1371,7 +1413,8 @@
    "findings": "Třítýdenní kurz Jihočeské univerzity na Svalbardu v červenci 2026: botanika, půdy, zoologie, geologie, ledovce, pobyt na terénní stanici Nostoc a týden mořského vzorkování.",
    "note": "Česká Arktida: Centrum polární ekologie JU a stanice Josefa Svobody v Longyearbyenu.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2026-08-24"
   },
   {
    "id": "p-cz-arkticke-konsorcium",
@@ -1417,7 +1460,8 @@
    "findings": "Volně dostupná data: vítr, teplota a vlhkost vzduchu, tlak a srážky ze stanice King Sejong (poloostrov Barton, Ostrov krále Jiřího).",
    "note": "Nejbližší dlouhá meteorologická řada k Nelsonovu ostrovu – vhodná pro srovnání s měřením v táboře CZ*ECO Nelson.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2026"
   },
   {
    "id": "p-ipy5-cz-tym",
@@ -1428,7 +1472,8 @@
    "findings": "V říjnu 2026 vznikl český národní koordinační tým pro 5. Mezinárodní polární rok, který propojí české instituce pracující v Arktidě a Antarktidě.",
    "note": "Česká polární věda se sjednocuje – příležitost zapojit se během studia.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2026-10"
   },
   {
    "id": "p-muni-navrat-2025",
@@ -1440,7 +1485,8 @@
    "findings": "25 lidí pěti národností pracovalo na stanici Mendel a na CZ*ECO Nelson; vzorky a data využije asi 300 vědců v Česku i v zahraničí.",
    "note": "Jak probíhal návrat expedice – logistika a počasí v praxi.",
    "added": "2026-12-18",
-   "topic": "polar"
+   "topic": "polar",
+   "date": "2025-04-24"
   },
   {
    "id": "k-ledovcova-jezera",
@@ -1616,7 +1662,8 @@
    "note": "Rozdělení odtoku na tání sněhu, ledu a déšť u Mendela – stejný přístup se hodí pro proglaciální toky na Nelsonu i na Svalbardu.",
    "img": "https://tc.copernicus.org/articles/19/2457/2025/tc-19-2457-2025-f01-web.png",
    "img_alt": "Obr. 1: povodí a měřicí body na Ostrově Jamese Rosse",
-   "img_credit": "Nedělčev et al. 2025, The Cryosphere, CC BY 4.0"
+   "img_credit": "Nedělčev et al. 2025, The Cryosphere, CC BY 4.0",
+   "date": "2025"
   },
   {
    "id": "p-carp-matejka-2025-foehn",
@@ -1629,7 +1676,8 @@
    "url": "https://doi.org/10.1017/jog.2025.41",
    "methods": "Staniční meteorologická a glaciologická měření na Triangular Glacier a Davies Dome + model WRF v rozlišení 300 m.",
    "findings": "Tři vlny horka (11/2022–01/2023) roztály 1237 mm w.e. na Triangular Glacier a 271 mm na Davies Dome – víc než čtyřnásobek ročního průměru. Oteplení na závětrné straně řídil föhn hlavně izentropickým stahováním vzduchu shora, uvolněné latentní teplo hrálo jen malou roli.",
-   "note": "Česká meteorologie v praxi: jak föhn dokáže za pár týdnů roztát roční zásobu ledu."
+   "note": "Česká meteorologie v praxi: jak föhn dokáže za pár týdnů roztát roční zásobu ledu.",
+   "date": "2025"
   },
   {
    "id": "p-carp-engel-2024-smb",
@@ -1642,7 +1690,8 @@
    "url": "https://doi.org/10.1017/jog.2024.16",
    "methods": "Každoroční měření hmotové bilance (stakes) na Lookalike Glacier a Davies Dome od 2009 – třetí nejdelší řada na severu Antarktického poloostrova.",
    "findings": "Do 2014/15 byly ledovce zhruba v rovnováze, pak začaly ztrácet hmotu (−0,15 a −0,26 m w.e./rok). Čára rovnováhy vystoupala o 34–51 m. Letní teplota stoupla o 0,9 °C a teploty v sezóně tání jsou převážně nad nulou.",
-   "note": "Základní česká glaciologická řada z Antarktidy (Mendel); metodiku měření tyčemi lze přenést i na ledovce Nelsonova ostrova nebo Svalbardu."
+   "note": "Základní česká glaciologická řada z Antarktidy (Mendel); metodiku měření tyčemi lze přenést i na ledovce Nelsonova ostrova nebo Svalbardu.",
+   "date": "2024"
   },
   {
    "id": "p-carp-stringer-2025-jra",
@@ -1655,7 +1704,8 @@
    "url": "https://doi.org/10.1017/jog.2025.10075",
    "methods": "Dálkový průzkum plochy a rychlosti ledovců + terénní měření bilance a výšky povrchu.",
    "findings": "Ústup ledovců se zrychlil, nejvíc u malých ledovců. Od 2019/20 převládá ablace, v 2022/23 −1,39 m w.e. ve 200–300 m n. m. Kotick Glacier od 2015 ztrojnásobil rychlost čela – první zjištěný surge-ledovec v Antarktidě. Příčinou je oteplování o 0,24 °C/rok (2010–23) a pokles albeda.",
-   "note": "Spolupráce MU (Láska, Matějka, Nývlt) s Leeds – a objev prvního antarktického surge."
+   "note": "Spolupráce MU (Láska, Matějka, Nývlt) s Leeds – a objev prvního antarktického surge.",
+   "date": "2025"
   },
   {
    "id": "p-carp-torres-2025-cyclones",
@@ -1668,7 +1718,8 @@
    "url": "https://doi.org/10.1002/qj.5052",
    "methods": "Staniční data, ERA5, Polar WRF (až 1 km) a model energetické bilance COSIPY pro leden a červenec 2013.",
    "findings": "Cyklony přinesly prudké ochlazení, silný vítr a intenzivní srážky; hmota ledovců krátkodobě rostla až o 8 mm w.e./den v létě a 26 mm w.e./den v zimě. Ochlazení způsobila advekce studeného vzduchu z Weddellova moře, srážky interakce níže s reliéfem.",
-   "note": "Jižní Shetlandy = tvůj Nelsonův ostrov. Ukazuje, jak počasí z Drakeova průlivu krmí ledovce."
+   "note": "Jižní Shetlandy = tvůj Nelsonův ostrov. Ukazuje, jak počasí z Drakeova průlivu krmí ledovce.",
+   "date": "2025"
   },
   {
    "id": "p-carp-ambrozova-2019-lapse",
@@ -1681,7 +1732,8 @@
    "url": "https://doi.org/10.1002/joc.5832",
    "methods": "Měření teploty na 9 stanicích (10–539 m n. m.) v odledněné oblasti i na ledovcích, 2013–2016.",
    "findings": "Průměrný gradient 0,40 °C/100 m na volné ploše a 0,43 °C/100 m na ledovcích, v zimě výrazně menší než v létě. Mezi 10 a 56 m n. m. je skoro celoročně inverze (až 43 % času). Gradient silně závisí na směru větru: nejnižší při západojihozápadním (−2,83 °C/100 m), nejvyšší při východoseverovýchodním.",
-   "note": "Jak rozmístit síť teplotních čidel ve výškovém profilu – vzor pro měření u Mendela, na Nelsonu i na Svalbardu."
+   "note": "Jak rozmístit síť teplotních čidel ve výškovém profilu – vzor pro měření u Mendela, na Nelsonu i na Svalbardu.",
+   "date": "2019"
   },
   {
    "id": "p-carp-kavan-2023-vega",
@@ -1694,7 +1746,8 @@
    "url": "https://doi.org/10.1080/02626667.2023.2195559",
    "methods": "Měření průtoku a teploty vody na třech tocích (sezóna 2013) a vztah k teplotě vzduchu.",
    "findings": "Největší tok měl průměrně 0,523 m³/s a maximum 5,51 m³/s – jedno z nejvyšších v Antarktidě. Toky tekly i při −7 °C, takže velká část vody pochází zpod ledovce (zpoždění za teplotou vzduchu 1 den). Z odtoku vyšla ablace 124,5 ± 14,4 mm w.e.",
-   "note": "Průtok jako nepřímé měření tání ledovce – přesně metoda pro tvůj tok + meteostanici."
+   "note": "Průtok jako nepřímé měření tání ledovce – přesně metoda pro tvůj tok + meteostanici.",
+   "date": "2023"
   },
   {
    "id": "p-carp-kaplan-2024-era5",
@@ -1707,7 +1760,8 @@
    "url": "https://doi.org/10.1080/1088937x.2024.2434744",
    "methods": "Srovnání ERA5-Land s daty tří automatických stanic (Mendel, Abernethy Flats, Johnson Mesa).",
    "findings": "Korelace 0,88–0,92, ale ERA5-Land má menší variabilitu; RMSE nejnižší u Johnson Mesa (2,7 °C vzduch, 4,9 °C půda v 5 cm). Největší chyby v létě. Model chybně počítá s trvalou sněhovou pokrývkou, a proto podhodnocuje teplotu půdy – data je nutné korigovat.",
-   "note": "Důležité, než použiješ ERA5 místo vlastních měření na Nelsonu."
+   "note": "Důležité, než použiješ ERA5 místo vlastních měření na Nelsonu.",
+   "date": "2024"
   },
   {
    "id": "p-nelson-uslular-2025",
@@ -1720,7 +1774,8 @@
    "url": "https://doi.org/10.1080/17445647.2025.2532561",
    "methods": "Snímky z dronu ve vysokém rozlišení, terénní mapování a geologická data.",
    "findings": "První geomorfologická mapa severu Nelsonova ostrova (Rip Point, Cariz Cabo Cape) s ledovcovými, proglaciálními, paraglaciálními i periglaciálními tvary. Zachycuje několik cyklů postupu a ústupu ledovců od posledního glaciálního maxima, s výraznou aktivitou i v holocénu.",
-   "note": "Přímo tvůj ostrov – podklad pro mapování čela ledovce a výběr místa měření."
+   "note": "Přímo tvůj ostrov – podklad pro mapování čela ledovce a výběr místa měření.",
+   "date": "2025"
   },
   {
    "id": "n-cop31-antalya",
@@ -1733,7 +1788,8 @@
    "url": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary",
    "methods": "Shrnutí jednání podle UNFCCC, Earth Negotiations Bulletin a Carbon Brief.",
    "findings": "Konference skončila o dva dny později. Antalyjský pakt (hlavní rozhodnutí) nebyl přijat – nejméně 32 zemí, včetně EU, ho odmítlo hlavně kvůli fosilním palivům a financím. Dohodlo se ale 36 dílčích bodů: spravedlivá transformace, adaptace, financování, elektrifikace. Předsedal turecký ministr Murat Kurum, jednání vedl Australan Chris Bowen.",
-   "note": "Klimatická diplomacie roku 2026 – co se (ne)dohodlo."
+   "note": "Klimatická diplomacie roku 2026 – co se (ne)dohodlo.",
+   "date": "2026-11-22"
   },
   {
    "id": "n-atcm48-hiroshima",
@@ -1746,7 +1802,8 @@
    "url": "https://www.mofa.go.jp/mofaj/files/101032347.pdf",
    "methods": "Závěrečné komuniké pořadatelské země a zprávy účastníků.",
    "findings": "Sešlo se 29 konzultativních stran (mezi nimi Česko) a další smluvní strany. Oslavilo se 35 let Protokolu o ochraně životního prostředí, jednalo se o dopadech změny klimatu, inspekcích stanic a žádostech o konzultativní status (Kanada, Bělorusko). Příští ATCM49 bude 17.–27. 5. 2027 v Incheonu (Korea).",
-   "note": "ATCM je místo, kde se rozhoduje o pravidlech pro Antarktidu – a kde Česko díky CARP hlasuje."
+   "note": "ATCM je místo, kde se rozhoduje o pravidlech pro Antarktidu – a kde Česko díky CARP hlasuje.",
+   "date": "2026-05-21"
   },
   {
    "id": "n-comnap-agm38",
@@ -1759,7 +1816,8 @@
    "url": "https://www.comnap.aq/annual-general-meeting",
    "methods": "Výroční zasedání Rady manažerů národních antarktických programů.",
    "findings": "COMNAP sdružuje manažery národních programů (za Česko CARP) – řeší logistiku, bezpečnost, letecký a lodní provoz a stanice. Spolu s AGM38 proběhl šestý workshop o pátrání a záchraně (SAR). Hned potom byla v Oslu konference SCAR OSC 2026. AGM39 bude 6.–9. 7. 2027 v Brestu (Francie).",
-   "note": "COMNAP sdílí postupy bezpečnosti a logistiky národních programů – důležité pro chod Mendela i tábora na Nelsonu."
+   "note": "COMNAP sdílí postupy bezpečnosti a logistiky národních programů – důležité pro chod Mendela i tábora na Nelsonu.",
+   "date": "2026-08-07"
   },
   {
    "id": "n-elnino-2026-wmo",
@@ -1772,7 +1830,8 @@
    "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
    "methods": "Sezónní předpovědi globálních center WMO a ENSO diskuze NOAA.",
    "findings": "Nejsilnější El Niño od roku 1950. Teplota povrchu moře v centrálním a východním rovníkovém Pacifiku má být v prosinci–únoru v průměru o 3,6 °C nad normálem. Pravděpodobnost El Niña je téměř 100 % do března 2027, 80 % pro březen–květen. Vrchol přijde během 1–2 měsíců, pak oslabení.",
-   "note": "Vysvětluje rekordně teplý rok 2026; El Niño ovlivní i počasí na Antarktickém poloostrově v letní sezóně 2026/27."
+   "note": "Vysvětluje rekordně teplý rok 2026; El Niño ovlivní i počasí na Antarktickém poloostrově v letní sezóně 2026/27.",
+   "date": "2026-12-10"
   }
  ],
  "jobs": [

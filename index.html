@@ -156,6 +156,7 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 #ios{position:fixed;inset:0;z-index:30;display:none;align-items:flex-end;background:rgba(0,0,0,.55)}#ios.on{display:flex}
 #ios div{width:100%;background:#16181c;color:#f2f5f7;border-radius:18px 18px 0 0;padding:22px 22px max(26px,env(safe-area-inset-bottom));font:16px/1.5 Inter,system-ui,sans-serif}
 #ios h4{margin:0 0 10px;font-size:19px}#ios ol{margin:0 0 16px;padding-left:22px}#ios li{margin-bottom:8px}#ios button{width:100%;height:46px;border:0;border-radius:12px;background:#fff;color:#000;font:600 16px Inter,sans-serif}
+.meta .dt{font-size:12.5px;color:rgba(255,255,255,.62);font-weight:500}.meta .dt.fresh{color:#5be3a0}.meta .dt.old{color:rgba(255,255,255,.42)}
 </style>
 </head>
 <body>
@@ -171,7 +172,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const PLAT={youtube:'YouTube',instagram:'Instagram',facebook:'Facebook',web:'Video'};
 const MES=['leden','únor','březen','duben','květen','červen','červenec','srpen','září','říjen','listopad','prosinec'];
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const fmt=s=>{if(!s)return'';const[y,m,d]=s.split('-');return d?+d+'. '+ +m+'. '+y:MES[+m-1]+' '+y};
+const fmt=s=>{if(!s)return'';const[y,m,d]=String(s).split('-');return d?+d+'. '+ +m+'. '+y:m?MES[+m-1]+' '+y:y};
+const ago=s=>{if(!s)return'';const p=String(s).split('-');const t=new Date(+p[0],(+p[1]||7)-1,+p[2]||15),n=Math.floor((Date.now()-t)/864e5);if(!p[1]){const y=new Date().getFullYear()-p[0];return y<=0?'letos':y==1?'loni':'před '+y+' lety'}
+if(!p[2]){const D=new Date(),mo=(D.getFullYear()-p[0])*12+D.getMonth()-(p[1]-1);return mo<=0?'tento měsíc':mo==1?'minulý měsíc':mo<12?'před '+mo+' měsíci':mo<24?'před rokem':'před '+Math.floor(mo/12)+' lety'}
+if(n<1)return'dnes';if(n<2)return'včera';if(n<7)return'před '+n+' dny';if(n<14)return'před týdnem';if(n<60)return'před '+Math.round(n/7)+' týdny';if(n<365)return'před '+Math.round(n/30.4)+' měsíci';const y=Math.round(n/365);return y<2?'před rokem':'před '+y+' lety'};
+const when=s=>{if(!s)return'';const p=String(s).split('-'),n=p[2]?(Date.now()-new Date(+p[0],+p[1]-1,+p[2]))/864e5:p[1]?Math.max(30,(Date.now()-new Date(+p[0],+p[1]-1,15))/864e5):(new Date().getFullYear()-p[0])*365+200;return`<span class="dt${n<=14?' fresh':n>365?' old':''}">${n<=14?'● ':''}${ago(s)} · ${fmt(s)}</span>`};
 const days=s=>Math.round((new Date(s+'T00:00')-new Date(today()+'T00:00'))/864e5);
 const ytId=u=>{const m=String(u).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);return m?m[1]:null};
 const embedUrl=it=>{const u=it.url||'';if(it.platform==='fbpage')return`https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(u)}&tabs=timeline&width=500&height=${Math.min(1400,Math.max(600,innerHeight-120))}&small_header=true&hide_cover=true&adapt_container_width=true`;const igp=it.platform==='igprofile'&&u.match(/instagram\.com\/([\w.]+)/);if(igp)return`https://www.instagram.com/${igp[1]}/embed/`;const y=ytId(u);if(y)return`https://www.youtube-nocookie.com/embed/${y}?enablejsapi=1&playsinline=1&rel=0&mute=1&origin=${encodeURIComponent(location.origin)}`;
@@ -183,9 +188,9 @@ const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;retu
 const ini=s=>{const w=String(s).replace(/[@(),·.]/g,' ').split(/\s+/).filter(x=>/^\p{L}/u.test(x));return((w[0]||'?')[0]+((w[1]||'')[0]||'')).toUpperCase()};
 const card=([it,kind])=>{
   let src,extra='',k;
-  if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue}
+  if(kind==='a'){k='k-'+it.topic;src=it.authors+' · '+it.venue;if(it.topic!=='studium'&&it.date)extra=when(it.date)}
   else if(kind==='j'){k='k-job';src=it.org+' · '+it.place;if(it.deadline){const d=days(it.deadline);extra=`<span class="${d<=14?'soon':''}">uzávěrka ${esc(fmt(it.deadline))}${d<=14?' ('+d+' dní)':''}</span>`}}
-  else{k='k-video';src=it.channel;if(it.date)extra=`<span>vyšlo ${esc(fmt(it.date))}</span>`}
+  else{k='k-video';src=it.channel;if(it.date)extra=when(it.date)}
   const emb=kind==='v'?embedUrl(it):null;
   const yid=emb?ytId(it.url):null;
   const thumb=it.img||(yid?`https://i.ytimg.com/vi/${yid}/${it.reel?'oardefault':'hqdefault'}.jpg`:'');
@@ -242,7 +247,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797608497';
+const VER='1797608673';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const get=()=>fetch('feed.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json());
