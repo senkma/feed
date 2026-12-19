@@ -164,6 +164,15 @@ body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 #lb{position:fixed;inset:0;z-index:2147483000;background:#000;display:none;align-items:center;justify-content:center;touch-action:none;overflow:hidden}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center;transition:transform .12s ease-out;will-change:transform;user-select:none;-webkit-user-select:none}#lb button{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:20px}.med img{cursor:zoom-in}
 #snd{display:none!important}
 .k-fakt{--a:#ffd166;--t:light-dark(#fdfaf0,#1d1a10)}.k-vtip{--a:#ff9f6b;--t:light-dark(#fdf6f0,#1f1510)}.k-vtip h3{font-size:clamp(24px,6.4vw,32px);line-height:1.3;font-weight:600}.k-fakt h3{font-size:clamp(24px,6.6vw,34px)}
+/* pauza po každých 30 příspěvcích */
+.it.pauza{--a:#7fd36b;text-align:center;align-items:center}
+.pauza .pz{max-width:440px;margin:0 auto}
+.pauza .pzk{font:700 12px/1.4 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--a);margin-bottom:14px}
+.pauza h3{font-size:30px}
+.pauza p{margin-top:14px}
+.pauza blockquote{margin:28px 0 0;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);font:italic 500 19px/1.45 Fraunces,Georgia,serif;color:#fff}
+.pauza cite{display:block;margin-top:8px;font:500 13px Inter,sans-serif;font-style:normal;color:rgba(255,255,255,.6)}
+.pauza .dal{margin-top:30px;font-size:13px;color:rgba(255,255,255,.5)}
 </style>
 </head>
 <body>
@@ -295,11 +304,17 @@ const onObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle
 const watch=root=>{root.querySelectorAll('.frame[data-emb]').forEach(f=>{near.observe(f);vis.observe(f)});root.querySelectorAll('.it').forEach(a=>{seenObs.observe(a);onObs.observe(a)})};
 let data=null,ids=new Set(),all=[];
 const ft=d=>{$('ft').textContent='Aktualizováno '+fmt(d.updated)+'. Feed se obnovuje sám, nové příspěvky se objeví nahoře.'};
-function first(d){data=d;all=order(d);ids=new Set(all.map(e=>e[0].id));$('list').innerHTML=all.length?all.map(card).join(''):'<p class="empty">Zatím nic.</p>';watch($('list'));ft(d);try{localStorage.setItem('pf-seen',today())}catch(e){}}
+const PAUZA_PO=30;
+const PRISLOVI=[['Pomalu se dál dojde.','české přísloví'],['Všeho s mírou.','české přísloví'],['Ráno moudřejší večera.','české přísloví'],['Trpělivost růže přináší.','české přísloví'],['Co můžeš udělat dnes, neodkládej na zítřek.','české přísloví'],['Ve zdravém těle zdravý duch.','Juvenalis'],['Spěchej pomalu.','latinské přísloví (Festina lente)'],['Užívej dne.','Horatius (Carpe diem)'],['Život je krátký, umění dlouhé.','Hippokratés'],['Poznej sám sebe.','nápis v Delfách'],['Cesta je cíl.','přísloví'],['Nejlepší čas zasadit strom byl před dvaceti lety. Druhý nejlepší je teď.','přísloví'],['Kdo chce kam, pomozme mu tam.','Jan Werich'],['Komu se nelení, tomu se zelení.','české přísloví'],['Mluviti stříbro, mlčeti zlato.','české přísloví'],['Bez práce nejsou koláče.','české přísloví'],['Dvakrát měř, jednou řež.','české přísloví']];
+const VYZVY=['Co takhle odložit telefon a vzít do ruky knížku?','Zkus na chvíli vyjít ven – stačí deset minut.','Chvíli se jen dívej z okna. Co je teď za počasí?','Protáhni se, napij se vody a nadechni se.','Zavolej někomu, s kým jsi dlouho nemluvil.','Mobil teď počká. Svět kolem ne.'];
+const pick=a=>a[Math.random()*a.length|0];
+const pauza=n=>{const[q,c]=pick(PRISLOVI);return`<article class="it pauza" data-id=""><div class="bd pz"><div class="pzk">Pauza · ${n} příspěvků</div><h3>Na chvíli stačilo</h3><p>${esc(pick(VYZVY))}</p><blockquote>„${esc(q)}“<cite>${esc(c)}</cite></blockquote><div class="dal">Dál můžeš klidně pokračovat ↓</div></div></article>`};
+const withPauzy=cards=>cards.map((h,i)=>(i>0&&i%PAUZA_PO===0?pauza(i):'')+h).join('');
+function first(d){data=d;all=order(d);ids=new Set(all.map(e=>e[0].id));$('list').innerHTML=all.length?withPauzy(all.map(card)):'<p class="empty">Zatím nic.</p>';watch($('list'));ft(d);try{localStorage.setItem('pf-seen',today())}catch(e){}}
 function merge(d){setTimeout(ypPlace,50);
   const fresh=order(d).filter(e=>!ids.has(e[0].id));
   const keep=new Set([...(d.articles||[]),...(d.jobs||[]),...(d.videos||[])].map(x=>x.id));
-  document.querySelectorAll('#list .it').forEach(n=>{if(!keep.has(n.dataset.id))n.remove()});
+  document.querySelectorAll('#list .it:not(.pauza)').forEach(n=>{if(!keep.has(n.dataset.id))n.remove()});
   if(fresh.length){const t=document.createElement('template');t.innerHTML=fresh.map(([it,k])=>card([{...it,added:it.added>seen?it.added:'9999'},k])).join('');t.content.querySelectorAll('.meta').forEach(m=>{if(!m.querySelector('.nw'))m.insertAdjacentHTML('afterbegin','<span class="nw">Nové</span>')});const L=$('list');const y=L.scrollTop,h=L.scrollHeight;L.prepend(t.content);watch(L);if(y>50)L.scrollTop=y+(L.scrollHeight-h);fresh.forEach(e=>ids.add(e[0].id))}
   data=d;ft(d);
 }
@@ -311,7 +326,7 @@ addEventListener('touchmove',e=>{if(y0===null)return;pulled=e.touches[0].clientY
 addEventListener('touchend',()=>{if(y0===null)return;y0=null;P.style.transition='';if(pulled>110)refresh();else P.style.transform='translateY(-60px)'});
 function refresh(){busy=true;chkVer();PS.textContent='Načítám nové…';P.style.transform='translateY(0)';
   get().then(d=>{first(d);LR.scrollTop=0}).catch(()=>{}).finally(()=>{busy=false;setTimeout(()=>{P.style.transform='translateY(-60px)'},400)})}
-const VER='1797617715';
+const VER='1797684615';
 const chkVer=()=>fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{if(t.trim()&&t.trim()!==VER)location.replace(location.pathname+'?v='+t.trim())}).catch(()=>{});
 chkVer();
 const PARTS=['feed.json','data/videa.json','data/videa2.json','data/clanky.json','data/programy.json','data/karty.json','data/cesko.json','data/zabava.json','data/udrzitelnost.json'];
